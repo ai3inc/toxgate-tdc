@@ -1,0 +1,37 @@
+{
+ "name": "bioavailability_ma",
+ "seed": 3,
+ "variant": "A",
+ "metric": "roc-auc",
+ "n_train": 448,
+ "n_valid": 64,
+ "n_test_rows": 128,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.8011363636363636,
+  "base": 0.8340909090909091,
+  "full+gin": 0.7988636363636363,
+  "full": 0.7875,
+  "mord+gin": 0.8147727272727272,
+  "mord": 0.7511363636363636
+ },
+ "stage2": {
+  "d4_l23": 0.8340909090909091,
+  "d4_l230": 0.8340909090909092,
+  "d6_l23": 0.8204545454545454,
+  "d6_l210": 0.8318181818181819,
+  "d6_l230": 0.8397727272727273
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "base",
+  "gin": false,
+  "hp": "d6_l230",
+  "valid_score": 0.8397727272727273
+ },
+ "test_score": 0.7060192883272364,
+ "n_test_scored": 128,
+ "seconds": 206
+}

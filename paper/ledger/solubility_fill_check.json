@@ -1,0 +1,9 @@
+{
+ "n_test_rows": 1997,
+ "n_scored": 1995,
+ "filled_rows": 2,
+ "mean_mae_scored_only": 0.7355067019893721,
+ "mean_mae_filled": 0.737068470689643,
+ "sd_mae_filled": 0.017709962282158865,
+ "fill": "median target of the training part of each seed"
+}

@@ -1,0 +1,34 @@
+{
+ "name": "hia_hou",
+ "seed": 2,
+ "variant": "B",
+ "metric": "roc-auc",
+ "n_train": 403,
+ "n_valid": 58,
+ "n_test_rows": 117,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base": 0.969811320754717,
+  "full": 0.9886792452830189,
+  "mord": 0.9924528301886792
+ },
+ "stage2": {
+  "d4_l23": 0.9849056603773585,
+  "d4_l230": 0.9886792452830189,
+  "d6_l23": 0.9849056603773585,
+  "d6_l210": 0.9924528301886792,
+  "d6_l230": 0.9924528301886792
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": false,
+  "hp": "d6_l210",
+  "valid_score": 0.9924528301886792
+ },
+ "test_score": 0.9880658436213992,
+ "n_test_scored": 117,
+ "seconds": 417
+}

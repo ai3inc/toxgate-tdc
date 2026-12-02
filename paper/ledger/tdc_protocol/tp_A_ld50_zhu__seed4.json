@@ -1,0 +1,37 @@
+{
+ "name": "ld50_zhu",
+ "seed": 4,
+ "variant": "A",
+ "metric": "mae",
+ "n_train": 5143,
+ "n_valid": 733,
+ "n_test_rows": 1478,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.5198834724648973,
+  "base": 0.5163500474157766,
+  "full+gin": 0.5205410216665342,
+  "full": 0.5186775905710803,
+  "mord+gin": 0.5063522666476373,
+  "mord": 0.511363552319572
+ },
+ "stage2": {
+  "d4_l23": 0.503394658992369,
+  "d4_l230": 0.5106640558270765,
+  "d6_l23": 0.5077900994116459,
+  "d6_l210": 0.5043855630921913,
+  "d6_l230": 0.5038024867888022
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": true,
+  "hp": "d4_l23",
+  "valid_score": 0.503394658992369
+ },
+ "test_score": 0.61458383252886,
+ "n_test_scored": 1478,
+ "seconds": 936
+}

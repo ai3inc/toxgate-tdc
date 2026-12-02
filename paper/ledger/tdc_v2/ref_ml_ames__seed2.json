@@ -1,0 +1,23 @@
+{
+ "name": "ames",
+ "seed": 2,
+ "system": "ml",
+ "metric": "roc-auc",
+ "smoke": false,
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 5821,
+ "n_test_rows": 1457,
+ "n_test_scored": 1457,
+ "test_score": 0.8653018465213731,
+ "seconds": 49,
+ "recipe": "github.com/maplightrx/MapLight-TDC as published (train_val in full, no test-molecule removal)"
+}

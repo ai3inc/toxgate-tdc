@@ -1,0 +1,37 @@
+{
+ "name": "ames",
+ "seed": 4,
+ "variant": "A",
+ "metric": "roc-auc",
+ "n_train": 5081,
+ "n_valid": 721,
+ "n_test_rows": 1457,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.8693545866541648,
+  "base": 0.8681747147991872,
+  "full+gin": 0.8754805438349742,
+  "full": 0.8778559149867167,
+  "mord+gin": 0.8789810907954367,
+  "mord": 0.8713080168776371
+ },
+ "stage2": {
+  "d4_l23": 0.8828957649632756,
+  "d4_l230": 0.8819424910142208,
+  "d6_l23": 0.88258321612752,
+  "d6_l210": 0.8828801375214876,
+  "d6_l230": 0.8849273323956869
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": true,
+  "hp": "d6_l230",
+  "valid_score": 0.8849273323956869
+ },
+ "test_score": 0.8613797019718421,
+ "n_test_scored": 1457,
+ "seconds": 987
+}

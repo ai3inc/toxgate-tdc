@@ -1,0 +1,34 @@
+{
+ "name": "herg",
+ "seed": 5,
+ "variant": "B",
+ "metric": "roc-auc",
+ "n_train": 451,
+ "n_valid": 63,
+ "n_test_rows": 132,
+ "n_removed_train": 5,
+ "n_removed_valid": 1,
+ "transform": {},
+ "stage1": {
+  "base": 0.852880658436214,
+  "full": 0.8477366255144033,
+  "mord": 0.882716049382716
+ },
+ "stage2": {
+  "d4_l23": 0.8981481481481481,
+  "d4_l230": 0.9032921810699588,
+  "d6_l23": 0.9218106995884774,
+  "d6_l210": 0.8981481481481481,
+  "d6_l230": 0.8950617283950617
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": false,
+  "hp": "d6_l23",
+  "valid_score": 0.9218106995884774
+ },
+ "test_score": 0.8004418262150221,
+ "n_test_scored": 132,
+ "seconds": 417
+}

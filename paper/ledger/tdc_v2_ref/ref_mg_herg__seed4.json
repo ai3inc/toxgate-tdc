@@ -1,0 +1,23 @@
+{
+ "name": "herg",
+ "seed": 4,
+ "system": "mg",
+ "metric": "roc-auc",
+ "smoke": false,
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 523,
+ "n_test_rows": 132,
+ "n_test_scored": 132,
+ "test_score": 0.8855670103092783,
+ "seconds": 22,
+ "recipe": "github.com/maplightrx/MapLight-TDC as published (train_val in full, no test-molecule removal)"
+}

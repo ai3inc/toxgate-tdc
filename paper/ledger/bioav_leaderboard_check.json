@@ -1,0 +1,104 @@
+{
+ "retrieved_utc": "2026-11-22T00:28:43Z",
+ "page_rows_bioavailability": 20,
+ "page_rows_pgp": 16,
+ "rows_identical_on_both_pages": 16,
+ "identical_rows": [
+  [
+   "MapLight + GNN",
+   0.938,
+   0.002
+  ],
+  [
+   "ZairaChem",
+   0.935,
+   0.006
+  ],
+  [
+   "MapLight",
+   0.93,
+   0.002
+  ],
+  [
+   "SimGCN",
+   0.929,
+   0.01
+  ],
+  [
+   "AttrMasking",
+   0.929,
+   0.006
+  ],
+  [
+   "ContextPred",
+   0.923,
+   0.005
+  ],
+  [
+   "RDKit2D + MLP (DeepPurpose)",
+   0.918,
+   0.007
+  ],
+  [
+   "CNN (DeepPurpose)",
+   0.908,
+   0.012
+  ],
+  [
+   "NeuralFP",
+   0.902,
+   0.02
+  ],
+  [
+   "GCN",
+   0.895,
+   0.021
+  ],
+  [
+   "AttentiveFP",
+   0.892,
+   0.012
+  ],
+  [
+   "Chemprop-RDKit",
+   0.886,
+   0.016
+  ],
+  [
+   "Morgan + MLP (DeepPurpose)",
+   0.88,
+   0.006
+  ],
+  [
+   "Chemprop",
+   0.86,
+   0.036
+  ],
+  [
+   "Euclia ML model",
+   0.845,
+   0.003
+  ],
+  [
+   "Basic ML",
+   0.818,
+   0.0
+  ]
+ ],
+ "page_first": {
+  "model": "MiniMol",
+  "score": 0.942
+ },
+ "zairachem_on_bioavailability_page": 0.935,
+ "zairachem_readme_url": "https://raw.githubusercontent.com/ersilia-os/zaira-chem-tdc/main/README.md",
+ "zairachem_readme_sha16": "ca8fba6c37beac19",
+ "zairachem_readme_bioavailability": [
+  0.74,
+  0.017
+ ],
+ "zairachem_readme_pgp": [
+  0.944,
+  0.002
+ ],
+ "note": "other public sources: a 2022 TDC table lists SimGCN 0.748 and XGBoost 0.700 for this benchmark (arXiv 2204.07532); a mirror site (benchmarklist.com, 2026-05-28) copies the 0.942 page"
+}

@@ -1,0 +1,73 @@
+{
+ "name": "ames",
+ "seed": 5,
+ "protocol": "v2",
+ "metric": "roc-auc",
+ "smoke": false,
+ "iterations": {
+  "screening": 800,
+  "grid": 2000
+ },
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 5075,
+ "n_valid": 727,
+ "n_test_rows": 1457,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+none": 0.8669806434906453,
+  "base+gin": 0.8350488768045575,
+  "base+chem": 0.8648281219654301,
+  "full+none": 0.8804784100472584,
+  "full+gin": 0.8531106363695217,
+  "full+chem": 0.8657991843076325,
+  "mord+none": 0.8775814073930213,
+  "mord+gin": 0.8683886838868389,
+  "mord+chem": 0.8769097559396647,
+  "mapl+none": 0.8785767462937787,
+  "mapl+gin": 0.8486680261539459,
+  "mapl+chem": 0.8689065838026802
+ },
+ "lanes": {
+  "clean": {
+   "selected_features": "full+none",
+   "stage2": {
+    "d4_l23": 0.869715802421182,
+    "d4_l230": 0.8777432511167218,
+    "d6_l23": 0.8772577199456206,
+    "d6_l210": 0.8737214345827669,
+    "d6_l230": 0.8779050948404221
+   },
+   "selected_hp": "d6_l230",
+   "valid_score": 0.8779050948404221,
+   "test_score": 0.8722453934872427,
+   "n_test_scored": 1457
+  },
+  "all": {
+   "selected_features": "full+none",
+   "stage2": {
+    "d4_l23": 0.869715802421182,
+    "d4_l230": 0.8777432511167218,
+    "d6_l23": 0.8772577199456206,
+    "d6_l210": 0.8737214345827669,
+    "d6_l230": 0.8779050948404221
+   },
+   "selected_hp": "d6_l230",
+   "valid_score": 0.8779050948404221,
+   "test_score": 0.8722453934872427,
+   "n_test_scored": 1457
+  }
+ },
+ "selected_transform": "none",
+ "seconds": 622
+}

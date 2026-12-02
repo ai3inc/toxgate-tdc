@@ -1,0 +1,83 @@
+{
+ "name": "lipophilicity_astrazeneca",
+ "seed": 2,
+ "protocol": "v2",
+ "metric": "mae",
+ "smoke": false,
+ "iterations": {
+  "screening": 800,
+  "grid": 2000
+ },
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 2940,
+ "n_valid": 420,
+ "n_test_rows": 840,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+none": 0.6652079081641901,
+  "base+gin": 0.563821115165667,
+  "base+chem": 0.5806979081033598,
+  "full+none": 0.5717183978355812,
+  "full+gin": 0.5307517321670598,
+  "full+chem": 0.5388028191010736,
+  "mord+none": 0.5565641026007778,
+  "mord+gin": 0.5389103361220161,
+  "mord+chem": 0.5630429428503313,
+  "mapl+none": 0.5519071200888389,
+  "mapl+gin": 0.5116435485202361,
+  "mapl+chem": 0.5525282458577631
+ },
+ "lanes": {
+  "clean": {
+   "selected_features": "full+chem",
+   "stage2": {
+    "d4_l23": 0.5357041106602692,
+    "d4_l230": 0.5447955686756244,
+    "d6_l23": 0.5228256410459129,
+    "d6_l210": 0.5497149803645474,
+    "d6_l230": 0.5367585078186816,
+    "d4_l23_mae": 0.5876998592346617,
+    "d4_l230_mae": 0.5858543389654947,
+    "d6_l23_mae": 0.6034129202974227,
+    "d6_l210_mae": 0.598617374774338,
+    "d6_l230_mae": 0.6038067659245716
+   },
+   "selected_hp": "d6_l23",
+   "valid_score": 0.5228256410459129,
+   "test_score": 0.51871876926775,
+   "n_test_scored": 840
+  },
+  "all": {
+   "selected_features": "mapl+gin",
+   "stage2": {
+    "d4_l23": 0.504710452754635,
+    "d4_l230": 0.5153306697992505,
+    "d6_l23": 0.517003539962971,
+    "d6_l210": 0.509013829805249,
+    "d6_l230": 0.5132786079999423,
+    "d4_l23_mae": 0.5427631320176588,
+    "d4_l230_mae": 0.553623540484728,
+    "d6_l23_mae": 0.5635261840681856,
+    "d6_l210_mae": 0.5583422815311686,
+    "d6_l230_mae": 0.5496457018617041
+   },
+   "selected_hp": "d4_l23",
+   "valid_score": 0.504710452754635,
+   "test_score": 0.4634238382246132,
+   "n_test_scored": 840
+  }
+ },
+ "selected_transform": "none",
+ "seconds": 2992
+}

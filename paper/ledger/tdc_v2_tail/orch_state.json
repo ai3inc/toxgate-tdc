@@ -1,0 +1,67 @@
+{
+ "elapsed_h": 2.98,
+ "total": 23,
+ "done": 23,
+ "slots": {
+  "tg-tail-0": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-1": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-2": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-3": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-4": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-5": {
+   "state": "idle",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-6": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-7": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-8": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-9": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-10": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-tail-11": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  }
+ }
+}

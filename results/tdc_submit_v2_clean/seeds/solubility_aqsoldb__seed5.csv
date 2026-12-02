@@ -1,0 +1,1996 @@
+Drug_ID,Y_pred
+"2-{2-[(2,6-dichlorophenyl)amino]phenyl}acetic acid",-4.585946111460477
+"4-[(4-ethoxyphenyl)amino]-N,N-dimethyl-3-nitrobenzene-1-sulfonamide",-4.849886928945603
+mefenamic acid,-4.100490578643632
+"sodium 2-{2-[(2,6-dichlorophenyl)amino]phenyl}acetate",-1.6789720760171403
+flufenamic  acid,-4.465711428395794
+n-(3'-nitrophenyl)anthranilic  acid;  3'-nitrofenamic acid,-3.9742814991402753
+diphenylnitrosamine,-3.8563875477122402
+tolfenamic acid;  n-(2-methyl-3-chlorophenyl)anthranilic  acid,-4.41605277752943
+n-(3-tolyl)anthranilic  acid;  2-(3-tolylamino)benzoic acid,-3.7262643813950236
+"4-(2,4,4-trimethylpentan-2-yl)-N-[4-(2,4,4-trimethylpentan-2-yl)phenyl]aniline",-6.855865334775278
+n-(3-aminophenyl)anthranilic  acid;  3'-aminofenamic acid,-3.3374741680016817
+n-(3-hydroxyphenyl)anthranilic  acid;  3'-hydroxyfenamic acid,-3.172421943683612
+etofenamate,-4.352401081088736
+"N-(1,4-dimethylpentyl)-N'-phenylbenzene-1,4-diamine",-5.488358455376852
+"N-phenylaniline; 2,4,4-trimethylpent-1-ene",-4.758255917933373
+n-(3-chlorophenyl)anthranilic  acid;  3'-chlorofenamic acid,-4.021315755448261
+"(5E)-5-(Diphenylhydrazono)-1,2,3,4-pentanetetrol",-1.6167958746477613
+2-[(4-aminophenyl)amino]-5-nitrobenzene-1-sulfonic acid,-3.103882600961337
+"ethyl N,N-diphenylcarbamate",-4.041727816141381
+n-(3-anisyl)anthranilic  acid;   2-(3-methoxyphenylamino)benzoic acid,-3.6743559922155784
+"benzenamine, 2,4-dinitro-n-phenyl-",-5.068465020129738
+n-phenylanthranilic  acid;  fenamic  acid,-3.4303169644355647
+N-phenylaniline; formaldehyde; propan-2-one,-3.458084490465596
+diphenylamine,-3.6309344377402306
+"3-methyl-1,1-diphenylurea",-3.31810432466096
+"p-(2,4-dinitroaniline)phenol",-4.559293786495902
+2-(3-acetylphenylamino)benzoic acid,-3.713407628296408
+"1-N-phenylbenzene-1,4-diamine",-3.4401644557191418
+bis(nonylphenyl)amine,-6.6086991222928
+reposal,-3.0762260002751534
+Parabanic_Acid,-0.9948483388284581
+"dibenz(a,h)acridine",-6.716117028164879
+"5-hydroxy-5,6-dihydro-4h-2-sulfamoylthieno[2,3-b]thiopyran-7,7-dioxide",-1.7864149596764787
+"4-hydroxy-7,7-dioxo-5,6-dihydro-4H-thieno[5,4-b]thiopyran-2-sulfonamide",-2.0726009046231555
+"7,7-dioxo-4,5,6,7-tetrahydro-2-sulfamoylthieno[2,3-b]thiopyran",-2.3707653855865742
+n-[(2-methylamino)acetyl]dorzolamide,-1.8771843311971743
+ethychlozate,-3.2927440253696387
+tryptazan,-1.4276814849684143
+"disodium 5-{[bis(phenylamino)-1,3,5-triazin-2-yl]amino}-2-[(E)-2-(4-{[bis(phenylamino)-1,3,5-triazin-2-yl]amino}-2-sulfonatophenyl)ethenyl]benzene-1-sulfonate",-3.602491599449821
+boc-phe-his-sta-leu-nh2-2-pyridyl (analog 4),-3.827390994959571
+1-(3-Chlorophthalimido)cyclohexanecarboxamide,-3.1644600075039917
+tolmetin;  2-[1-methyl-2-(4-methylbenzoyl)pyrrol-5-yl]acetic  acid,-2.5740479557284006
+fluconazole,-2.4004403494455717
+"disodium 3,3'-[[6-[bis(2-hydroxyethyl)amino]-1,3,5-triazine-2,4-diyl]bis[imino(3-methoxy-4,1-phenylene)azo]]bis[benzenesulphonate]",-1.2047706120332506
+"5-(benzoylamino)-3-[[5-[[(5-chloro-2,6-difluoro-4-pyrimidinyl)amino]methyl]-1-sulpho-2-naphthyl]azo]-4-hydroxynaphthalene-2,7-disulphonic acid, lithium sodium salt",-1.1978167702816855
+Benzo[cd]indol-2(1H)-one,-3.271054518273084
+"2-oxabicyclo[2.2.2]octan-6-one, 1,3,3-trimethyl-",-1.4880210709040593
+"1h-purin-2-amine, 6-(trifluoromethyl)-",-2.5436648210873622
+"1h-purine, 6-methyl-",-1.1725232108022603
+adenine,-1.6939948059795942
+"1h-purin-8-amine, n,n-dimethyl-",-0.9238618708703801
+6-chloropurine,-1.7057778832310628
+1h-purin-2-amine,-1.816557240766698
+2-methoxypurine,-1.2818777302124624
+6-methoxypurine,-1.3022636176616864
+"1h-purine, 8-(trifluoromethyl)-",-2.022042751086862
+8-hydroxymethylpurine,-1.0363125570133285
+"7h-purine, 2,6-dichloro-7-methyl-",-2.1740790439801794
+1h-purine,-0.8589187044485058
+8-methylpurine,-0.9379573278181439
+"6h-purin-6-one, 2-chloro-1,7-dihydro-7-methyl-,",-1.6202999266555218
+"3,3'-[azoxybis[(2-methoxy-p-phenylene)azo]]bis[4,5-dihydroxynaphthalene-2,7-disulphonic] acid, lithium sodium salt",-1.4204450132265034
+ribavirin,-1.0813058018820416
+diflufenican,-6.246559427546607
+4-[(4-hydroxyphenyl)(pyridin-2-yl)methyl]phenol,-4.028631854916972
+"(-)-(r)-1,2-bis(2,6-dioxopiperazin-4-yl)propane;  nsc-129943;  icrf 159;  razoxane (+/-)",-1.278652000070482
+populin,-1.8549053184251136
+"1-(2,6-difluorophenyl)-1h,3h-thiazolo[3,4-a]benzimidazole;  nsc 625487",-5.352961824831789
+4-Tricyclodecylidene butanal,-4.3996705749758735
+cosalane;  nsc 658586,-6.35451287641523
+"3-(5-imino-3-methyl-4,5-dihydro-1H-pyrazol-1-yl)benzene-1-sulfonic acid",-1.658453872914114
+"oxaprozin;  4,5-diphenyl-2-oxazolepropanoic acid",-4.363533575114803
+cyclooctene,-3.811106442219007
+"4-cycloocten-1-amine, n,n-dimethyl-",-1.4301528965781007
+triamcinolone  acetonide,-3.6789721253217182
+triamcinolone acetonide,-3.769768148108901
+triamcinolone hexacetonide,-5.825968925900563
+triamcinolone hexacetonide,-5.797510546045109
+2-phenyl-1H-imidazole,-2.073850187724811
+1-(4-fluorophenyl)-4-[4-hydroxy-4-(4-methylphenyl)piperidin-1-yl]butan-1-one,-3.991796546267235
+haloperidol,-4.239567240334146
+4-(4-hydroxy-4-phenylpiperidin-1-yl)-1-phenylbutan-1-one,-3.5097647751157965
+4-[4-hydroxy-4-(4-methylphenyl)piperidin-1-yl]-1-phenylbutan-1-one,-3.7481123090947635
+4-[4-(4-fluorophenyl)-4-hydroxypiperidin-1-yl]-1-phenylbutan-1-one,-3.7464396362479575
+4-[4-(4-chlorophenyl)-4-hydroxypiperidin-1-yl]-1-phenylbutan-1-one,-4.066335540544769
+"1-butanone, 1-(4-fluorophenyl)-4-(4-hydroxy-4-ph",-3.70018048756653
+bromperidol,-4.377325256204019
+1-(4-fluorophenyl)-4-[4-(4-fluorophenyl)-4-hydroxypiperidin-1-yl]butan-1-one,-4.019329336236669
+"7-methyl-3,4-dihydro-2H-1,5-benzodioxepin-3-one",-1.8698060013136946
+"5-[2-(2-aminopurin-9-yl)ethyl]-1,3-dioxan-2-one",-2.387379465194747
+bentazone,-2.3889448899002512
+"pyran, 2,2'-oxybis[tetrahydro-6-methyl-",-3.087787210803695
+2-chloro-4-[(4'-acetylpiperazin-1'-yl)carbonyl)ethenyl]phenyl  indol-5''-yl  sulfide,-5.546039197134791
+"(3S)-3-hydroxy-4,4-dimethyloxolan-2-one",-0.1704898531559766
+3-acetyloxolan-2-one,-0.08617262457366878
+"3-furancarboxylic acid, tetrahydro-3-methyl-2-ox",-0.21938308795388659
+"3-furancarboxylic acid, tetrahydro-2,2-dimethyl-",-0.6468352955195383
+"2-furanacetic acid, tetrahydro-2-methyl-5-oxo-,",-1.2176389441371755
+5-pentyloxolan-2-one,-2.3795381467777372
+"d-glucuronic acid, .gamma.-lactone",-0.1772326871496035
+5-hexyl-5-methyldihydrofuran-2(3H)-one,-3.4421440169546615
+5-heptyloxolan-2-one,-3.678450872982624
+oxolan-2-one,0.05675980890014074
+"d-glycero-d-gulo-heptonic acid, .gamma.-lactone",-0.2555141806504744
+furaltadone,-2.405663903883507
+"bis(1,3-benzothiazol-2-ylsulfanyl)(tert-butyl)amine",-6.288704141661161
+"2,3,4-Tris(6-diazo-5,6-dihydro-5-oxo-1-naphthalenesulfonyloxy)benzophenone",-6.330310332251884
+dechlorane plus,-7.572446539527192
+"2-benzothiazolesulfenamide, n,n-dicyclohexyl-",-5.622309522507292
+methylcyclopentane,-2.9478235067012974
+cyclopentylproprionic acid,-1.6891102319551607
+3-(3-ethylcyclopentyl)propanoic acid,-2.5691638216364927
+"1,1,2,2,3,3,4-heptafluorocyclopentane",-2.845012320900607
+cycloleucine,-0.02055247997541416
+propylcyclopentane,-4.23065720228756
+"cyclopentane, pentyl-",-5.048694744968891
+cyclopentane,-2.921171130735943
+methoxycyclopentane,-0.8763851388635402
+d-Camphoric_Acid,-1.4264126502268735
+camphoric acid,-1.4495618734220908
+prostaglandin f2alpha;  dinoprost,-3.0069731774924326
+"1,1,3-trimethylcyclopentane",-3.8804768643981165
+"acetic acid, (cyclopentyloxy)-",-0.5132770215515506
+pyrazolynate,-5.728672103212789
+"leptophos, o-analog",-5.364680758528574
+sodium 3-[[4-[(2-ethoxy-5-methylphenyl)azo]-1-naphthyl]azo]benzenesulphonate,-4.355273808465704
+"4-(4-bromo-2-fluorophenylamino)-n-(2-hydroxyethoxy)-1,5-dimethyl-6-oxo-1,6-dihydropyridine-3-carboxamide",-3.0535423595533873
+"4-(4-bromo-2-fluorophenylamino)-5-fluoro-1-methyl-6-oxo-1,6-dihydropyridine-3-carboxamide",-3.846419320004782
+"4-(4-bromo-2-fluorophenylamino)-1,5-dimethyl-6-oxo-1,6-dihydropyridine-3-carboxylic acid methoxyamide",-3.8751651576364594
+"4-(4-bromo-2-fluorophenylamino)-n-ethoxy-1,5-dimethyl-6-oxo-1,6-dihydropyridine-3-carboxamide",-4.427788191161062
+"4-(4-bromo-2-fluorophenylamino)-5-fluoro-1-methyl-6-oxo-1,6-dihydropyridine-3-carboxylic acid ethoxyamide",-4.494215512506736
+alpha-cyclodextrin;  alfadex,-1.2742959781110348
+"4-nitro-2,6,7-trioxa-1$l^{5}-phosphabicyclo[2.2.2]octane 1-oxide",-1.058910432021771
+3-hydroxy-5-methylisoxazole,-0.12915781653747055
+"benzeneethanamine, n-(phenylmethyl)-",-2.998833978939479
+fenpiclonil,-5.0621365522035005
+"indeno(1,2,3-cd)pyrene",-8.384954201407057
+"1,2,3,6,7,8-hexahydropyrene",-5.7863202204271245
+"tris(tris(2-hydroxyethyl)azanium) 2-(cyanoamino)-5-{2-[4-({4-[2-(6,8-disulfonatonaphthalen-2-yl)diazen-1-yl]-2-methoxyphenyl}carbamoyl)phenyl]diazen-1-yl}-6-hydroxypyrimidin-4-olate",-1.1339322032588761
+flumethazide,-2.322934492390547
+1-(3-methoxyphenyl)-~{N}-[1-(2-methoxyphenyl)propan-2-yl]propan-2-amine,-4.008752360134617
+1-(2-methoxyphenyl)-N-[1-(2-methoxyphenyl)propan-2-yl]propan-2-amine,-3.886891560746786
+4-[4-[[4-chloro-3-(trifluoromethyl)phenyl]carbamoylamino]phenoxy]-N-methylpyridine-2-carboxamide,-6.322705438875992
+"1,3-dihydro-2-benzofuran-1,3-dione",-2.3776764754252535
+"2-benzofuran-1,3-dione; 2-(2-hydroxyethoxy)ethanol",-0.7884123798066487
+"tetrachloro-1,3-dihydro-2-benzofuran-1,3-dione",-5.6040086096023005
+"1,3-dioxo-1,3-dihydro-2-benzofuran-5-carboxylic acid",-2.608174351611072
+6-mercaptopurine;  6-purinethione,-2.0123657703570172
+2-aminopurine-6-thione;  thioguanine,-2.5759441731527697
+mepanipyrim;  2-anilino-4-methyl-6-(1-propynyl)pyrimidine,-3.5540737830711775
+pyrimethanil,-3.104060507374466
+"spiro[5,6-dihydroimidazo[2,3-b][3]benzazepine-11,4'-piperidine]-3-carboxamide",-1.835970461288862
+acyclovir  ester  x;  omega-acyclovir (4-morpholin-4-ylmethyl)benzoate,-2.2602390251732762
+terazosin,-2.6883194944022066
+"2-ethylhexyl 4-({bis[(4-{[(2-ethylhexyl)oxy]carbonyl}phenyl)amino]-1,3,5-triazin-2-yl}amino)benzoate",-7.05948645238521
+"2-ethylhexyl 4-[(4-{[4-(tert-butylcarbamoyl)phenyl]amino}-6-[(4-{[(2-ethylhexyl)oxy]carbonyl}phenyl)amino]-1,3,5-triazin-2-yl)amino]benzoate",-6.866048503184464
+"13-ethyl-3-methoxy-1,4,6,7,8,9,11,12,13,14,15,16-dodecahydro-17H-cyclopenta[a]phenanthren-17-one (non-preferred name)",-5.063819034820166
+"3-methoxyestra-2,5(10)-dien-17-one",-4.881073576300885
+"1,3-dipropyl-8-(3-noradamantyl)xanthine",-4.702192165387233
+maleic hydrazide,-0.6037124689087081
+dieldrin,-5.906047399445411
+1-nitrosonaphthalen-2-ol,-2.735576276531236
+quizalofop-p-tefuryl,-5.666897208994813
+"disodium 1,4-bis(4-phenylsulfonyloxybutan-2-ylimino)anthracene-9,10-diolate",-1.7668120941785106
+"4-methyl-3a,4,7,7a-tetrahydro-2-benzofuran-1,3-dione",-1.7549067303980899
+"1,2,3,6-tetrahydrophthalic anhydride",-1.5307903130124738
+"5-methyl-3a,4,7,7a-tetrahydro-2-benzofuran-1,3-dione",-2.0180094843711656
+8-methyl-2-morpholin-4-yl-7-(pyridin-2-ylmethoxy)chromen-4-one,-4.2552845003012445
+o-[(4-morpholinomethyl)benzoyl]metronidazole,-2.9360043089346095
+"ethyl 1-(4-methoxyphenyl)-7-oxo-6-[4-(2-oxopiperidin-1-yl)phenyl]-1H,4H,5H,6H,7H-pyrazolo[3,4-c]pyridine-3-carboxylate",-5.722059308123983
+sulfaquinoxaline,-3.460744353333273
+"1,4-xylene 4-(methoxycarbonyl)benzoic acid 4-methylbenzoic acid benzoic acid 1,2,4-trimethyl benzene-1,2,4-tricarboxylate 1,2-dimethyl 4-methylbenzene-1,2-dicarboxylate 1,2-dimethyl benzene-1,2-dicarboxylate 1,3-dimethyl benzene-1,3-dicarboxylate 1,4-dimethyl 2-[4-(methoxycarbonyl)phenyl]benzene-1,4-dicarboxylate 1,4-dimethyl benzene-1,4-dicarboxylate 1-[4-(methoxycarbonyl)phenyl]methyl 4-methyl benzene-1,4-dicarboxylate 1-methyl 4-(4-methylphenyl)methyl benzene-1,4-dicarboxylate 2,6-dimethyl 9-oxo-9H-fluorene-2,6-dicarboxylate [4-(methoxycarbonyl)phenyl]methyl 4-methylbenzoate methyl 1-methyl-6-oxo-6H-benzo[c]chromene-4-carboxylate methyl 2-[4-(methoxycarbonyl)phenyl]-4-methylbenzoate methyl 2-[4-(methoxycarbonyl)phenyl]benzoate methyl 3-[4-(methoxycarbonyl)phenyl]benzoate methyl 4-(dimethoxymethyl)benzoate methyl 4-(hydroxymethyl)benzoate methyl 4-[4-(methoxycarbonyl)phenyl]benzoate methyl 4-formylbenzoate methyl 4-methylbenzoate methyl benzoate",-5.867981343237534
+"l-365,209, analog 2;  (cyclic hexapeptide)",-4.0746857073163705
+"(1E,5E,9E)-cyclododeca-1,5,9-triene",-4.421228502783439
+"disodium 2-amino-4,6-dinitrophenol 4-nitroaniline 8-{2-[(1E)-2-oxido-4-oxocyclohexa-2,5-dien-1-ylidene]hydrazin-1-yl}-3,6-disulfonaphthalen-1-olate iron",-1.2573925718034802
+"5-ethyl-8-oxo-[1,3]dioxolo[4,5-g]quinoline-7-carboxylic acid",-3.0832491097458936
+"2-phenyl-4,5-dihydro-1H-imidazole",-0.859418231069786
+4-[[2-methoxy-4-[(4-nitrophenyl)azo]phenyl]azo]phenol,-6.600019331410435
+trisodium 2-hydroxy-5-({5-methyl-4-[(4-nitro-2-sulfonatophenyl)diazenyl]-2-(3-sulfonatopropoxy)phenyl}diazenyl)benzoate,-1.0637200077343936
+"1h-indole, 2,3-dihydro-",-1.3755453965999414
+"3-{[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoyl]oxy}-2,2-bis({[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoyl]oxy}methyl)propyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoate",-7.848360407147851
+sodium 1-benzylpyridin-1-ium-3-carboxylate chloride,-0.5902210162732896
+1-benzyl-3-carbamoylpyridin-1-ium chloride,-0.7788984931101404
+9-methyl-9-azabicyclo[3.3.1]nonan-3-one,-0.4588045181839971
+"disodium 2,5-dichloro-4-{3-methyl-5-oxo-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]-4,5-dihydro-1H-pyrazol-1-yl}benzene-1-sulfonate",-1.162775780134014
+"p-[4,5-dihydro-4-[[2-methoxy-5-methyl-4-[[2-(sulphooxy)ethyl]sulphonyl]phenyl]azo]-3-methyl-5-oxo-1H-pyrazol-1-yl]benzenesulphonic acid, sodium salt",-1.108997631878827
+"1H-Pyrazole-3-carboxylic acid, 4,5-dihydro-5-oxo-1-(4-sulfophenyl)-4-[(4-sulfophenyl)azo]-, reaction products with guanidine hydrochloride N,N'-bis(mixed Ph, tolyl and xylyl) derivs.",-1.4819358657424908
+"disodium 2-[(E)-2-[3-methyl-5-oxo-1-(4-sulfonatophenyl)-4,5-dihydro-1H-pyrazol-4-yl]diazen-1-yl]benzoate",-1.5354946001340082
+"5-methyl-2-phenyl-4-(phenyldiazenyl)-2,4-dihydro-3H-pyrazol-3-one",-4.918510281124314
+"calcium 4,5-dichloro-2-[(E)-2-[3-methyl-5-oxo-1-(3-sulfonatophenyl)-4,5-dihydro-1H-pyrazol-4-yl]diazen-1-yl]benzene-1-sulfonate",-3.4899917171715416
+"trisodium 5-oxo-1-(4-sulfonatophenyl)-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]-4,5-dihydro-1H-pyrazole-3-carboxylate",-1.3081733617507847
+"disodium 4,5-dichloro-2-[(E)-2-[3-methyl-5-oxo-1-(3-sulfonatophenyl)-4,5-dihydro-1H-pyrazol-4-yl]diazen-1-yl]benzene-1-sulfonate",-1.1192376099871686
+"disodium 4-{4-[(E)-2-[5-(2-bromoprop-2-enamido)-2-sulfonatophenyl]diazen-1-yl]-3-methyl-5-oxo-4,5-dihydro-1H-pyrazol-1-yl}-2,5-dichlorobenzene-1-sulfonate",-1.4630756289206626
+"4-[4-[[2,5-dimethoxy-4-[[2-(sulphooxy)ethyl]sulphonyl]phenyl]azo]-4,5-dihydro-3-methyl-5-oxo-1H-pyrazol-1-yl]benzenesulphonic acid, sodium salt",-1.0797506278778433
+"2,5,7,10,11,14-hexaoxa-1,6-distibabicyclo[4.4.4]tetradecane",-1.6407835138377318
+"5-nitropyrimidine-2,4,6-triamine",-2.6406436959518635
+"pyrimidine, 2-(methylthio)-",-0.9348040923925378
+etrimfos,-3.108328094548488
+5-(aminomethyl)-2-methylpyrimidin-4-amine,-0.4222047308637607
+"2,6-dimethyl-4-pyrimidinamine",-0.7354085597419878
+"4-pyrimidinamine, 5-ethyl-2,6-dipropyl-",-2.9106673847753037
+2-chloro-4-methyl-6-(dimethylamino)pyrimidine,-1.2630629446173
+diazinon,-3.8088149336927843
+bupirimate,-2.5758035326919675
+"4,6-dichloro-5-nitro-2-(propylsulfanyl)pyrimidine",-5.061947046161367
+crimidine;  2-chloro-4-dimethylamino-6-methylpyrimidine,-1.4121252138494642
+"4,6-dichloropyrimidine",-1.5491515328318652
+"2-pyrimidinecarboxamide, 4,6-dimethyl-",-1.2670818455006856
+pirimiphos-methyl,-3.160857031822429
+tebupirimfos,-4.314330332002044
+pirimicarb,-1.5710154281914563
+pirimiphos ethyl,-3.849840373056449
+pyrimidine,0.4958272796006173
+"2-amino-4,6-dimethylpyrimidine",-0.7804257635779206
+"1-(1-phenylpyrazolo[4,5-b]quinoxalin-3-yl)propane-1,2,3-triol",-2.548646191927996
+ethyl 2-sulfanylidene-1~{H}-pyrimidine-5-carboxylate,-2.3479130923444016
+Pyromellitic dianhydride,-3.650327153021854
+omeprazole,-4.1233325517402895
+chlormezanone,-2.1554720833255363
+"2,4a,5,8a-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl formate",-4.640020292880122
+2-(4-{2-[4-(oxiran-2-ylmethoxy)phenyl]propan-2-yl}phenoxymethyl)oxirane,-4.92330480708834
+"2,2'-{propane-2,2-diylbis[(2,6-dibromo-4,1-phenylene)oxymethylene]}dioxirane",-7.367067124078366
+Doramectin,-5.715346036436079
+chenodeoxycholic acid,-5.16794732436575
+hyocholic acid,-4.296486499399252
+ursodeoxycholic acid,-5.149471169379299
+glycocholic acid,-3.36530776077691
+"4-(3,6-dihydroxy-10,13-dimethyl-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-17-yl)pentanoic acid",-5.138449943746881
+lithocholic acid,-5.640990331088719
+lithocholic  acid;  3alpha-hydroxy-5beta-cholanoic  acid,-5.690737615826659
+cholic  acid,-4.248648545011964
+cholic acid,-4.31063164597917
+7-alpha-hydroxy-5beta-cholanoic  acid,-5.6123430644405685
+deoxycholic_acid,-4.994854959981926
+glycochenodeoxycholic acid,-4.389455784030433
+chenodeoxycholic  acid;  chenodiol,-5.150128499271788
+Glycocholic_Acid,-3.4135392418905135
+deoxycholic acid,-5.054941103625076
+glycoursodeoxycholic acid,-4.431656962390133
+hyocholic  acid,-4.338414998196462
+"(2S,4S)-4-cyclohexylpyrrolidine-2-carboxylic acid hydrochloride",-1.2103681309484426
+"2,2'-vinylenebis[5-methylbenzoxazole]",-5.862001357550126
+flumequine,-3.643868676161644
+(5Z)-cyclohexadec-5-en-1-one,-4.731328217526703
+ferimzone,-4.09833166732548
+ferimzone,-4.148310941384269
+1-(2-methylmorpholin-4-yl)sulfonyl-3-(6-bicyclo[2.2.1]-2-heptenylmethyl)urea,-2.397657302698447
+hexachlorocyclohexane,-5.693825591689477
+(2-{[(2E)-2-cyano-2-{[4-(diethylamino)phenyl]methylidene}acetyl]oxy}ethyl)(3-{[(2E)-2-cyano-2-{[4-(diethylamino)phenyl]methylidene}acetyl]oxy}propyl)dimethylazanium chloride,-3.1422748920570145
+(4R)-4-methyl-2-propyloxan-4-yl acetate (4S)-4-methyl-2-propyloxan-4-yl acetate,-4.35890158391509
+cyclophosphamide,-1.2159731827265317
+"1,3-dipropyl-8-(3-oxocyclopentyl)xanthine",-2.966005778433048
+3-hydroxy-2-methyl-1-(4-methylphenyl)pyridin-4-one,-2.629148669578832
+3-hydroxy-2-methyl-1-phenylpyridin-4-one,-2.232766073454338
+"4-({3,5-bis[(2,6-di-tert-butyl-4-hydroxyphenyl)methyl]-2,4,6-trimethylphenyl}methyl)-3,5-di-tert-butylphenol",-8.222307452453558
+Acid Black 52,-3.193896905004424
+"5,5-spirononamethylenebarbituric acid",-3.520916430997926
+"[1,3,8,16,18,24-hexabromo-2,4,9,10,11,15,17,22,23,25-decachloro-29H,31H-phthalocyaninato(2-)-N29,N30,N31,N32]copper",-7.583618721298427
+"29H,31H-phthalocyaninato(2-)-N29,N30,N31,N32 copper",-6.667928000549692
+Cinchonidine,-3.2760955691811104
+quinine,-3.6182382853268065
+6-[Hydroxy(4-quinolinyl)methyl]quinuclidine-3-carboxylic acid,-2.178002998306157
+3-Methylbutyl 6-[hydroxy(4-quinolinyl)methyl]quinuclidine-3-carboxylate,-3.5867474007477327
+6'-methoxycinchonan-9-ol sulfate (salt),-2.1082861815189893
+6'-methoxycinchonan-9-ol,-3.695056514847329
+6'-methoxycinchonan-9-ol,-3.623718588034444
+(5-ethynyl-1-azabicyclo[2.2.2]octan-7-yl)-(6-methoxyquinolin-4-yl)methanol,-3.2614095078118743
+quinine,-3.702222518296901
+6-[Hydroxy(6-methoxy-4-quinolinyl)methyl]quinuclidine-3-carboxylic acid,-2.4573967304369857
+hydroquinine,-3.6599981344518526
+cinchonan-9-ol,-3.287204473602163
+Hydrocinchonine,-3.3906783344220246
+"1-chloro-2,4-dinitronaphthalene",-5.278268493669923
+2-amino-5-hydroxynaphthalene-1-sulfonic acid,-2.185533104348573
+1-napthoic acid,-2.9276144764784444
+7-aminonaphthalene-1-sulfonic acid,-2.2269874507538168
+1-Iodonapthalene,-4.900925178666936
+2-naphthoic acid,-2.9620383080083768
+6-aminonaphthalene-2-sulfonic acid,-2.251291055006647
+2-(2-naphthyloxy)ethanol,-2.3596174841529125
+1-amino-2-naphthalenesulfonic  acid,-2.3620505132590996
+"1-naphthoic acid, 4-ethoxy-",-3.366887628157496
+6-hydroxy-2-naphthoic acid,-2.8495360056395276
+"naphthalene-1,3-diol",-2.2586706062059916
+"1,2,3,4-tetrachloronaphthalene",-6.886607551825037
+Carbaryl,-3.0384496155572243
+naproxen carbamoylmethyl ester;  naproxen  ester va,-3.086683456331591
+"naproxen (n,n-dimethylcarbamoyl)methyl ester",-3.579782520832031
+"naproxen (n,n-diethylcarbamoyl)methyl ester",-4.456878949600047
+naproxen ester ve;  naproxen [n-(2-hydroxyethyl)-n-methyl-carbamoyl]methyl ester,-2.7199052266330384
+naproxen 2-(2-aminoacetoxy)ethyl ester,-2.814350982774095
+naproxen 1-(2-aminoacetoxy)ethyl ester,-3.0533490879554512
+"naproxen [n,n-bis(2-hydroxyethyl)carbamoyl]methyl ester",-2.151910640330996
+naproxen ester vd; naproxen [n-(carbamoylmethyl)-n-(methyl)carbamoyl]methyl ester,-2.5467855946512423
+"(E)-N,6,6-trimethyl-N-(naphthalen-1-ylmethyl)hept-2-en-4-yn-1-amine",-4.553152391592768
+1-methylnaphthalene,-4.062183856524901
+1-chloronaphthalene,-4.084319943229529
+2-methylnaphthalene,-4.138041026524567
+2-chloronaphthalene,-4.265177403387769
+1-naphthylamine,-2.522362362067855
+1-isothiocyanonaphthalene,-4.944944540723291
+"1,4-dimethylnaphthalene",-4.476826618710829
+"1,3-dimethylnapthalene",-4.287005508757623
+"2,6-dimethylnaphthalene",-4.728142087821395
+2-naphthol,-2.365310896672034
+"2,3,6-trimethylnaphthalene",-5.181437300087483
+2-ethylnaphthalene,-4.586765960021014
+1-ethylnaphthalene,-4.297213895421419
+1-naphthalenemethanol,-2.2858069211780507
+N-(N-Methylcarbamimidoyl)-2-naphthalenesulfonamide,-2.283964071709245
+"1-naphthalenebutanoic acid, .gamma.-oxo-",-3.11327983769901
+"naproxen,  derivat 3b",-4.533826402583129
+"naproxen,  derivat 3c",-4.6799544461563745
+1-fluoronaphthalene,-3.518758490605218
+naproxen-derivat 3f,-5.1023919537889695
+3-{3-[(2-ethylhexyl)oxy]propyl}-1-{5-[({3-[(2-ethylhexyl)oxy]propyl}carbamoyl)amino]naphthalen-1-yl}urea,-5.8063011601982755
+"1,4,5-trimethylnaphthalene",-4.773280039189254
+2-nitroso-1-naphthol,-3.835398260945162
+"1,5-dihydroxynaphthalene;  1,5-naphthalenediol",-2.253016419795658
+4-(diethylamino)-2-(4-methoxynaphthalen-1-yl)butan-2-ol,-3.537619488597368
+"2,3-dichloronaphthalene",-5.239201641329879
+"1,7-dichloronaphthalene",-5.1051937200745865
+"1,5-dichloronaphthalene",-4.960903827909954
+2-naphthyl  isothiocyanate; 2-isothiocyanatonaphthalene,-5.073410460150176
+1-(2-naphthyl)ethanone,-3.3665317067665703
+"imidodicarbonimidic diamide, n-2-naphthalenyl-",-2.1645706852651734
+2-naphthoxyacetic acid,-2.798382699670939
+1-(4-chloronaphthalen-1-yl)-2-dimethylaminoethanol,-2.9092484769414946
+"8-hydroxy-5,7-dinitronaphthalene-2-sulfonic acid",-2.609467052618238
+heptachloronaphthalene,-8.214460056763416
+heptyl 2-(6-methoxynaphthalen-2-yl)propanoate,-6.137088549523197
+2-oxopropyl 2-(6-methoxynaphthalen-2-yl)propanoate,-4.334777008790001
+hex-3-ynyl 2-(6-methoxynaphthalen-2-yl)propanoate,-5.55167071660685
+"glycine, n-naphthalene-2-sulfonyl)-",-2.3837384108584656
+naproxen,-3.5416564840265954
+"glycine, n-[n-(2-naphthalenylsulfonyl)glycyl]-",-2.0595063675526624
+methyl 2-(6-methoxynaphthalen-2-yl)propanoate,-4.36175536304129
+naphthalen-1-ol,-2.2923035404207663
+3-hydroxynaphthalene-2-carboxylic acid,-2.7156807157171174
+naproxen,-3.5614910684843117
+naphthalene-2-sulfonic acid,-2.0910978272139933
+Terbinafine hydrochloride,-1.5139601290838507
+"2,6-dimethyl naphthalene-2,6-dicarboxylate",-3.7007448299438352
+"1-naphthalenepropanoic acid, .beta.-amino-, (ñ)",-1.667338158279805
+1-(naphthalen-1-yl)ethan-1-one,-3.303935371683869
+"1,2-bis(propan-2-yl)naphthalene",-6.00269359077605
+2-amino-1-naphthalenesulfonic acid; tobias acid,-2.4030034774068296
+2-hydroxynaphthalene-1-carbaldehyde,-2.966121401573856
+"2,7-naphthalenedisulfonic acid, 1-amino-",-1.9000562221247708
+"1,6-naphthalenedisulfonic acid, 4-amino-",-1.910392594419519
+"naphthalene-1,8-diamine",-2.19417335848553
+"2-naphthalenebutanoic acid, .gamma.-oxo-",-3.177490810972917
+"1,6-naphthalenedisulfonic acid",-2.0240073973214594
+propranolol,-2.5568375756975574
+1-bromonaphthalene,-4.539692111323494
+2-naphthylamine,-2.608744541078166
+2-[(~{Z})-(2-hydroxynaphthalen-1-yl)methylideneamino]guanidine,-2.4179523729814383
+"2,4-pentanediol, 2-methyl-4-(1-naphthalenyl)-",-3.547535538637098
+"2,3-naphthalenediol",-2.1126394473861483
+1-(propan-2-yl)naphthalene; 2-(propan-2-yl)naphthalene,-4.801887402023962
+"sodium hydrogen 4-amino-5-hydroxynaphthalene-2,7-disulfonate",-0.6386822170962367
+methyl(naphthalen-1-ylmethyl)amine,-2.042154380611766
+"1,4-dichloronaphthalene",-4.915983217518342
+naphthalene,-3.5854137987918206
+6-amino-4-hydroxynaphthalene-2-sulfonic acid,-1.9950723896983447
+"1-naphthalenecarboxylic acid, 2-chloro-",-3.6094219044756195
+"naphthalene-1,5-diamine",-2.152222623063988
+"phosphonic acid, 1-naphthalenyl-",-1.5575322895728099
+2-naphthyl  acetate,-3.4835988145717307
+1-nitro-2-naphthol,-3.6818213450132724
+propan-2-yl 2-(6-methoxynaphthalen-2-yl)propanoate,-4.796389466142232
+"2,6-dihydroxynaphthalene",-2.302573840472273
+"1,2-dichloronaphthalene",-5.195253882565432
+"1,8-dichloronaphthalene",-4.8719449232485665
+N-naphthalen-2-yl-2-sulfanylacetamide,-3.4230589417570805
+1-Nitronaphthalene,-3.7907419946125467
+1-Methoxy-4-nitronaphthalene,-4.010648859096145
+ethyl 2-(6-methoxynaphthalen-2-yl)propanoate,-4.499958237406036
+propyl 2-(6-methoxynaphthalen-2-yl)propanoate,-4.691113762871451
+butyl 2-(6-methoxynaphthalen-2-yl)propanoate,-5.324895836836006
+2-hydroxyethyl 2-(6-methoxynaphthalen-2-yl)propanoate,-3.166722130947682
+tert-butyl 2-(6-methoxynaphthalen-2-yl)propanoate,-5.27341392772559
+"naphthalene, 2-(2-methylpropoxy)-",-4.548668269324554
+"2,7-dichloronaphthalene",-5.340930880438718
+pentyl 2-(6-methoxynaphthalen-2-yl)propanoate,-5.655578232465228
+2-hydroxypropyl 2-(6-methoxynaphthalen-2-yl)propanoate,-3.783734276581442
+3-hydroxypropyl 2-(6-methoxynaphthalen-2-yl)propanoate,-3.865385040227774
+7-amino-4-hydroxynaphthalene-2-sulfonic acid,-1.9518747935794216
+"1-naphthalenecarboxylic acid, 8-nitro-",-3.230852141488924
+"imidodicarbonimidic diamide, n-1-naphthalenyl-",-2.354119396818645
+"naphthalene, 1-methoxy-",-3.4137104813851145
+"1,2,3,5-tetrachloronaphthalene",-6.8253430333979965
+"1,3,5,7-tetrachloronaphthalene",-6.892032534746119
+hexyl 2-(6-methoxynaphthalen-2-yl)propanoate,-5.898680270336726
+1-napthylthiourea,-3.1750062892861726
+2-Methyl-1-nitronaphthalene,-4.216355877011691
+octachloronaphthalene,-9.112816214483653
+"2,3-dihydroxypropyl 2-(6-methoxynaphthalen-2-yl)propanoate",-2.628709307865564
+2-(6-Methoxy-2-naphthyl)propionic acid (e)-3-hexenyl ester,-5.888242901739895
+2-bromonaphthalene,-4.733490927496879
+"1-naphthalenecarboxylic acid, 2-hydroxy-",-2.726627545527325
+2-Nitronaphthalene,-4.0440665872580155
+"1,3,7-trichloronaphthalene",-6.128225198986006
+"2,3,6-trichloronaphthalene",-6.294902130487721
+"1,4,6,7-tetrachloronaphthalene",-6.694237840847795
+8-aminonaphthalene-2-sulfonic acid,-2.069945624737562
+"1,3,5,8-tetrachloronaphthalene",-6.637658505167674
+4-(6-methoxynaphthalen-2-yl)butan-2-one,-4.2192762840371945
+1-bromo-2-naphthyl  isothiocyanate;  1-bromo-2-isothiocyanatonaphthalene,-5.933879016728546
+2-amino-7-naphthalenesulfonic  acid,-1.9657949332618159
+"n,n-diethyl-2-(1-naphthalenyloxy)propanamide",-3.799422952744
+1-amino-6-naphthalenesulfonic  acid;  5-amino-2-naphthalenesulfonic acid,-1.88008617308262
+1-amino-3-naphthalenesulfonic  acid,-2.190914138443463
+2-isopropyl naphthalene,-5.031006433646589
+2-amino-5-naphthalenesulfonic  acid;  6-amino-1-naphthalenesulfonic acid,-2.1508474232434125
+1-amino-5-naphthalenesulfonic  acid,-2.1438836087391366
+1-amino-4-naphthalenesulfonic  acid;  4-amino-1-naphthalenesulfonic acid,-2.196053101090881
+1-amino-8-naphthalenesulfonic  acid,-2.266800877478423
+"1,2-naphthalenedione, 1-oxime",-3.806355307232213
+"1,3,6-naphthalenetrisulfonic acid, 4-amino-",-1.7913337110679524
+"1-naphthalenamine, n-ethyl-",-3.5188330574595126
+naphthaleneacetic acid,-2.413517287598747
+"1,5-dimethylnaphthalene",-4.3934273214933715
+"2,3-dimethylnaphthalene",-4.42875152265316
+"dimethyl 2,5-dioxocyclohexane-1,4-dicarboxylate",-1.4447454592362425
+npa (naptalam),-4.554817448611913
+"benzamide, n-hydroxy-n-1-naphthalenyl-",-4.550993051443974
+"2,2'-oxybis(5,5-dimethyl-1,3,2-dioxaphosphinane) 2,2'-disulfide",-3.914324618657576
+"1,2,3-thiadiazole-4-carboxylic acid, 5-methyl-",-0.8204027499538371
+bitertanol,-4.972658496100358
+prednisone-21-acetate,-4.087631428898943
+prednisone,-3.0493788055329984
+"1,3-diethyl-1,3-diphenylurea",-4.239850839463954
+"diphenylurea, sym",-3.844314275994082
+"amicarbalide;  n,n'-di(3-amidinophenyl)urea",-2.6315117018742167
+"1,3-bis(4-ethoxyphenyl)urea",-4.752652069177037
+4-(3-phenylureido)phenyl  acetate;  acetic acid 4-(3-phenylureido)phenyl ester,-4.1764094063817625
+"1,3-dimethyl-1,3-diphenylurea",-3.7522710302185387
+"1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea",-5.880888529728746
+amicetin,-1.9136008972811502
+"4,4'-cyclohexane-1,1-diylbis(2-methylphenol)",-5.154378024225261
+"spiro-5,5-undecamethylenebarbituric acid",-4.322864289009785
+pimaricin;  natamycin,-1.6795916893133793
+Natamycin,-1.8820377230929448
+epitiostanol,-5.370715595066905
+phenyl  5-fluorouracil-1-carboxylate;  1-phenyloxycarbonyl-5-fluorouracil,-3.0007767948407933
+"2h-purine-2-thione, 1,3-dihydro-",-2.057963684453612
+"5,5-dimethyl-1,3-cyclohexanedione",-0.85115072121583
+"3-aziridin-1-yl-2,4-dinitro-(n-cyclopropyl)benzamide",-3.347971285360618
+"1,2,4-thiadiazolidine-3,5-dithione",-1.8680777281754721
+7h-benzo[c]phenothiazine,-6.390198451761402
+"4,5,7-Trichloro-2,1,3-benzothiadiazole",-5.0668216572727705
+"2H-1,3-dioxol-2-one",-0.4452557251890702
+"1h-azepine, hexahydro-1-[(benzoyloxy)acetyl]-",-2.898524203122938
+2-phenylethyl 2-phenylacetate,-4.303537513031166
+4'-((6-hydroxy-m-tolyl)azo)acetanilide,-3.9587532249901534
+4-methyl-2-[(2-nitrophenyl)diazenyl]phenol,-4.385234259959394
+"2,3-dimethylphenol; 2,4-dimethylphenol; 2,5-dimethylphenol; 2,6-dimethylphenol; 3,4-dimethylphenol; 3,5-dimethylphenol",-4.465098784399563
+Longifolene,-5.866007325003684
+"trisodium 7-[[2-[(aminocarbonyl)amino]-4-[(4-amino-6-chloro-1,3,5-triazin-2-yl)amino]phenyl]azo]naphthalene-1,3,5-trisulphonate",-0.7659209082543922
+"trisodium 7-{2-[2-(carbamoylamino)-4-{[4-({2-[2-(ethenesulfonyl)ethoxy]ethyl}amino)-6-fluoro-1,3,5-triazin-2-yl]amino}phenyl]diazen-1-yl}naphthalene-1,3,6-trisulfonate",-0.8511175117667275
+methyl alpha-(4-nitrophenylsulfonyl)cinnamate; 2-methoxycarbonyl-2-(4-nitrophenylsulfonyl)styrene,-4.497997206528813
+azacyclononadecan-2-one,-4.5705179434743535
+"4-[[4-(5-phenyl-1,3-oxazol-2-yl)phenyl]methyl]morpholine",-4.2215683845098955
+"2,3',4,4'-tetrachlorodiphenyl  ether",-6.913232870254689
+"2,4,4',5-tetrachlorodiphenyl  ether",-6.892425536749047
+"2,3',4,5'-tetrachlorodiphenyl  ether",-6.749576803103293
+"2,3',4',5-tetrachlorodiphenyl  ether",-6.728467469352569
+"2,3,4,4'-tetrachlorodiphenyl  ether",-6.872075434477301
+"2,3,4',5-tetrachlorodiphenyl  ether",-6.762598767497446
+"2,3,3',4'-tetrachlorodiphenyl  ether",-6.791100038224002
+"3,3',4-trichlorodiphenyl ether",-6.143674820340839
+"2,3',4,5-tetrachlorodiphenyl  ether",-6.774318110110501
+"2,4,4',6-tetrachlorodiphenyl  ether",-6.994679012169423
+"2,3,3',4-tetrachlorodiphenyl  ether",-6.839541513159166
+"2,2',4,5'-tetrachlorodiphenyl  ether",-6.919948105983442
+"2,3',4',6-tetrachlorodiphenyl  ether",-6.944576929701654
+"2,2',3,4'-tetrachlorodiphenyl  ether",-6.878274658362836
+"3,4,5-trichlorodiphenyl  ether",-6.33795045766117
+"2,3,4',6-tetrachlorodiphenyl  ether",-6.839857693451277
+"2,4,5-trichlorodiphenyl  ether",-6.391851542036933
+"2,2',4,5-tetrachlorodiphenyl  ether",-6.877242621748586
+"2,2',3,4-tetrachlorodiphenyl  ether",-6.8365227017602255
+"2,3,4,5-tetrachlorodiphenyl  ether",-6.940567058906825
+"2,3,4,6-tetrachlorodiphenyl  ether",-6.936465606339222
+"2,3,5,6-tetrachlorodiphenyl  ether",-6.832547405212543
+diphenyl_ether,-3.945686630717346
+ditolyl_ether,-4.6516666151477
+"2,2',4-trichlorodiphenyl ether",-6.299008895205963
+"2,2',4,4'-tetrachlorodiphenyl  ether",-6.88473337288486
+"3,3',4,4',5-pentachlorodiphenyl  ether",-7.324388303673317
+"2,3',4,4',5-pentachlorodiphenyl  ether",-7.375718302471188
+"2',3,4,4',5-pentachlorodiphenyl  ether",-7.399859732615406
+chlorphenoxamide,-4.720713504841176
+"2,3',4,5,5'-pentachlorodiphenyl  ether",-7.228180393133488
+"2,3,3',4',5-pentachlorodiphenyl  ether",-7.127483601039559
+"2,2',4,4',5-pentachlorodiphenyl  ether",-7.372218645485414
+"2,3,3',4,5'-pentachlorodiphenyl  ether",-7.27740741243035
+"2,3,4,4',5-pentachlorodiphenyl  ether",-7.4057539468686
+"2,3',4,4',6-pentachlorodiphenyl  ether",-7.36013930088055
+"2,2',3,4,4'-pentachlorodiphenyl  ether",-7.351889543136497
+"2,3,3',4,4'-pentachlorodiphenyl  ether",-7.249241243107131
+"2,2',4,5,5'-pentachlorodiphenyl  ether",-7.303695162775438
+"1,2,3,4,5-pentabromo-6-pentabromophenoxybenzene",-8.646971024748881
+"2,2',3,4',5-pentachlorodiphenyl  ether",-7.382906670492957
+"2,3,3',4',6-pentachlorodiphenyl  ether",-7.373205047258859
+"2,3,4,4',6-pentachlorodiphenyl  ether",-7.278582844190753
+fenoxycarb,-4.507763771168548
+"2,2',4,4',6-pentachlorodiphenyl  ether",-7.296054324044595
+"2,2',3',4,5-pentachlorodiphenyl  ether",-7.217730641456043
+"2,2',3,4,5'-pentachlorodiphenyl  ether",-7.320893982484
+"2,2',3,3',4-pentachlorodiphenyl  ether",-7.2658985727672505
+"2,3,4',5,6-pentachlorodiphenyl  ether",-7.2524967119802
+"2,2',3,4',6-pentachlorodiphenyl  ether",-7.320378110463007
+"2,2',4,5,6'-pentachlorodiphenyl  ether",-7.376054503823693
+"2,2',3,4,6'-pentachlorodiphenyl  ether",-7.349270580243965
+"2,3',4,4',5,5'-hexachlorodiphenyl  ether",-7.91093379450263
+"2,3,3',4,4',5-hexachlorodiphenyl  ether",-7.675404401650587
+aclonifen,-5.559067708028776
+"2,2',4,4',5,5'-hexachlorodiphenyl  ether",-7.923997109353986
+"2,2',3,4,4',5'-hexachlorodiphenyl  ether",-7.804741698289921
+"2,3,4,5,6-pentachlorodiphenyl  ether",-7.360131837581652
+"2,2',3,3',4,4'-hexachlorodiphenyl  ether",-7.812112873157345
+"diclofop;  (rs)-2-[4-(2,4-dichlorophenoxy)phenoxy]propanoic acid",-4.878536594062469
+"2,2',3,4,4',5-hexachlorodiphenyl  ether",-7.839755853849209
+"2,2',4,4',5,6'-hexachlorodiphenyl  ether",-7.938895299453689
+"2,2',3,4,4',6'-hexachlorodiphenyl  ether",-7.877549516167622
+"2,3,4,4',5,6-hexachlorodiphenyl  ether",-7.667231077488038
+"2,3,3',4,4',5'-hexachlorodiphenyl  ether",-7.735129962152638
+"5-chloro-2-(2,4-dichlorophenoxy)phenol",-5.625204178401201
+"2,2',3,4,4',5,5'-heptachlorodiphenyl  ether",-8.27037720494063
+"2,3,3',4,4',5,6-heptachlorodiphenyl  ether",-8.098333854689452
+"2,2',3,4',5,5',6-heptachlorodiphenyl  ether",-8.338173080838024
+"2,2',3,3',4',5,6-heptachlorodiphenyl  ether",-8.233994306601351
+"2,2',3,3',4,5,6'-heptachlorodiphenyl  ether",-8.352146097566749
+"2,2',3,4',5,5'-hexachlorodiphenyl  ether",-7.84185661518721
+"2,2',3,3',4,5'-hexachlorodiphenyl  ether",-7.830524196152831
+"2,2',3,4,4',5,5',6-octachlorodiphenyl  ether",-8.741252070628773
+"2,2',3,3',4,4',5,6-octachlorodiphenyl  ether",-8.611601541393535
+"2,2',3,3',4,5,5',6'-octachlorodiphenyl  ether",-8.695630442932332
+"2,3,3',4',5,6-hexachlorodiphenyl  ether",-7.720651762204627
+"2,5-dichlorodiphenyl ether",-5.457688783307997
+"3,4',5-trichlorodiphenyl ether",-6.332513248267101
+"2,2',3,4,4',6-hexachlorodiphenyl  ether",-7.872848078178578
+"2,2',3,4',5',6-hexachlorodiphenyl  ether",-7.807850453766534
+"2,2',3,4',5,6-hexachlorodiphenyl  ether",-7.748010853927776
+"2,2',3,3',4,6'-hexachlorodiphenyl  ether",-7.782998526861985
+fluoroglycofenethyl,-6.2661265154628065
+diafenthiuron,-6.249705088406435
+(3-phenoxyphenyl)methanol,-3.34898141916445
+Decachlorodiphenyl ether  ,-9.380837520266509
+"2,3,3',4,4',5,5'-heptachlorodiphenyl  ether",-8.263892209467658
+"2,2',3,3',4,4',5-Heptachlorodiphenyl ether  ",-8.21590458669146
+Liothyronine,-4.965472989146524
+"2,2',3,4,4',5,6-heptachlorodiphenyl  ether",-8.286616083961833
+"2,6-dichlorodiphenyl ether",-5.370578470236194
+"2,2',3,3',4,4',5,5'-octachlorodiphenyl  ether",-8.776231180197549
+"2,2',3,3',4,4',5,5',6'-Nonachlorodiphenyl ether  ",-9.049986885826034
+bumetanide,-3.77439253143001
+3-methyl-4'-nitrodiphenyl ether,-4.924935980750089
+fenoprofen,-3.8277385419949255
+"benzene, 1,1'-oxybis-, hexabromo deriv.",-7.735399647842786
+3-chlorodiphenyl ether,-4.705428745207625
+akh-7088,-6.419570190107949
+fenclofenac,-4.67718744287272
+"2,4'-dichlorodiphenyl ether",-5.580150951829884
+ditolyl ether,-4.625327621417877
+4-[4-(hydrazinesulfonyl)phenoxy]benzene-1-sulfonohydrazide,-2.762357326294593
+4-chlorophenyl phenyl ether,-4.854458886718358
+"5-chloro-2-(2,4-dichlorophenoxy)aniline",-6.10670274252721
+nitrofen,-6.000226148318601
+chlornitrofen,-6.481333003790857
+bifenox,-6.253832768837052
+oxyfluorfen,-6.100261735269501
+diclofop-methyl,-5.62846677317998
+acifluorfen,-5.359195734468705
+Cyhalofop-butyl,-5.818479650412427
+1-chloro-4-(3-chlorophenoxy)benzene,-5.477919180244213
+chloroxuron,-4.999432314503684
+di(4-tolyl)  ether,-4.792284283120681
+disodium oxybis[methylbenzenesulphonate],-0.5435081696686673
+"2,4-dichlorodiphenyl ether",-5.518653434662882
+Metominostrobin,-3.726413856033831
+"3,4-dichlorodiphenyl ether",-5.633570947360655
+(1-ethoxy-1-oxopropan-2-yl) 5-[2-chloro-4-(trifluoromethyl)phenoxy]-2-nitrobenzoate,-6.332312766604925
+difenoxuron,-4.5585762766962725
+"phenol, 2-phenoxy-",-3.315078041799926
+"4-(2,4-Dichlorophenoxy)-2-methoxy-1-nitrobenzene",-6.201519083861254
+"4,4'-dichlorodiphenyl ether",-5.725671912774527
+"2,4',6-trichlorodiphenyl  ether",-6.29851110439018
+"2,4,4'-trichlorodiphenyl ether",-6.384349049167911
+fluorodifen,-5.833725991187102
+"2,4,6-trichlorodiphenyl  ether",-6.309310661246146
+"2,3,6-trichlorodiphenyl  ether",-6.269345896317924
+5-chloro-2-(4-chlorophenoxy)phenol,-4.922305742818826
+"2',3,4-trichlorodiphenyl ether",-6.295632761289668
+2-chlorodiphenyl ether,-4.613279485153852
+"3,4,4'-trichlorodiphenyl ether",-6.409087882040389
+N-[4-nitro-2-(phenoxy)phenyl]methanesulfonamide,-4.094922380022422
+"3,3',4,4'-tetrachlorodiphenyl  ether",-6.84665503861026
+disodium 2-hexadecyl-3-(2-sulfonatophenoxy)benzenesulfonate,-0.856300750689544
+"3,4,4',5-tetrachlorodiphenyl  ether",-6.864483506861535
+"3,3',4,5'-tetrachlorodiphenyl  ether",-6.728958181559652
+"2-(1,5-dimethylpyrazol-3-yl)oxypyridine",-1.919606355272721
+benzyl morphine,-3.718153983803915
+"Morphinan-6-alpha-ol, 3-(benzyloxy)-7,8-didehydro-4,5-alpha-epoxy-17-methyl-",-3.7070201367062587
+"n,n'-bis-phenylacetyl-cystine",-2.8310933504991267
+"trisodium 4-amino-5-hydroxy-3-[(E)-2-{4-[(E)-2-[2-oxo-1-(phenylcarbamoyl)propyl]diazen-1-yl]phenyl}diazen-1-yl]-6-[(E)-2-(4-sulfonatonaphthalen-1-yl)diazen-1-yl]naphthalene-2,7-disulfonate",-1.0107743215620775
+"benzoic acid, o-phthalidyl-",-3.3819243329204918
+"spiro-5,5-trimethylenebarbituric acid;  6,8-diazaspiro[3.5]nonane-5,7,9-trione",-2.3331035714381345
+"1,3,5-tris(4-tert-butyl-3-hydroxy-2,6-dimethylbenzyl)-1,3,5-triazinane-2,4,6-trione",-7.190197967342999
+"tris[(3,5-di-tert-butyl-4-hydroxyphenyl)methyl]-1,3,5-triazinane-2,4,6-trione",-7.389160417124063
+hexasodium 4-hydroxy-7-[({5-hydroxy-7-sulfonato-6-[(E)-2-{2-sulfonato-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]naphthalen-2-yl}carbamoyl)amino]-3-[(E)-2-{2-sulfonato-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]naphthalene-2-sulfonate,-1.2006800410715222
+norfloxacin,-2.7566702808330943
+6-fluoro-4-oxo-7-piperazin-1-yl-1-propylquinoline-3-carboxylic acid,-2.894974274278452
+fleroxacin,-3.1327981530416453
+amifloxacin,-2.629457742398693
+1-tert-butyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid,-3.2707608645066997
+pefloxacin,-2.788402814760063
+6-fluoro-1-(1-fluoro-2-methylpropan-2-yl)-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid,-3.3506384093905313
+lomefloxacin,-3.2339867779880627
+"3-(5-chloro-1,3-benzoxazol-2-yl)-7-(diethylamino)-2H-chromen-2-one",-6.363256047759114
+"2-[7-(diethylamino)-2-oxo-2H-chromen-3-yl]-1,3-benzoxazole-5-sulfonamide",-4.8175661306931845
+ketanserin,-3.6230758112631847
+"2-[[4,5-dihydro-3-methyl-5-oxo-1-[4-[[2-(sulphooxy)ethyl]sulphonyl]phenyl]-1H-pyrazol-4-yl]azo]naphthalene-1,5-disulphonic acid, potassium sodium salt",-0.9620942054745637
+meperidine,-0.24936786232918803
+4-(4-chlorophenyl)piperidin-4-ol,-0.42165505845143264
+demerol,-1.819238196917027
+2-[(4-fluorophenyl)sulfonylamino]-~{N}-(2-hydroxyoxolan-3-yl)-3-methylbutanamide,-1.6516618147581301
+"5-amino-2-phenyl-4~{H}-1,2,4-triazol-3-one",-2.3571203724905905
+"2-ethyl-3-hydroxy-2-[2-(6-methoxy-3,4-dihydronaphthalen-1(2H)-ylidene)ethyl]cyclopentanone",-4.509484046843674
+"2-(3,8-dimethyl-1,2,3,4,5,6,7,8-octahydroazulen-5-yl)propan-2-yl acetate",-5.121446768306281
+"2-[(2,2-dimethyl-1,3-dioxolan-4-yl)methoxycarbonyl]benzoic acid",-2.0776082656310777
+5-vinylbicyclo[2.2.1]hept-2-ene,-3.0696048666705282
+dimethyl carbate,-1.8710951131834583
+bicyclo[2.2.1]hept-2-ene,-2.6723324342859764
+"2,3-dibutyl 1,4,5,6,7,7-hexachlorobicyclo[2.2.1]hept-5-ene-2,3-dicarboxylate",-6.114243079348276
+chlorendic acid,-3.9045836536013545
+Dimethyl_Carbate,-1.8681223213641556
+endosulfan diol,-4.009416136480341
+"benzenemethanol, 4-amino-.alpha.,.alpha.-bis(4-a",-4.373183042894242
+triphenylcarbinol,-4.1199049334087885
+"4-[1,1-bis(4-hydroxyphenyl)ethyl]phenol",-4.490878677944085
+"4-{bis[4-(dimethylamino)phenyl]methyl}-N,N-dimethylaniline",-5.638903618671671
+"benzoic acid, 2- bis(4-hydroxyphenyl)methyl -",-4.222595066542059
+"1,1',1''-methanetriyltris(4-isocyanatobenzene)",-6.742522015291909
+gibberellic acid,-2.481517223195857
+gibberellic_acid,-2.518246322939067
+"2-[7-(diethylamino)-2-oxo-2H-1-benzopyran-3-yl]-1,3-dimethyl-1H-benzimidazolium chloride",-1.3694076939220348
+fenchlorazole-ethyl,-6.153823310092622
+triazophos,-3.969866223358211
+salithion,-2.8985307349645253
+"N,N'-bis(3-phenylprop-2-en-1-ylidene)hexane-1,6-diamine",-5.822543695480822
+"4-(5-amino-1,3,4-oxadiazol-2-yl)phenol",-2.090600218228283
+oxasulfuron,-3.4910909264992966
+simvastatin,-5.5313976873805375
+mevastatin,-4.924931151483665
+simvastatin,-5.54547362611477
+pravastatin,-4.277937317234041
+lovastatin,-5.1407816993301605
+(E)-N-(pyridin-2-ylmethylidene)hydroxylamine,-1.4841542907225005
+pralidoxime iodide [usan:inn:jan],-0.6612325925763417
+"5,6-dihydro-2-sulfamoylthieno[2,3-b]thiopyran-4-one",-2.8607916249799956
+8-cinnolinol,-1.6380392308719312
+"8-cinnolinol, 4-methyl-",-1.9641508825603424
+2-sulfanilamido-4-(diphenyl-4-yl)thiazole,-5.87253216776398
+"1,4-dithiaspiro[4.5]decan-2-ylmethyl carbamate",-3.4825921606668238
+"copper(2+) ion tetrasodium 8-[(4-amino-6-chloro-1,3,5-triazin-2-yl)amino]-2-[(E)-2-(1-oxido-4,8-disulfonatonaphthalen-2-yl)diazen-1-yl]-3,6-disulfonatonaphthalen-1-olate",-0.9426836646808233
+"tris(2,4-di-tert-butylphenyl) phosphite",-7.632892769778898
+tris(2-methylphenyl) phosphite,-6.264677269625275
+C.i.Basic Violet 11,-5.298859415281916
+Basic red 1:1,-5.139132645743781
+"hydrogen 3,6-bis(diethylamino)-9-(2,4-disulphonatophenyl)xanthylium, sodium salt",-2.865986027457241
+"6,7-pteridinedione",-2.509465845101839
+oxepan-2-one,-0.6786653107382813
+"1,4-dioxacycloheptadecane-5,17-dione",-3.9807100267243056
+"4-amino-N-(5-methyl-8-propan-2-yl-5,6,7,8-tetrahydroquinazolin-2-yl)benzenesulfonamide",-4.591001999617946
+"4-amino-N-(5,6,7,8-tetrahydroquinazolin-2-yl)benzenesulfonamide",-3.1564008811681683
+diquat,-1.2551642862171517
+diquat dibromide,-0.5644690156620215
+"2,2'-[(3,3'-dichlorobiphenyl-4,4'-diyl)didiazene-2,1-diyl]bis[N-(4-methylphenyl)-3-oxobutanamide]",-8.017504661294655
+2-{2-[2-chloro-4-(3-chloro-4-{2-[2-oxo-1-(phenylcarbamoyl)propyl]diazen-1-yl}phenyl)phenyl]diazen-1-yl}-3-oxo-N-phenylbutanamide,-8.246788069592267
+"2-[(E)-2-(2-chloro-4-{3-chloro-4-[(E)-2-{1-[(2,4-dimethylphenyl)carbamoyl]-2-oxopropyl}diazen-1-yl]phenyl}phenyl)diazen-1-yl]-N-(2,4-dimethylphenyl)-3-oxobutanamide",-7.962691498599922
+"N-(4-chloro-2,5-dimethoxyphenyl)-2-[(E)-2-(2-chloro-4-{3-chloro-4-[(E)-2-{1-[(4-chloro-2,5-dimethoxyphenyl)carbamoyl]-2-oxopropyl}diazen-1-yl]phenyl}phenyl)diazen-1-yl]-3-oxobutanamide",-8.267274712319502
+"2,2'-[(3,3'-dichlorobiphenyl-4,4'-diyl)didiazene-2,1-diyl]bis[N-(4-ethoxyphenyl)-3-oxobutanamide]",-7.960767028863378
+2-[(E)-2-(2-chloro-4-{3-chloro-4-[(E)-2-{1-[(2-methylphenyl)carbamoyl]-2-oxopropyl}diazen-1-yl]phenyl}phenyl)diazen-1-yl]-N-(2-methylphenyl)-3-oxobutanamide,-8.119685625485696
+2-[(E)-2-(2-methoxy-4-{3-methoxy-4-[(E)-2-[2-oxo-1-(phenylcarbamoyl)propyl]diazen-1-yl]phenyl}phenyl)diazen-1-yl]-3-oxo-N-phenylbutanamide,-7.740776893658787
+"2-[(E)-2-(2,5-dichloro-4-{2,5-dichloro-4-[(E)-2-{1-[(2,4-dimethylphenyl)carbamoyl]-2-oxopropyl}diazen-1-yl]phenyl}phenyl)diazen-1-yl]-N-(2,4-dimethylphenyl)-3-oxobutanamide",-8.179705658012036
+2-[(E)-2-(2-chloro-4-{3-chloro-4-[(E)-2-{1-[(2-methoxyphenyl)carbamoyl]-2-oxopropyl}diazen-1-yl]phenyl}phenyl)diazen-1-yl]-N-(2-methoxyphenyl)-3-oxobutanamide,-8.21234666732543
+pyrazophos,-4.152701920193449
+diphenylsilanediol,-1.6502825097972498
+4-nitro-n-(4-methoxyphenyl)benzenesulfonamide;  1-(4-nitrophenylsulfonamido)-4-methoxybenzene,-4.095743888111694
+n-(4-chlorophenyl)benzenesulfonamide,-4.1516818572467304
+n-(2-chlorophenyl)benzenesulfonamide,-4.2007162000916605
+n1-(4-ethylphenyl)sulfanilamide;  1-sulfanilamido-4-ethylbenzene,-3.672377062552465
+n1-(4-chlorophenyl)sulfanilamide,-3.804337828645017
+n1-(4-methoxyphenyl)sulfanilamide;  4-methoxysulfabenzene,-3.137635609319923
+n1-(4-cyanophenyl)sulfanilamide;  4-cyanosulfabenzene,-3.2213098743817996
+n-(4-nitrophenyl)benzenesulfonamide,-3.84664280992292
+2-bromo-4-nitro-1-sulfanilamidobenzene;  2-bromo-4-nitro-1-sulfabenzene,-4.470234825919962
+n1-(3-chloro-4-methylphenyl)sulfanilamide;  3-chloro-4-methylsulfabenzene,-4.221498715798532
+n1-(4-chloro-2-methylphenyl)sulfanilamide;  4-chloro-2-methylsulfabenzene,-4.1724844162856645
+"4-amino-2,5-dimethoxy-N-phenylbenzenesulfonamide",-3.4094183963679967
+"n-(2,3-dichlorophenyl)benzenesulfonamide",-4.812328329607129
+n1-(4-chlorophenyl)-2-methylsulfanilamide; 4-chloro-1-(4-amino-2-methylphenylsulfonamido)benzene,-4.1682287614332445
+2-[(4-aminophenyl)sulfonylamino]benzoic acid,-2.716281505654597
+n1-(5-chloro-2-methylphenyl)sulfanilamide;  5-chloro-2-methylsulfabenzene,-4.247915915095069
+n1-(2-chloro-4-methylphenyl)sulfanilamide;  2-chloro-4-methylsulfabenzene,-4.297223720943689
+n-(2-nitrophenyl)benzenesulfonamide,-3.9005432838215426
+n1-(2-chlorophenyl)-2-methylsulfanilamide; 2-chloro-1-(4-amino-2-methylphenylsulfonamido)benzene,-4.265078085856073
+n1-(4-nitrophenyl)sulfanilamide,-3.384726337671753
+4-chloro-n1-(2-chlorophenyl)sulfanilamide,-4.6459994610879365
+"n1-(2,5-dichlorophenyl)sulfanilamide",-4.521076587009635
+"n1-(2,3-dichlorophenyl)sulfanilamide",-4.530878995542553
+n1-(2-nitrophenyl)sulfanilamide,-3.481076309426048
+2-chloro-n1-(2-chlorophenyl)sulfanilamide,-4.595513254713249
+n1-(3-chloro-2-methoxyphenyl)sulfanilamide; 1-sulfanilamido-3-chloro-2-methoxybenzene; 1-sulfa-3-chloro-2-methoxybenzene,-4.043436761383274
+n1-(4-so2nh2-ph)sulfanilamide,-2.4707696988872647
+n1-(4-iodophenyl)sulfanilamide,-3.909167243388975
+n-(4-ethoxyphenyl)-4-nitrobenzenesulfonamide,-4.501153944822155
+n1-(2-nitrophenyl)-2-methylsulfanilamide;  2-nitro-1-(4-amino-2-methylphenylsulfonamido)benzene,-3.9721899839048342
+"n1-(3,4-dichlorophenyl)sulfanilamide;  3,4-dichloro-1-sulfabenzene",-4.56382018239253
+5-amino-2-methoxy-sulfabenzene,-2.885118602000657
+"n1-(2,4,5-trichlorophenyl)sulfanilamide;  1-sulfa-2,4,5-trichlorobenzene",-5.118539554201565
+"n-(2,4-dibromophenyl)benzenesulfonamide",-4.9684951308330465
+"benzamide, n-[2-(1h-imidazol-4-yl)ethyl]-",-1.9416308604551715
+"purine-2,8-dione",-2.7842247199489143
+"purine-2,8(3h,9h)-dione, 3-methyl-",-1.8604754158107588
+"1,3-cyclohexanedione, 5-phenyl-",-2.383768313958587
+"2-(morpholin-4-ylsulfanyl)-1,3-benzothiazole",-3.456582689367552
+tris[4-(diethylamino)phenyl]methylium acetate,-5.551025792581828
+"[4-[(4-diethylaminophenyl)-phenylmethylidene]-1-cyclohexa-2,5-dienylidene]-diethylazanium; hydrogen sulfate",-4.544175666560202
+"4-{[4-(diethylamino)phenyl](phenyl)methylidene}-N,N-diethylcyclohexa-2,5-dien-1-iminium acetate",-5.422092281885676
+"4-{bis[4-(dimethylamino)phenyl]methylidene}-N,N-dimethylcyclohexa-2,5-dien-1-iminium chloride",-2.584560044257408
+"sodium 4-{[4-(diethylamino)phenyl][4-(diethyliminio)cyclohexa-2,5-dien-1-ylidene]methyl}benzene-1,3-disulfonate",-0.8062671740073851
+bromofenoxim,-6.01636972584451
+1(2h)-isoquinolinone,-1.8695912411797018
+disodium 3-[(E)-2-{3-methoxy-4-[({2-methoxy-4-[(E)-2-(3-sulfonatophenyl)diazen-1-yl]phenyl}carbamoyl)amino]phenyl}diazen-1-yl]benzene-1-sulfonate,-1.4367914711295628
+metconazole,-3.9276716682575
+ipconazole,-4.118254200079546
+1-[(4-chlorophenyl)-phenylmethyl]-4-[(3-methylphenyl)methyl]piperazine,-4.9230771371442765
+"N-octyl-1-{10-[4-(octylimino)-1,4-dihydropyridin-1-yl]decyl}-1,4-dihydropyridin-4-imine dihydrochloride",-3.537841996397636
+2-amino-9-[4-(hydroxymethyl)-1-cyclopent-2-enyl]-3H-purin-6-one,-2.1793789357098308
+proxicromil analog ii;  deshydroxyproxicromil,-4.148372468378122
+"proxicromil analog iii;  cyclohexano(6,7)chromone-2-carboxylic acid",-3.5305271439723214
+proxicromil,-4.123268084634626
+"1,3,3-trimethyl-2-[(1E)-[2-methyl-2-(4-methylphenyl)hydrazin-1-ylidene]methyl]-3H-indol-1-ium methyl sulfate",-2.6213206778809224
+"2-[(1E)-[2-(4-methoxyphenyl)-2-methylhydrazin-1-ylidene]methyl]-1,3,3-trimethyl-3H-indol-1-ium methyl sulfate",-2.316576858916513
+"1,3,3-trimethyl-2-[(1E)-[2-methyl-2-(4-methylphenyl)hydrazin-1-ylidene]methyl]-3H-indol-1-ium chloride",-1.0250457572519838
+"disodium 5,5'-[propane-2,2-diylbis(4,1-phenyleneoxysulfonyl-2,1-phenylenediazene-2,1-diyl)]bis(6-amino-4-hydroxynaphthalene-2-sulfonate)",-2.079146047925269
+Khellin,-4.451167467813771
+"1,7-phenanthroline",-2.989619794552697
+dibenzyl {[bis(benzyloxy)phosphoryl]oxy}phosphonate,-5.380271488117155
+"bis(2-phenyl-4,5-dihydro-1H-imidazole); benzene-1,2,4,5-tetracarboxylic acid",-2.4085504255981967
+4-methylene-2-(2-methylprop-1-en-1-yl)tetrahydro-2H-pyran,-2.5639346414750874
+"naphtho[1,2-c]furan-1(3h)-one",-3.4418012197138688
+divicine,-1.0112781827891444
+2-(4-oxo-1H-quinazolin-2-yl)benzenesulfonamide,-2.9934211996789597
+1-(4-chlorophenylsulfonyl)cycloheptanecarboxylic acid isopropyl ester,-5.103149115971776
+isopropyl (1-(4-nitro)phenylsulfonyl) cyclohepta,-4.872881693557493
+1-nitroacridin-9-amine,-4.6261773034469
+1-(trifluoromethyl)acridin-9-amine,-4.8579578665294525
+"N'-(6-chloro-2-methoxyacridin-9-yl)-N,N-diethylpentane-1,4-diamine",-5.157812199743395
+3-(trifluoromethyl)acridin-9-amine,-4.904295011237129
+"3,6-diaminoacridine",-3.4924654312957015
+acridine,-4.1297724392741
+2-methylacridin-9-amine,-4.1092054875740756
+1-aminoacridine,-3.9977992830643814
+2-fluoroacridin-9-amine,-4.271333754481366
+3-Fluoro-9-acridinamine,-4.318979021760219
+4-Fluoro-9-acridinamine,-4.390990820798492
+1-fluoroacridin-9-amine,-4.348095915492888
+1-chloroacridin-9-amine,-4.735737668289396
+2-chloroacridin-9-amine,-4.7477061835661285
+3-chloroacridin-9-amine,-4.761779696500731
+2-[2-(benzoyloxy)ethoxy]ethyl benzoate,-3.8800993901228997
+flumiclorac-pentyl,-6.389930922039172
+"1,4-bis(oxiran-2-ylmethyl) benzene-1,4-dicarboxylate",-2.574919016393706
+flucythrinate,-7.041124597317646
+fenvalerate,-6.722751499717944
+Brofluthrinate,-7.188795594498458
+esfenvalerate,-6.770030326208929
+pipemidic acid,-2.586713222367514
+"disodium 2-[(5-carbamoyl-1-ethyl-2-hydroxy-4-methyl-6-oxo-1,6-dihydropyridin-3-yl)diazenyl]-4-({4-[(2-chloro-5-sulfonatophenyl)amino]-6-fluoro-1,3,5-triazin-2-yl}amino)benzenesulfonate",-1.2635389561782069
+labetalol,-2.3651306634518017
+2-p-sulfanilylanilinoethanol,-2.5810867909739748
+tetradifon,-6.340795735644743
+4-[4-(propan-2-yloxy)benzenesulfonyl]phenol,-4.016339670633985
+"1,1'-sulfonyldibenzene",-3.38547265552292
+3-(3-aminobenzenesulfonyl)aniline,-2.7437901992657077
+2-(3-hydroxyphenyl)sulfonylphenol,-2.528094630242311
+3-(3-hydroxyphenyl)sulfonylphenol,-2.594786547511834
+1-chloro-4-(4-chlorobenzenesulfonyl)benzene,-5.124238185268487
+"benzenamine, 4-[(4-chlorophenyl)sulfonyl]-",-4.0085730055920665
+perfluidone,-4.3124574539065055
+"benzoic acid, 5-amino-2-sulfanilyl-",-2.594322432073516
+"acetamide, n-[4-[(4-aminophenyl)sulfonyl]phenyl]-",-3.2447195374209175
+4-(4-hydroxybenzenesulfonyl)phenol,-2.5595170151083315
+"N-[4-(4-aminophenyl)sulfonylphenyl]ethane-1,2-diamine",-2.429181849865825
+"phenol, 2,2'-sulfonylbis-",-2.7185009459413387
+Dapsone,-2.8723992495401527
+gliotoxin,-2.404954085572193
+gliotoxin,-2.4032201802317212
+"(8R,9S,13S,14S,17S)-17-hydroxy-13-methyl-2,4,6,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-one",-3.9527196861154907
+2(3h)-thiophenone,-0.5678272791212302
+Tazobactam,-2.223191420574642
+penconazole,-4.461138911113577
+hexaconazole,-3.929653902882251
+diclobutrazol isomers,-4.274403283299146
+paclobutrazol,-3.836045768226595
+myclobutanil,-4.365261861474989
+"androsta-1,4-diene-3,17-dione",-4.335042643904569
+"2,4-dioxo-1,3-diazetidine-1,3-bis(methyl-m-phenylene) diisocyanate",-6.715408348153749
+"1,2-benzisothiazol-3(2H)-one 1,1-dioxide",-2.375523049877087
+"morpholine, 4-(2-hydroxybenzoyl)-",-1.2627569358003095
+"5,6-dihydroxy-5,6-dihydrobenzo[b][1]benzazepine-11-carboxamide",-2.5825140177554844
+trimipramine,-3.8311583488145273
+Desipramine,-3.4527058904902077
+"(5-acetyloxy-11-carbamoyl-5,6-dihydrobenzo[b][1]benzazepin-6-yl) acetate",-4.257691474536616
+imipramine,-3.771619592852204
+"2-{[3,3-bis(3-tert-butyl-4-hydroxyphenyl)butanoyl]oxy}ethyl 3,3-bis(3-tert-butyl-4-hydroxyphenyl)butanoate",-7.216544576021695
+azacyclotetradecan-2-one,-3.1881363519102393
+"benzo[a]pyrene, 5-methyl-",-7.667912737259978
+6-methylbenzo(a)pyrene,-7.780461992666285
+benzo(a)pyrene,-7.83106612530225
+resorufin,-3.2763952967406267
+pyridate,-6.280035482683077
+"trisodium (3Z)-7-({4-chloro-6-[ethyl({3-[2-(sulfonatooxy)ethanesulfonyl]phenyl})amino]-1,3,5-triazin-2-yl}amino)-3-[2-(4-methoxy-2-sulfonatophenyl)hydrazin-1-ylidene]-4-oxo-3,4-dihydronaphthalene-2-sulfonate",-0.7814628110112561
+"trisodium 7-({4-chloro-6-[(3-sulfonatophenyl)amino]-1,3,5-triazin-2-yl}(methyl)amino)-4-hydroxy-3-[(E)-2-(2-sulfonatophenyl)diazen-1-yl]naphthalene-2-sulfonate",-0.9824735579254973
+"1-(4-chlorophenoxy)-1-(1H-imidazol-1-yl)-3,3-dimethylbutan-2-one",-4.2800100147110225
+"[9-methyl-6-(propan-2-yl)-1,4-dioxaspiro[4.5]decan-2-yl]methanol",-1.9778686749431778
+Spiroxamine,-3.8736840733201703
+"1,4-dioxaspiro[4.5]decan-2-ylmethyl carbamate",-1.6030569816432565
+coumatetralyl,-5.065381892727286
+bromerguride,-4.1794997784691414
+"hydantoin, 5-methyl-5-(2-piperidinoethyl)-",-1.3493194008555727
+flufenoxuron;  cascade,-7.191136270698822
+4(3h)-pyrimidone,0.4300449744420983
+"4,7-Methano-1H-indenol, 3a,4,5,6,7,7a-hexahydro-, acetate",-3.2355167995691034
+Tricyclodecenyl propionate,-3.3604604740194093
+Dihydrodicyclopentadienyl acrylate,-3.361405521453694
+sodium 3-[[4-(benzoylethylamino)-2-methylphenyl]azo]-4-hydroxynaphthalene-1-sulphonate,-2.4796312766061623
+"trisodium trihydrogen 5,5',5''-(1,3,5-triazine-2,4,6-triyltriimino)tris[5-sulphonatosalicylate]",-1.3531674750406864
+Tetra(10B)boron carbide,-2.727980563749277
+"Dodecahydro-3,8,8,11a-tetramethyl-5H-3,5a-epoxynaphth(2,1-c)oxepin",-5.0905331283772055
+"4h-3,1-benzoxazin-4-one, 2-phenyl",-4.322490723055404
+"7-hydroxy-4-oxo-4,5,6,7-tetrahydro-2-sulfamoylthieno[3,2-b]thiopyran",-1.9008092694141492
+triphenylene,-7.3321586312353135
+"4(1h)-pteridinone, 6,7-diphenyl-",-5.065043419410021
+fenthiaprop-ethyl,-5.9393214532525365
+fenthhiaprop ethyl,-5.922718089103796
+guanosine,-1.9460253783615193
+"2',3'-dideoxyinosine;  didanosine",-1.5747900829860915
+boc-phe-his-sta-leu-nhch2-4-pyridyl (analog 5),-3.7226111870977476
+"sodium 1-(3,4-dihydro-6-methyl-2,4-dioxo-2H-pyran-3-ylidene)ethanolate",-0.5892399155710684
+Cytisine,-0.9622417263907707
+cytisine,-0.9527159278354377
+caulophylline,-0.9381040269173708
+ethyrimol,-2.350785449240136
+dimethirimol,-1.806062216193745
+"2,6-diamino-1,4-dihydropyrimidin-4-one",-1.78113401038588
+"2-cyano-N-methyl-2-[(1E)-3-(2,4,6-trioxo-1,3-diazinan-5-ylidene)-2,3-dihydro-1H-isoindol-1-ylidene]acetamide",-4.252400493862171
+"11,16,17,21-tetrahydroxypregna-1,4-diene-3,20-dione",-2.4687380104824537
+Betamethasone,-3.267702700028291
+Betamethasone  ,-5.444493976535405
+betamethasone-17-valerate,-5.052929975431584
+betamethasone,-3.270433710946373
+methylprednisolone-21-hemisuccinate,-3.706101714564575
+fluoromethasone;  fluorometholone,-4.271144767821985
+methylprednisolone,-3.188744027781931
+triamcinolone  diacetate,-3.3254135181958615
+Prednisolone,-2.8847622166761426
+triamcinolone,-2.512372619956138
+betamethasone-17-valerate,-5.068033433340779
+Flumethasone,-3.1295930355802954
+prednisolone 21-trimethylacetate,-5.001591740739307
+triamcinolone,-2.5249586491689557
+timobesone  acetate,-4.992489380668431
+"17-hydroxyandrosta-1,4-dien-3-one",-4.1951513291879134
+prednisolone  acetate,-3.7451618928280226
+Fluocortolone,-4.042571810981666
+Prednisolone,-2.926008366198341
+dexamethasone,-3.262820579096368
+prednisolone acetate,-3.7404935629678704
+methylprednisolone,-3.0585288908612727
+triamcinolone diacetate,-3.3496479296259194
+fluoromethalone,-4.097765759794574
+dexamethasone acetate,-4.186355166554131
+flumethasone,-3.2015725568661666
+dexamethasone-21-acetate;  decadronal,-4.139933394354351
+"calcium bis(3-(3-{2-[(1Z)-3-[(4-methoxyphenyl)carbamoyl]-2-oxo-1,2-dihydronaphthalen-1-ylidene]hydrazin-1-yl}-4-methylbenzamido)benzene-1-sulfonate)",-6.8166644129967136
+"(1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene",-5.778913728568386
+tenoxicam,-3.2791120437501555
+"N,N'-Bis(2-methylphenyl)-2-oxomalonamide",-4.301485165102759
+"2-(diphenyl-1,3,5-triazin-2-yl)-5-(hexyloxy)phenol",-6.399264029455549
+"prasterone  acetate;  dehydroepiandrosterone  acetate; prasterone acetate; 5,6-dehydroisoandrosterone acetate",-5.080436372436026
+"androst-5-en-17-one,3-(acetyloxy),3-beta-",-5.0778037001049565
+prasterone formate,-5.0729591829568035
+prasterone,-4.1744105076787275
+"16-(dimethylaminomethyl)-3-hydroxy-10,13-dimethyl-1,2,3,4,7,8,9,11,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-17-one",-3.767695219063853
+"5,6-dehydroisoandrosterone  valerate;  prasterone  valerate",-5.908824501649407
+Prasterone,-4.212151189594728
+prasterone  propionate,-5.401520823538021
+verbenalin,-1.423060008401613
+bendroflumethiazide,-3.305843643062051
+"Terphenyl, hydrogenated",-6.279429476725773
+Aescin,-2.7682115382283596
+5alpha-androst-16-en-3-one;   5alpha-androstenone,-5.080287156986915
+Reverse Transcriptase inhibitor 1,-3.1205757422635263
+RTI 12,-4.133591606776059
+RTI 13,-4.7920965160596385
+RTI 15,-3.739976294587291
+RTI 2,-3.378773971060086
+RTI 6,-2.483434292276026
+3-hydroxypyridine,0.15422130601894954
+2-bromopyridine,-1.1362403805480938
+"2,4-pyridinedicarboxylic acid",-1.5427581131175085
+"4,5-bis(hydroxymethyl)-2-methylpyridin-3-ol hydrochloride",-0.15244363017589543
+"2,5-pyridinedicarboxylic acid",-2.057547172235739
+"2,6-pyridinedicarboxylic acid",-1.419779415824938
+"3,4-pyridinedicarboxylic acid",-1.2920889039989654
+"3,5-pyridinedicarboxylic acid",-1.5208779911477897
+nicotinic acid,-0.9158039937183041
+"[3-methyl-4-(2,2,2-trifluoroethoxy)pyridin-2-yl]methanol",-2.4093960220401014
+fluroxypyr-meptyl;  fluroxypyr 1-methylheptyl ester,-5.767675440555228
+fluroxypyr,-2.501657582528249
+"6-methoxy-2-N-methylpyridine-2,3-diamine dihydrochloride",-0.4175141671299187
+pyridine,0.17162573163109043
+"3-pyridinecarboxylic acid, octyl ester",-4.590785549608281
+"diethyl pyridine-2,4-dicarboxylate",-2.1843939189300894
+"pyridine, 2,3,4,6-tetramethyl-",-1.8016745806735528
+5-Ethyl-2-methylpyridine,-1.3975118748914048
+isoniazid;  isonicotinic acid hydrazide;  inh,-0.8612506695181583
+2-pyridinemethaneamine,0.4294095531716552
+4-pyridinemethaneamine,0.2959210386165657
+pyridine-4-carboxylic acid,-0.8381070950184906
+"methyl 2-[(4-amino-3,5-dichloro-6-fluoropyridin-2-yl)oxy]acetate",-3.0866690532698593
+n-hexyl nicotinoate,-3.8241807084127233
+2-aminopyridin-3-ol,-0.32593711533607894
+nikethamide,-1.4200009980076376
+"3-pyridinecarboxamide, n-hexyl-",-2.988335469519712
+2-methylpyridine,-0.3528000449285513
+"3-pyridinecarboxamide, n-octyl-",-3.9912311435629206
+"3-pyridinecarboxamide, n-nonyl-",-4.323814299497172
+"3-pyridinecarboxamide, n-decyl-",-4.732711650585347
+"3-pyridinecarboxamide, n-undecyl-",-5.060471761050356
+"3-pyridinecarboxamide, n-dodecyl-",-5.354687442267871
+pyridoxal hydrochloride,-0.6104455334830443
+pyridoxal,-1.1080871639553918
+"2,3,5,6-tetrachloropyridine",-3.912355164278201
+"2,6-diaminopyridine",-0.5329874542449613
+"2,3-diaminopyridine",-0.37414700189634914
+"3-pyridinecarboxylic acid, decyl ester",-5.516052768588616
+3-aminopyridine,0.0166675463549014
+pyridin-3-ylmethanol,0.04477022820229291
+"4-amino-3,6-dichloropyridine-2-carboxylic acid",-2.0677358605483582
+chlorpyrifos methyl,-4.843956757240394
+"2,4,5-trimethylpyridine",-1.3797186764343332
+"pyridine, 2-ethyl-6-methyl-",-1.2373006871974748
+"2,3-pyridinedicarboxylic  acid;  quinolinic  acid",-1.4019275674999494
+dithiopyr,-5.863154503805204
+2-chloro-6-(trichloromethyl)pyridine,-3.8107838562690866
+N-{(E)-[5-(Hydroxymethyl)-2-methyl-3-oxo-4(3H)-pyridinylidene]methyl}-L-valine,-1.7162280593108186
+"3-pyridinecarboxylic acid, nonyl ester",-5.038010368304544
+4-aminopyridine,0.04694949114311964
+2-aminopyridine,-0.06214230441690631
+"3-pyridinecarboxylic acid, heptyl ester",-4.2214806865996115
+2-pyridinecarboxamide,-0.9017599284134146
+"pyridine, 2,3,6-trimethyl-",-1.2730031093499188
+n-butanoyl-n'-isonicotinoylhydrazine,-1.8333264164581817
+N-heptylpyridine-3-carboxamide,-3.6010663078126712
+n-isonicotinoyl-n'-pentanoylhydrazine,-2.009327115669155
+2-chloropyridine,-0.8887850852772174
+"3,6-dichloropicolinic acid",-1.9035986017030992
+"2,3-dimethylpyridine",-0.809911136431211
+"2,4-dimethylpyridine",-0.9286425152363366
+"2,5-dimethylpyridine",-0.8894253327632968
+"nicotinic acid, butyl ester",-2.6009432134767785
+"3,4-dimethylpyridine",-0.9649015826234907
+"3,5-dimethylpyridine",-0.8603330100776139
+2-vinylpyridine,-0.806124602791933
+4-vinylpyridine,-1.0512214392849726
+n1-isonicotinoyl-n2-hexanoylhydrazine,-2.304889656423211
+"4-picoline, 2-chloro-6-methoxy-alpha,alpha,alpha",-4.239621963221458
+4-ethylpyridine,-0.9952460080577022
+n-isonicotinoyl-n'-heptanoylhydrazine,-2.7349815177502457
+picloram,-2.592578254604979
+n-isonicotinoyl-n'-octanoylhydrazine,-3.2314762680641556
+"3-pyridinecarboxylic acid, pentyl ester",-3.220645993440896
+picolinic acid,-0.8773784664130705
+"nicotinic acid, propyl ester",-2.062752726614887
+nitenpyram,-3.014351211539791
+n-isonicotinoyl-n'-nonanoylhydrazine,-3.842942340189828
+4-cyanopyridine,-0.7573168262836738
+3-cyanopyridine,-0.830781734866553
+2-ethylpyridine,-0.7450798562500802
+"2,6-lutidine",-0.8002270576969901
+n-isonicotinoyl-n'-decanoylhydrazine;  n-decanoyl-n'-isonicotinoylhydrazine,-4.345703867881468
+"3-pyridinecarboxylic acid, hydrazide",-1.0462422872988275
+acetamiprid,-2.2373246529993187
+(2~{Z})-2-(pyridine-4-carbonylhydrazinylidene)propanoic acid,-1.7999745265827578
+3-pyridinecarbothioic acid,-1.0734547822363223
+pyridine-3-carboxamide,-0.8600755636176711
+"5-acetyl-6-methylpyridine-3,4-dicarboxylic acid",-1.647410977670098
+triclopyr,-2.397369780981501
+"2,4,6-collidine",-1.3329415079428162
+4-methylpyridine,-0.44823062423035465
+3-methylpyridine,-0.32590843786466767
+methyl nicotinate,-1.0890771736974365
+4-pyridinemethanol,0.05112226575234065
+(4Z)-4-(Pyridine-4-carbonylhydrazinylidene)pentanoic acid,-1.885790888968867
+3-ethylpyridine,-0.9524365696382976
+"2,3,4-pyridinetricarboxylic acid",-1.0131739645622624
+"3,5-pyridinedicarboxylic acid, 2,6-dimethyl-",-1.6970966180266451
+"nicotinic acid, ethyl ester",-1.5830575073262643
+chlorpyrifos,-5.2455664828673765
+"1,2,4-triazolidine-3,5-dione, 4-methyl-1-phenyl-",-1.8345911401331463
+cyclosulfamuron,-4.073402525057011
+"disodium {1-ethyl-5-[(E)-2-(4-{4-[(E)-2-[1-ethyl-2-hydroxy-4-methyl-6-oxo-5-(sulfonatomethyl)-1,6-dihydropyridin-3-yl]diazen-1-yl]benzenesulfonyl}phenyl)diazen-1-yl]-6-hydroxy-4-methyl-2-oxo-1,2-dihydropyridin-3-yl}methanesulfonate",-1.2745955913233558
+"[2-[2-oxo-5-(2,4,4-trimethylpentan-2-yl)-3H-1-benzofuran-3-yl]-4-(2,4,4-trimethylpentan-2-yl)phenyl] acetate",-7.501751327365655
+"propanoic acid, 3-hydroxy-2-methyl-, 2,3,3a,4,5,",-2.356084777347945
+"1h-1,2,3-triazolo[4,5-d]pyrimidine",-1.105059709120163
+"2,2-dimethyl-3-methylidenebicyclo[2.2.1]heptane",-4.160862423796438
+ascorbic  acid;  vitamin c,-0.31905888960744366
+"(5R)-5-[(1S)-1,2-dihydroxyethyl]-4-ethoxy-3-hydroxy-5H-furan-2-one",-0.6678548898493869
+"2,4,6(1h,3h,5h)-pyrimidinetrione, 5-ethyl-5-(1-p",-1.788815420945791
+"4-(6,7-dimethoxyquinazolin-4-yl)piperazine-1-carboxylic acid thiophen-3-ylamide",-4.999761595566965
+triphenylphosphane,-5.360753614874882
+methanidylidyneoxidanium triphenylphosphane (2Z)-4-oxopent-2-en-2-olate rhodium,-4.617387442948603
+"(5~{Z})-5-[(3,4-dihydroxyphenyl)methylidene]-2-sulfanylidene-1,3-thiazolidin-4-one",-2.79606536807004
+"3,3-dimethyl-7-oxo-6-[(2-phenylacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",-2.08372968840791
+amoxicillin,-1.7403962736923269
+ampicillin,-1.8632102698956046
+"6-{[amino(phenyl)acetyl]amino}-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",-1.7807075249723823
+thiazolsulfone,-2.785814940232192
+4-(4-methylsulfonylphenyl)-3-phenyl-5H-furan-2-one,-3.890102712665197
+"2-sulfamoyl-5-pentafluorobenzoylamido-1,3,4-thiadiazole",-3.2761687886016793
+"5-tert-butyl-2-[5-(5-tert-butyl-1,3-benzoxazol-2-yl)thiophen-2-yl]-1,3-benzoxazole",-6.832666489429252
+"5-methyl-octahydro-2-benzofuran-1,3-dione",-1.9302588643222454
+"hexahydro-2-benzofuran-1,3-dione",-1.61321022515925
+a-glucose-1-phosphate,-0.3328895757085225
+4-methyl-2-(2-methylprop-1-en-1-yl)oxane,-2.8798081955374872
+3-pentyloxan-4-yl acetate,-2.7504381727855907
+"2h-pyran, tetrahydro-2-methoxy-6-methyl-",-0.6841938472931377
+tetrahydropyran,-0.3248250662788224
+3-O-Octanoylhexopyranose,-1.1870831649790263
+hexyl D-glucoside,-0.6389980710648195
+d-glucose;  dextrose,0.318323780793955
+"6-(hydroxymethyl)-4-octylsulfanyloxane-2,3,5-triol",-1.298244501989039
+lactitol,0.06511480861948167
+xylose,0.5212873300528782
+fructose,0.48920234780781957
+"2,2,6-trimethyl-6-vinyltetrahydro-2H-pyran",-2.911062060860206
+ranimustine,-1.2696088560570855
+"[(2R,3R,4S,5R,6R)-3,4,5,6-tetrakis(acetyloxy)oxan-2-yl]methyl acetate",-2.1251498244278597
+alpha-d-glucose,0.3226903542624031
+tetrahydropyran-2-methanol,0.30917748185001176
+6-O-(Octylcarbamoyl)hexopyranose,-1.5879531223046517
+Alpha-Methylglucoside,0.29153491633476375
+"(3,4,5,6-tetrahydroxyoxan-2-yl)methyl-n-nonylcarbamate",-1.6941681912399442
+6-O-(Decylcarbamoyl)hexopyranose,-1.9187520853139624
+4-methyl-2-(2-methylpropyl)oxan-4-ol,-1.5841341177658077
+2-isobutyl-4-methyltetrahydro-2H-pyran,-3.126729956988956
+"benzyldimethyl(2-{2-[4-(2,4,4-trimethylpentan-2-yl)phenoxy]ethoxy}ethyl)azanium chloride",-2.8409672142036917
+perylene,-7.652354454524618
+colchicine,-4.390539357023589
+colchicine,-4.446118794709442
+"Bis(2-hydroxyethyl) 2-[(6-oxobenzo[c][2,1]benzoxaphosphinin-6-yl)methyl]butanedioate",-2.261308856535782
+"2-[(6-oxobenzo[c][2,1]benzoxaphosphinin-6-yl)methyl]butanedioic acid",-3.3169268791912865
+troclosene sodium,-0.9423340792093541
+ethoxysulfuron,-3.7289910871010887
+fluthiamide,-5.042913592428076
+"3-pyrazoline-5-thione, 1,3-dimethyl-2-phenyl-",-3.2747811024807776
+"1,3-xylene; 1,4-diethylcyclohexane; 8,15-diethylhexacosane; anthracene; naphthalene; tetradecahydroanthracene; triacontane",-6.477818617295108
+"4,6-dimethyl-8,9,10,11-tetrahydro-[1]benzoxolo[2,3-h]chromen-2-one",-5.031104811201713
+"2,6-dibromoquinonechloroimide",-3.7906679212968015
+"n1-(2-sulfamoyl-1,3,4-thiadiazol-5-yl)-n4-(glycyl)sulfanilamide",-2.2136053377993896
+"4-amino-N-(5-ethyl-1,3,4-thiadiazol-2-yl)benzenesulfonamide",-2.71684221411529
+"2-sulfamoyl-5-(4-chloro-3-nitrobenzenesulfonamido)-1,3,4-thiadiazole",-2.9140131401556455
+"acetazolamide  analog c 13; 5-pentafluorobenzenesulfonylamino-1,3,4-thiadiazole-2-sulfonamide",-2.8643447442865506
+"2-sulfamoyl-5-(2,4-dinitrobenzenesulfonamido)-1,3,4-thiadiazole",-2.9741397931992504
+"2-(n4-glycylglycylsulfanilamido)-1,3,4-thiadiazole-5-sulfonamide",-2.233678394951345
+"n4-acetylsulfaethidole; 2-(n4-acetylsulfa)-5-ethyl-1,3,4-thiadiazole",-3.157086919164459
+glybuthiazole,-3.588088608036135
+"sulfanilamide, n1-(5-isobutyl-1,3,4-thiadiazol-2",-3.1708648730785836
+sulfamethiazole,-2.6933715920126446
+"2-sulfamoyl-5-phenylsulfonamido-1,3,4-thiadiazole",-2.8002688987248177
+"benzenesulfonamide, 4-amino-n-(5-propyl-1,3,4-th",-3.012278573292423
+"2-sulfamoyl-5-(4'-tolyl)sulfonamido-1,3,4-thiadiazole; 5-(4-methylbenzenesulfonylamino)-1,3,4-thiadiazole-2-sulfonamide",-2.795287977407157
+"5-(4-aminobenzenesulfonamido)-1,3,4-thiadiazole-2-sulfonamide",-2.7550302922650474
+"5-(3-aminobenzenesulfonamido)-1,3,4-thiadiazole-2-sulfonamide",-2.701837491523006
+"2-sulfamoyl-5-(4-chlorobenzenesulfonamido)-1,3,4-thiadiazole",-2.777360882366827
+"2-sulfamoyl-5-(4'-anisyl)sulfonylamido-1,3,4-thiadiazole; 5-(4-methoxybenzenesulfonylamino)-1,3,4-thiadiazole-2-sulfonamide",-2.8151239965088872
+"5-(2,4,6-trimethylbenzenesulfonamido)-1,3,4-thiadiazole-2-sulfonamide",-3.02772598175162
+"benzenesulfonamide, 4-amino-n-1,3,4-thiadiazol-2",-2.525646695741112
+"2-sulfamoyl-5-(4-bromobenzenesulfonamido)-1,3,4-thiadiazole",-2.769286538101866
+"benzenesulfonamide, 4-amino-n-[5-(1-methylethyl)",-3.0916663581652113
+"2-sulfamoyl-5-(4-nitrobenzenesulfonamido)-1,3,4-thiadiazole",-3.082903733873569
+"2-sulfamoyl-5-(3-nitrobenzenesulfonamido)-1,3,4-thiadiazole",-2.833255792388507
+"5-(2-carboxybenzenesulfonamido)-1,3,4-thiadiazole-2-sulfonamide",-2.318236822567536
+"5-(4-acetylaminobenzenesulfonamido)-1,3,4-thiadiazole-2-sulfonamide",-2.743046280012545
+"2-sulfamoyl-5-(2-nitrobenzenesulfonamido)-1,3,4-thiadiazole",-2.946640372325657
+"2-sulfamoyl-5-(4-iodobenzenesulfonamido)-1,3,4-thiadiazole",-2.8690956071629037
+metaldehyde (tetramer),-0.4420423995366164
+sodium; 5-chloro-3-[3-methyl-5-oxido-1-(3-sulfonatophenyl)pyrazol-4-yl]diazenyl-2-oxidobenzenesulfonate; chromium(+3) cation,-1.6641601938208281
+picein,-1.2790855540388548
+helicin,-1.4457099999281298
+"2-(hydroxymethyl)-6-(3-nitrophenoxy)oxane-3,4,5-triol",-1.6876254405096318
+"d-glycero-d-gulo-heptopyranoside, phenyl, á-",-0.9996238498980862
+coniferin dihydrate,-1.4343777114360436
+salicin,-0.9798318436655944
+"2-(phenoxy)oxane-3,4,5-triol",-0.9452285021327317
+picein,-1.2441790141418874
+"2-(hydroxymethyl)-6-(phenoxy)oxane-3,4,5-triol",-0.9858406898752679
+salicin,-1.0234912958862088
+"dibenz(a,h)anthracene",-7.943555886595924
+"6a,7,8,9-tetrahydro-5H-pyrrolo[2,1-c][1,4]benzodiazepine-6,11-dione",-2.2422725731320523
+"2-chloro-6a,7,8,9-tetrahydro-5H-pyrrolo[2,1-c][1,4]benzodiazepine-6,11-dione",-2.8718043706968404
+"8-hydroxy-6a,7,8,9-tetrahydro-5H-pyrrolo[2,1-c][1,4]benzodiazepine-6,11-dione",-1.9510142659226102
+5-indanol,-1.649809422611402
+indane,-2.731023179233849
+"1-(6-tert-butyl-1,1-dimethyl-2,3-dihydro-1H-inden-4-yl)ethan-1-one",-5.033906263647036
+"heptyl 3-[3-(2H-1,2,3-benzotriazol-2-yl)-5-tert-butyl-4-hydroxyphenyl]propanoate nonyl 3-[3-(2H-1,2,3-benzotriazol-2-yl)-5-tert-butyl-4-hydroxyphenyl]propanoate octyl 3-[3-(2H-1,2,3-benzotriazol-2-yl)-5-tert-butyl-4-hydroxyphenyl]propanoate",-6.48438541432274
+"sodium 3-(2H-1,2,3-benzotriazol-2-yl)-5-(butan-2-yl)-4-hydroxybenzene-1-sulfonate",-1.2379149115289787
+"2-(2H-1,2,3-benzotriazol-2-yl)-4-(2,4,4-trimethylpentan-2-yl)phenol",-5.972294529282056
+"2-(2H-1,2,3-benzotriazol-2-yl)-4-methylphenol",-3.420796208495576
+"2-(2H-1,2,3-benzotriazol-2-yl)-4,6-bis(2-methylbutan-2-yl)phenol",-6.4078391100953835
+3-[3-(benzotriazol-2-yl)-5-tert-butyl-4-hydroxyphenyl]propanoic acid,-4.381958793890919
+"2-tert-butyl-6-(5-chloro-2H-1,2,3-benzotriazol-2-yl)-4-methylphenol",-5.459097750755861
+methyl 3-[3-(benzotriazol-2-yl)-5-tert-butyl-4-hydroxyphenyl]propanoate,-5.024278122652186
+quinethazone,-2.526703689439057
+naproxen-derivat 3 d,-4.8298258468086335
+8-phenylcaffeine,-2.2686844643423107
+8-phenyltheophylline,-2.5548491766761012
+1-methyl-4-methoxycarbonyl,-0.11993739743544456
+1-hexyl-4-methoxycarbonyl-,-1.7020231470817229
+sodium (2S)-1-hexadecanoyl-5-oxopyrrolidine-2-carboxylate,-1.790591946309966
+calcium bis((2S)-5-oxopyrrolidine-2-carboxylate),-0.4675818750176896
+5-oxo-DL-proline,-0.10684601045555038
+1-ethylpyrrolidin-2-one,0.19692973595941393
+1-octylpyrrolidin-2-one,-3.0516046958747127
+"2-pyrrolidinone, 1-nitroso-",-0.48170872225467204
+sodium (2S)-5-oxopyrrolidine-2-carboxylate,0.6243986005711002
+1-methylpyrrolidin-2-one,0.5837465844856625
+1-lauryl-2-pyrrolodone,-4.895778577587869
+pyrrolidone,0.2877577607794025
+1-lauryl-4-carboxy-2-pyrrolodone,-4.250510542524133
+1-methyl-4-carboxy-2-pyrrolodone,-0.03636722123601901
+"8h-purine-8-thione, 1,7-dihydro-",-2.1001734080274184
+terfenadine,-5.227112766890909
+"pyrido[3,2-d]pyrimidin-4(1h)-one",-1.750475066139408
+"5,6-dihydro-2-sulfamoylthieno[3,2-b]thiopyran-4,4-dioxide-7-one",-2.662742908247669
+"2-(4-methylphenyl)-1,3-benzothiazole",-5.288715010416482
+"phosphonic acid, [[4-(2-benzothiazolyl)phenyl]me",-4.836513181870217
+"ethyl 2-[4-(1,3-benzothiazol-2-yl)phenyl]acetate",-5.097181941261246
+"2-(4-aminophenyl)-6-methyl-1,3-benzothiazole-7-sulfonic acid",-3.6185220238098177
+2-(4-Aminophenyl)-6-methyl-benzothiazole,-4.883666899066656
+kni-272;  kynostatin,-3.3430306767682074
+"2,2-dichloro-1-(3-methyl-2,3-dihydro-1,4-benzoxazin-4-yl)ethanone",-3.4605399342808525
+"4,4'-dipyridyl",-2.108027728553445
+"4-hydroxy-2,5-dimethyl-2,3-dihydrofuran-3-one",-0.38780411269743864
+"sodium (2R)-2-[(1R)-1,2-dihydroxyethyl]-4-hydroxy-5-oxo-2,5-dihydrofuran-3-olate",0.15800037648835233
+l-ascorbic acid,-0.37330491487809553
+2-[benzyl(tert-butyl)amino]-1-[4-hydroxy-3-(hydroxymethyl)phenyl]ethan-1-one hydrochloride,-0.8252249158007533
+benazolin,-2.5238774371218007
+benazolin-ethyl,-3.497331248429527
+sulfasalazine,-4.763314025724996
+sulfasalazine,-4.738818970938509
+"13-ethyl-3-methoxy-6,7,11,12,13,14,15,16-octahydro-17H-cyclopenta[a]phenanthren-17-one (non-preferred name)",-5.2470808618434575
+"sodium 2-{2,5-dichloro-4-[(E)-2-(2-methyl-1H-indol-3-yl)diazen-1-yl]benzenesulfonamido}ethane-1-sulfonate",-1.4842367416453275
+Simetryn,-1.5464905729925835
+ipatone,-2.1215010759061292
+norazine,-2.0928349779451225
+terbutryn,-3.0164830510947183
+trietazine,-2.4974906704899964
+g-32292 (aratone),-1.8555044423481948
+desethylatrazine,-1.9490987012011078
+prometryne,-3.0006229969772127
+methoproptryne,-2.3285833781972274
+"6-({bis[(5-carboxypentyl)amino]-1,3,5-triazin-2-yl}amino)hexanoic acid",-3.918093706127442
+"2,4-bis((3-methoxypropyl)amino)-6-(methylthio)-s",-2.1218325116668213
+hexamethylmelamine,-1.3297972236741835
+cyanazine,-2.5555341388729147
+terbumeton,-2.3791210840203263
+atratone,-2.11615705506098
+2-diethylamino-4-ethylamino-6-methoxy-s-triazi*,-1.9559437016540435
+"simazine;  2-chloro-4,6-di(ethylamino)-1,3,5-triazine",-2.1235313093713346
+eglinazine ethyl,-2.183406770626135
+"2,4,6-triethoxy-s-triazine",-1.9515586989869127
+"N-ethyl-N'-isopropyl-6-(methylsulfanyl)-1,3,5-triazine-2,4-diamine",-2.547340173377998
+"propazine;  2-chloro-4,6-bis(isopropylamino)-1,3,5-triazine",-2.836889501374337
+"1,3,5-triazine-2,4,6-triamine phosphate",-1.1124938682619834
+chlorazine,-2.931151457439765
+proglinazine ethyl,-2.3588528887711826
+"tris(prop-2-en-1-yloxy)-1,3,5-triazine",-2.4706003216007733
+"1,3,5-triazine-2,4,6-triamine",-1.6478389399777353
+"2-chloro-4,6-diamino-s-triazine",-1.8453059886759733
+desisopropylatrazine,-1.8018211864308136
+desmetryne,-2.09985350503045
+"2,4,6-trichloro-1,3,5-triazine",-2.300052831311379
+"2-chloro-4-isopropylamino-6-propylamino-1,3,5-triazine",-2.776373977218384
+ipazine,-2.7497547190411202
+"(phosphonooxy)phosphonic acid; 1,3,5-triazine-2,4,6-triamine",-1.016833476495357
+"wl 9385;  6-azido-n-butyl-n-ethyl-[1,3,5]triazine-2,4-diamine",-3.4240417446113653
+aziprotryne,-3.456569387893654
+"terbutylazine;  2-tert-butylamino-4-chloro-6-ethylamino-1,3,5-triazine",-2.972616933067948
+"simetryne; 2-methylthio-4,6-di(ethylamino)-1,3,5-triazine",-2.1621092105836306
+simetone,-1.9459638697451633
+menazon,-2.4875236847512947
+dimethamrtryne,-3.29708781852478
+"prometon;  2,4-bis(isopropylamino)-6-methoxy-1,3,5-triazine",-2.338816880575062
+"6-chloro-N'-ethyl-N-propan-2-yl-1,3,5-triazine-2,4-diamine",-2.4491243425167615
+secbumeton,-2.3785977965148044
+dipropetryne,-3.5993599864921406
+"tris(2-[bis(2-hydroxyethyl)amino]ethan-1-ol); 6-({bis[(5-carboxypentyl)amino]-1,3,5-triazin-2-yl}amino)hexanoic acid",-0.8594221650656376
+disodium 8-(phenylamino)-5-[[4-[(5-sulphonatonaphthyl)azo]naphthyl]azo]naphthalenesulphonate,-3.2540122736310684
+"(2-methyl-1-oxo-1-prop-2-enoxypropan-2-yl) 2-chloro-5-[3-methyl-2,6-dioxo-4-(trifluoromethyl)pyrimidin-1-yl]benzoate",-4.949744301265243
+silafluofen,-6.3663159607161095
+"4-hydroxy-7-oxo-4,5,6,7-tetrahydro-2-sulfamoylthieno[2,3-b]thiopyran",-2.1418118377738913
+"(2-phenylbutan-2-yl)benzene; (2-phenylethyl)benzene; 1,2,4,5-tetraethylbenzene; 1-methyl-2-phenylbenzene; 1-methylnaphthalene; benzene; cyclohexylbenzene; ethenylbenzene; ethylbenzene; phenylbenzene; toluene",-5.431125838999174
+4-(propan-2-yl)cyclohexan-1-ol,-1.8452593130821142
+2-[1-(carboxymethyl)cyclohexyl]acetic acid,-1.5005215314582014
+"1,1,3-trimethylcyclohexane",-4.409654707940486
+"3-ethoxy-1,1,5-trimethylcyclohexane",-3.6515761230748653
+"cyclohexanol, 1-ethynyl-, carbamate",-1.454782853623251
+2-methylcyclohexanol,-0.6973669846127564
+cyclohexanol,-0.38779870907454517
+"6-aminocyclohexane-1,2,3,4,5-pentol",0.10461757213949933
+1-cyclohexyl-3-(2-dimethylaminoethyl)urea,-0.845884281938465
+4-methylcyclohexanol,-0.8377912395153194
+cyclohexanecarboxylic acid,-1.0869196095155906
+"1,4-bis[(E)-prop-1-enoxy]cyclohexane 1,4-di(prop-1-enoxy)cyclohexane",-3.8184656511362265
+1-(2-ethylbutyl)cyclohexane-1-carboxylic acid,-3.712457113584031
+"cyclohexane-1,2-diamine",0.2945097040747326
+"cis-1,2-Dimethylcyclohexane",-4.0911305826053255
+bromocyclohexane,-3.2770121307246187
+1-cyclohexyl-3-decylurea,-5.345983592306677
+N-methylcyclohexanamine,-0.5532377007820097
+"[(1S,2R,5S)-5-methyl-2-propan-2-ylcyclohexyl] acetate",-3.482266287759292
+"(2Z,4Z,2'E,4'E)-4,4'-[(1S,2S)-1,2-Cyclohexanediyldinitrilo]bis(2-penten-2-ol)",-2.818009585234889
+"(1R,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexyl (2S)-2-hydroxypropanoate",-2.548883835940895
+cyclohexylmethyl-dimethoxysilane,-2.0331910149426564
+Lindane,-4.7732086853711335
+"2,2,6-trimethylcyclohexyl propanoate",-3.603600894278461
+pentyl 4-(3-cyclohexylureido)butanoate;  4-(3-cyclohexylureido)butanoic acid pentyl ester,-4.067872166407518
+1-(4-Ethoxyphenyl)-1-methylurea,-1.7323687242413854
+"5-isocyanato-1-(isocyanatomethyl)-1,3,3-trimethylcyclohexane",-3.401743502506575
+2-tert-butylcyclohexyl ethyl carbonate,-4.378106845888524
+2-tert-butylcyclohexyl acetate,-3.676150289638194
+N-Methylsulfonylcyclohexanesulfonamide,-1.304011485417743
+Cyclohexanol_Acetate,-1.6523968319172426
+1-(2-ethylbutyl)cyclohexane-1-carbonitrile,-4.330811207629019
+d-quercitol;  pentahydroxycyclohexane,0.12655940609731423
+cyclohexyl methylphosphonofluoridate,-1.775391638015779
+cyclohexanamine,0.030592404424135466
+3-cyclohexyl-2-mercaptopropenoic  acid,-2.33982686094294
+1-Mentanol  ,-2.3258265511707448
+2-Mentanol  ,-2.1606663203025804
+cyclohexylacetic acid,-1.4908915951839135
+3-Mentanol  ,-2.114052060021206
+4-tert-butylcyclohexan-1-ol,-2.4216548173087564
+"3-(aminomethyl)-3,5,5-trimethylcyclohexan-1-ol",-0.5861923631384485
+1-methyl-4-(propan-2-yl)cyclohexane,-4.677723561530344
+"propanoic acid, 2-(cyclohexyloxy)-2-methyl-",-1.7358379445944156
+(cyclohexylmethyl)tris(dimethylamino)phosphanium; tetrafluoroboranuide,-3.524222471792496
+d-quercitol,0.09465822060624393
+1-hydroxy-cyclohexanecarboxylic acid,-0.30018854824141766
+cycloate,-3.598784847830113
+1-ethynylcyclohexyl acetate,-1.812906505891577
+"diethyl cyclohexane-1,4-dicarboxylate",-1.9942502659040429
+"3-[(1R,3R)-3-[(dimethylcarbamoylamino)methyl]-3,5,5-trimethylcyclohexyl]-1,1-dimethylurea",-2.166499449645563
+"cyclohexane-1,4-dicarboxylic acid",-0.9314270743627665
+tranexamic acid,-0.7187601897460303
+1-cyclohexylethyl butanoate,-4.121649716134991
+phytic acid,-1.6912026104820388
+2-(2-methylbutan-2-yl)cyclohexyl acetate,-3.9468798772775826
+"1,1-bis(tert-butylperoxy)-3,3,5-trimethylcyclohexane",-4.610286341338895
+2-(cyclohexylamino)ethane-1-sulfonic acid,0.49892741149173164
+"1-(3,3-dimethylcyclohexyl)pent-4-en-1-one",-3.90929741607141
+"N,N-dimethylcyclohexanamine",-0.7770063105106372
+ethylcyclohexane,-4.160745728139114
+"1,2-dimethylcyclohexane (trans)",-4.097089261763625
+1-Isopropyl-2-methoxy-4-methylcyclohexane,-3.5578288803176426
+"1,1,2,2,3,3,4,5,5,6-decafluoro-4,6-bis(trifluoromethyl)cyclohexane",-6.299544416451566
+2-isopropenyl-5-methylcyclohexanol,-1.9640956426711447
+2-methylcyclohexyl acetate,-1.9256442996783136
+4-tert-butylcyclohexyl prop-2-enoate,-4.294047103106946
+(ethenyloxy)cyclohexane,-2.389440103071837
+chlorocyclohexane,-2.763306943707706
+propan-2-ylcyclohexane,-4.481657636810349
+"1,2-cyclohexanediol, 1-methyl-4-(1-methylethenyl",-0.854926176847477
+"(2E)-1-(2,6,6-trimethylcyclohex-1-en-1-yl)but-2-en-1-one",-3.8243582489548857
+4-cyclohexylbutan-2-ol,-2.6557656968115335
+Neomenthol,-2.2383266650827167
+buminafos,-3.2406354818840293
+"(1R,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexyl acetate",-3.472441054436522
+ethyl 2-cyclohexylpropanoate,-3.432640899517623
+"1,4-bis(2-ethylhexyl) cyclohexane-1,4-dicarboxylate",-6.08270739817649
+1-ethynylcyclohexanol,-0.7281042844499973
+cyclohexylmercapto-acetic acid,-1.7405013304496038
+3-(cyclohexylamino)propane-1-sulfonic acid,-0.7938615939561133
+4-cyclohexyl-4-methylpentan-2-one,-3.3574209292679975
+5-methyl-2-(propan-2-yl)cyclohexan-1-ol,-2.2250625742017207
+quinic acid,-0.06275600888261587
+terpin,-0.8548624376849345
+2-[1-(aminomethyl)cyclohexyl]acetic acid hydrochloride,-0.00041234413411137536
+"1,2-bis(2-methylpropyl) cyclohexane-1,2-dicarboxylate",-4.250902284475684
+"3,3,5-trimethylcyclohexyl prop-2-enoate",-3.837663132499343
+"1,2-dimethylcyclohexane (cis)",-4.098060393726966
+myo-inositol,-0.28911410183400754
+inositol monophosphate,-0.09435426525822051
+"1,4-dimethyl cyclohexane-1,4-dicarboxylate",-1.4749357702090906
+4-tert-butylcyclohexyl acetate,-3.989397723653512
+"3,3,5-trimethylcyclohexyl 2-methylprop-2-enoate",-4.2536974086708295
+cyclohexanethiol,-2.5732853812783874
+"trans-cyclohexane-1,2-dicarboxylic acid",-0.8614078269255495
+"1,4-dimethylcyclohexane",-4.124116168614892
+lomustine,-2.9210829719498514
+1-[(2-tert-butylcyclohexyl)oxy]butan-2-ol,-3.6829621713393528
+"menthane, monohydroperoxy derivative",-3.142894183566521
+prop-2-en-1-yl 3-cyclohexylpropanoate,-4.161402895338417
+(3-nitrooxycyclohexyl) nitrate,-2.544129902702898
+"1,2-Cyclohexanediol dinitrate",-1.9564628624328073
+"1,1-bis(tert-butylperoxy)cyclohexane",-4.633350050993809
+2-isopropyl-5-methylcyclohexanol,-2.250792816054978
+"3-[(2-isopropyl-5-methylcyclohexyl)oxy]propane-1,2-diol",-1.9795129601941763
+"1,1-bis[(2-methylbutan-2-yl)peroxy]cyclohexane",-5.335850469204933
+terpin hydrate (cis-form),-0.2824312539188651
+1-cyclohexylethyl acetate,-2.5864470365113754
+"3,3,5-trimethylcyclohexanol",-1.6680889857043293
+5-methyl-2-(propan-2-yl)cyclohexan-1-ol,-2.2435612748622598
+"dipropyl cyclohexane-1,2-dicarboxylate",-3.2785660186109737
+methylcyclohexane,-3.6118869275296035
+cyclohexyl 2-methylprop-2-enoate,-2.8984754148279106
+cyclohexane,-3.6567414089983714
+4-(propan-2-yl)cyclohexyl propanoate,-3.846642477855588
+"1,4-bis(iodomethyl)cyclohexane",-5.363703680001026
+Coumachlor,-5.207578014867371
+warfarin,-4.434883786908832
+fluridone,-5.5066686563095715
+"disodium 4-amino-3,6-bis[(E)-2-{4-[(E)-2-(2,4-diaminophenyl)diazen-1-yl]phenyl}diazen-1-yl]-5-hydroxynaphthalene-2,7-disulfonate",-1.596228767242509
+heptenophos,-2.9885377664121213
+heptenophos,-3.324509363211206
+ofurace,-2.5345972525014715
+"(1S,2S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl 2-methylprop-2-enoate",-4.361046605689552
+"(1S-endo)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",-1.8909231565079925
+"1,7,7-trimethylbicyclo[2.2.1]hept-2-yl acetate",-3.1161617238073696
+(+)-fenchol,-1.7930415667507837
+"2-bornanecarboxylic acid, 2-amino-",-1.3011290048407633
+"(1S,2S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl prop-2-enoate",-3.9434294826678125
+d-borneol,-1.9464472618870965
+"(1,5,5-trimethyl-6-bicyclo[2.2.1]heptanyl) acetate",-3.1884001083309217
+"(1R,2R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl acetate (1S,2S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl acetate",-3.12773299831931
+endo-bornyl  acetate;  endo-borneol acetate,-3.1175475196528732
+borneol,-2.0000977078233317
+"sodium 4-{4-[(E)-2-(3-chloro-2-hydroxy-5-nitrophenyl)diazen-1-yl]-3-methyl-5-oxo-4,5-dihydro-1H-pyrazol-1-yl}benzene-1-sulfonate",-2.3063699897251717
+"2-(4-bromo-3-hydroxyquinolin-2-yl)-2,3-dihydro-1H-indene-1,3-dione",-5.815045768435467
+"2-quinolin-2-yl-1H-indene-1,3(2H)-dione",-5.400405105660311
+"disodium 2-(1,3-dioxo-2,3-dihydro-1H-inden-2-yl)quinoline-6,8-disulfonate",-1.0364591431778498
+sodium 7-amino-8-[(E)-2-[2-(benzenesulfonyl)phenyl]diazen-1-yl]-3-sulfonaphthalen-1-olate,-2.0465521024386537
+azepan-2-one,-0.2133917666655066
+1-ethenylazepan-2-one,-0.6727209667847094
+2-methyltetrahydrofuran,-0.17700067933759894
+2-(5-ethenyl-5-methyloxolan-2-yl)propan-2-ol,-1.1110628361915658
+oxolan-2-ylmethyl 2-methylprop-2-enoate,-1.2140873530794332
+"Sorbitan monolaurate, ethoxylated",-2.4274172981254303
+"3-furanol, tetrahydro-",1.060222352272551
+3-methyloxolane,-0.05542794355331591
+oxolan-2-ylmethanol,0.8683883902739813
+tetrahydrofuran,0.25127938824717877
+Fructose,0.6369130370614687
+"2,5-tetrahydrofurandimethanol",0.6364243710080273
+(E)-1-methyl-3-nitro-2-(oxolan-3-ylmethyl)guanidine,-1.3609602684377475
+"2,5-dimethyltetrahydrofuran",-0.7184039056998216
+"2-furanol, 5-ethyltetrahydro-",-0.06690403498718087
+"(2R)-2-[(2R,3R,4S)-3,4-dihydroxyoxolan-2-yl]-2-hydroxyethyl dodecanoate",-2.707893089610835
+oxolan-2-ylmethyl prop-2-enoate,-0.9695826803479177
+"(2R)-2-[(2R,3R,4S)-3,4-bis(octadecanoyloxy)oxolan-2-yl]-2-hydroxyethyl octadecanoate (2R)-2-[(2R,3R,4S)-3,4-dihydroxyoxolan-2-yl]-2-hydroxyethyl octadecanoate (2R)-2-hydroxy-2-[(2R,3R,4S)-3-hydroxy-4-(octadecanoyloxy)oxolan-2-yl]ethyl (9Z)-octadec-9-enoate",-7.155886981774133
+"(2R)-2-[(2R,3R,4S)-3,4-dihydroxyoxolan-2-yl]-2-hydroxyethyl hexadecanoate",-4.55342619108645
+aucubin,-0.8487623153984687
+"morpholine, 4,4',4''-phosphinylidynetris-",-0.29333198587400605
+"4,5-methylenephenanthrene",-6.127881606741203
+"4-[(E)-2-(2-chloro-4-{3-chloro-4-[(E)-2-(3-methyl-5-oxo-1-phenyl-4,5-dihydro-1H-pyrazol-4-yl)diazen-1-yl]phenyl}phenyl)diazen-1-yl]-3-methyl-1-phenyl-4,5-dihydro-1H-pyrazol-5-one",-7.548710539270876
+gentisin,-2.405665183574905
+hydralazine;  1-hydrazinophthalazine,-1.3746363293489896
+phthalazine,-1.5950511750683547
+"4-aminonaphthalene-1,2-dione",-2.652612983233438
+diphenyl methylphosphonate,-3.7549331669636814
+isodecyl diphenyl phosphate,-5.283640505295041
+2-ethylhexyl diphenyl phosphate,-4.9530164292586125
+phosdiphen,-5.276250213292519
+octyldiphenyl phosphate,-5.069308155413071
+diphenylmethyl phosphate,-3.6301220189415098
+"phosphorohydrazidic acid, diphenyl ester",-3.1147842583689718
+buparvaquone,-5.768745008099094
+Ciaftalan zinc,-6.673984374869093
+4-(3-adamantan-1-ylureido)butanoic acid,-2.498238879362771
+amantadine;  1-aminoadamantane,-1.2165620623280768
+4-[3-(adamantan-1-yl)ureido]butanoic acid pentyl ester;  pentyl  4-[3'-(adamantan-1''-yl)ureido]butanoate,-4.85921285505943
+methyl 4-(3-adamantan-1-ylureido)butanoate; 4-(3-adamantan-1-ylureido)butanoic acid methyl ester,-3.0149069065709897
+1-adamantan-1'-yl-3-decylurea,-5.814356796478274
+4-chloro-2-(furan-2-ylmethylamino)-5-sulfamoylbenzoic acid,-2.832239175305665
+"4,6-di(isopropylamino)-1,3,5-triazine-2(1h)-one;   \hydroxypropazine\\\""""",-2.604818913421172
+"4-diethylamino-6-ethylamino-1,3,5-triazine-2(1h)-one;   \hydroxytrietazine\\\""""",-2.222955547061044
+Alloxan,-1.6694170191086641
+"2-[9-(1-{[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoyl]oxy}-2-methylpropan-2-yl)-2,4,8,10-tetraoxaspiro[5.5]undecan-3-yl]-2-methylpropyl 3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoate",-6.792768205852997
+"2(5h)-furanone, 5-methylene-",-0.6133872230221759
+fluxofenim,-4.225374144942002
+oxabetrinil,-2.2408835331179833
+"9-acridinol, 9,10-dihydro-10-methyl-9-phenyl-",-4.822459430687783
+"1-(1,5-dimethyl-3-oxo-2-phenylpyrazol-4-yl)-3-phenylurea",-4.393075095333278
+2-(benzyloxy)naphthalene,-5.437582469546514
+3-chloro-2-phenylsulfonamidopyridine,-3.6951558945064518
+5-methyl-2-(4-nitrophenylsulfonamido)pyridine;  n-(5-methylpyridin-2-yl)-4-nitrobenzenesulfonamide,-3.7293001703520003
+Sulfapyridine,-2.5984993274860555
+n-(5-ethoxycarbonylpyridin-2-yl)benzenesulfonamide,-3.226592163850262
+"acetamide, n- 4- (2-pyridinylamino)sulfonyl phen",-3.0521085023210577
+"2,4-dihydroxypyridine",-0.575579702220181
+4-hydroxypyridine,0.1845163904900053
+"3-pyridinecarbonitrile, 6-chloro-1,2-dihydro-4-h",-2.4207953213994458
+"2-(3,5-diiodo-4-oxopyridin-1-yl)-~{N},~{N}-diethylacetamide",-2.718324380261702
+"2-(3,5-dibromo-4-oxopyridin-1-yl)-~{N},~{N}-diethylacetamide",-2.8849932905180204
+propyliodone,-3.039827308014062
+"3,5-dichloro-2,6-dimethyl-4-pyridinol",-2.4768566981024245
+dibenzothiophene,-5.252400681149896
+2-(chloromethyl)oxirane; 4-[2-(4-hydroxyphenyl)propan-2-yl]phenol; 2-methyloxirane,-4.173063532826179
+Isolongifolanone,-4.112739384054291
+epristeride; skf-105657,-5.332743238593239
+glyburide,-5.519058899506588
+"4,6-pteridinedione",-2.470089528489521
+bromo(ethyl)triphenylphosphorane,-0.879137885520042
+ethyltriphenylphosphanium iodide,-1.2667406962232708
+methyl(triphenyl)phosphonium bromide,-0.8789906882695486
+(methoxymethyl)(triphenyl)phosphonium chloride,-0.960449138648447
+cefamandole,-2.655331177412667
+azacycloundecan-2-one,-1.6143612298513226
+quizalofop-p-tefuryl,-5.618391300643463
+5-amino-2-[(E)-2-(4-amino-2-sulfophenyl)ethenyl]benzene-1-sulfonic acid,-2.3492886574121767
+"disodium 2,2'-ethene-1,2-diylbis(5-aminobenzenesulfonate)",-0.6633573863240452
+stilbene,-4.999944203090362
+Diethylstilbestrol,-4.878550906741912
+Diethylstilbestrol,-4.886374642769169
+[1-[(6-chloropyridin-3-yl)methyl]-3-methylimidazolidin-2-ylidene]cyanamide,-1.8798289061615239
+"[1-[(6-chloropyridin-3-yl)methyl]-4,5-dihydroimidazol-2-yl]cyanamide",-1.9631672387425874
+"2-[2-(furan-2-yl)benzimidazol-1-yl]-5-(hydroxymethyl)oxolane-3,4-diol",-2.177426035542539
+"1-(2,4-dihydroxy-6-{[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}phenyl)-3-(4-hydroxyphenyl)propan-1-one",-2.2372915077532824
+disodium 6-hydroxy-5-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]naphthalene-2-sulfonate,-1.144503059190583
+"8-[(4-amino-3-nitrophenyl)diazenyl]-7-hydroxy-N,N,N-trimethylnaphthalen-2-aminium chloride",-2.492330349073801
+barium(2+) ion 4-[(E)-2-(5-chloro-4-methyl-2-sulfonatophenyl)diazen-1-yl]-3-hydroxynaphthalene-2-carboxylate,-3.3547324955485687
+1-[(E)-2-(2-chloro-4-nitrophenyl)diazen-1-yl]naphthalen-2-ol,-6.098023850355682
+1-[(E)-2-(4-methyl-2-nitrophenyl)diazen-1-yl]naphthalen-2-ol,-5.667973796827943
+strontium(2+) ion 3-hydroxy-4-[(E)-2-(4-methyl-2-sulfonatophenyl)diazen-1-yl]naphthalene-2-carboxylate,-3.1715944524204334
+sodium 4-[(2-hydroxy-1-naphthyl)diazenyl]-3-methylbenzenesulfonate,-1.9417356748379824
+"1-[(E)-2-(2,4-dimethylphenyl)diazen-1-yl]naphthalen-2-ol",-5.449741870940056
+barium 3-hydroxy-4-[(4-methyl-2-sulphonatophenyl)azo]-2-naphthoate,-3.223332879227969
+1-[(E)-2-(4-methoxy-2-nitrophenyl)diazen-1-yl]naphthalen-2-ol,-5.598782698489119
+calcium 4-[(E)-2-(5-chloro-4-methyl-2-sulfonatophenyl)diazen-1-yl]-3-hydroxynaphthalene-2-carboxylate,-3.4402124818222597
+calcium 3-hydroxy-4-[(E)-2-(4-methyl-2-sulfonatophenyl)diazen-1-yl]naphthalene-2-carboxylate,-3.2447086441258
+"disodium (5E)-5-[2-(2-methoxy-5-methyl-4-sulfonatophenyl)hydrazin-1-ylidene]-6-oxo-5,6-dihydronaphthalene-2-sulfonate",-1.2762536316386406
+1-[(E)-2-(2-methoxyphenyl)diazen-1-yl]naphthalen-2-ol,-5.043249153962462
+strontium 4-[(4-chloro-5-methyl-2-sulphonatophenyl)azo]-3-hydroxy-2-naphthoate (1:1),-3.256248997945086
+"hexasodium 4-amino-3,6-bis[(E)-2-[5-({4-chloro-6-[(3-sulfonatophenyl)amino]-1,3,5-triazin-2-yl}amino)-2-sulfonatophenyl]diazen-1-yl]-5-hydroxynaphthalene-2,7-disulfonate",-0.6423447338589346
+aziridine,0.8970067453178009
+2-methylaziridine,0.8111213821972111
+"2-(hydroxymethyl)-6-(2-naphthalen-1-ylethoxy)oxane-3,4,5-triol",-1.6075785221251977
+"l-365,209  (analog 6 );  (cyclic hexapeptide)",-2.6382567650793174
+calcium bis(4-[(E)-2-{1-[(2-methylphenyl)carbamoyl]-2-oxopropyl}diazen-1-yl]-3-nitrobenzene-1-sulfonate),-5.252649442042208
+dicopper(2+) ion disodium 2-[(E)-2-(2-oxido-5-sulfamoylphenyl)diazen-1-yl]-6-({5-oxido-6-[(E)-2-(2-oxido-5-sulfamoylphenyl)diazen-1-yl]-7-sulfonatonaphthalen-2-yl}amino)-3-sulfonatonaphthalen-1-olate,-1.473665219417565
+"2h-1-benzopyran-2-one, 7-methoxy-",-2.668486713327826
+"2h-1-benzopyran-2-one, 4-bromo-",-3.5320170096864203
+coumaphos,-5.151187790304083
+7-diethylamino-4-methylchromen-2-one,-3.751146042206712
+osthole,-4.38854762059173
+coroxon,-4.244095454349105
+Coumaphos,-4.961917603673131
+2H-chromen-2-one,-2.2639196915927764
+diphenyltin dichloride,-4.250567818897108
+disodium; chromium(+3) cation; 3-(3-methyl-5-oxido-1-phenylpyrazol-4-yl)diazenyl-4-oxidobenzenesulfonate; 1-(2-oxido-5-phenyldiazenylphenyl)diazenylnaphthalen-2-olate,-2.0918228590875594
+forchlorfenuron,-4.197606503701543
+"zinc bis[2-hydroxy-3,5-bis(1-phenylethyl)benzoate]",-5.878650097969535
+endrin aldehyde,-5.42680523828973
+etodolac,-3.8602821310493725
+Dibenzo-18-crown-6,-3.2717228490863945
+N-(2-ethoxyphenyl)-N'-[4-(10-methylundecyl)phenyl]ethanediamide,-6.319101644556107
+N-(2-ethoxyphenyl)-N'-(2-ethylphenyl)ethanediamide,-4.488864559530083
+cycloxydim,-4.422022401233418
+"2,6-di-tert-butyl-4-nonylphenol",-4.023204688175571
+acetyl sulfisoxazole,-3.152180015215093
+meconin,-1.6911619852531583
+"N-hydroxy-5-methoxy-1,3-dihydrobenzo[de]isoquinoline-2-carboximidamide",-2.3585027020972986
+"N,N-dimethyl-1,3-dihydrobenzo[de]isoquinoline-2-carboximidamide",-2.484431435684274
+"N-(dimethylamino)-1,3-dihydrobenzo[de]isoquinoline-2-carboximidamide",-2.0459567737815414
+N'-Isopropylidene-1H-benzo[de]isoquinoline-2(3H)-carboximidohydrazide,-3.414761386506199
+"6-chloro-~{N}'-hydroxy-1,3-dihydrobenzo[de]isoquinoline-2-carboximidamide",-3.036323371382333
+Quinhydrone,-1.9490803441191766
+thiazopyr,-5.550059961088513
+Chloralose,-1.000081254326946
+"[5-(1,2-dihydroxyethyl)-2,2-dimethyl-3~{a},5,6,6~{a}-tetrahydrofuro[2,3-d][1,3]dioxol-6-yl] octanoate",-2.1388809576959327
+"5-(hydroxymethyl)-2-(trichloromethyl)-3~{a},5,6,6~{a}-tetrahydrofuro[2,3-d][1,3]dioxol-6-ol",-1.1751865491076623
+".alpha.-d-glucofuranose,",-1.0705085398522196
+decasodium 2-[(E)-2-{2-sulfonato-4-[(E)-2-{3-sulfonato-4-[(E)-2-{2-sulfonato-4-[(E)-2-{4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]phenyl}ethenyl]phenyl}diazen-1-yl]phenyl}ethenyl]-5-[(E)-2-{4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]benzene-1-sulfonate 2-[(E)-2-{2-sulfonato-4-[(E)-2-{4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]phenyl}ethenyl]-5-[(E)-2-{4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]benzene-1-sulfonate,-0.657079508919224
+pyridaben,-6.299240879191521
+sodium 3-[(E)-2-[4-(phenylamino)phenyl]diazen-1-yl]benzene-1-sulfonate,-1.8506817197969299
+c.i. disperse orange 1,-6.396838178587126
+"2,4,6-cycloheptatrien-1-one, 5-bromo-2-hydroxy-",-1.5392816005899004
+"2,4,6-cycloheptatrien-1-one, 3-bromo-2-hydroxy-",-1.4194951548330834
+"4-[(E)-2-{3-[(E)-2-(2,4-diaminophenyl)diazen-1-yl]phenyl}diazen-1-yl]benzene-1,3-diamine",-6.000364381455341
+"dipotassium disodium 2,4-diamino-5-(2-{2-sulfonato-4-[2-(sulfonatooxy)ethanesulfonyl]phenyl}diazen-1-yl)-3-(2-{4-[2-(sulfonatooxy)ethanesulfonyl]phenyl}diazen-1-yl)benzene-1-sulfonate",-0.5433331136783318
+2-benzoylpyridine,-2.47584187788515
+"2-cyclohexen-1-one, oxime, (z)-",-0.7117196507675517
+"2-cyclohexen-1-one, oxime, (e)-",-0.7374669520378178
+thiolane,-1.7522850422577672
+"[2,5-dioxo-4,4-di(phenyl)imidazolidin-1-yl]methyl dihydrogen phosphate",-2.6241559883885657
+phenytoin,-3.0096315026873657
+3-(propanoyloxymethyl)phenytoin,-3.8597320149498993
+n3-[(3-hydroxy-2-hydroxymethyl)propanoyloxymethyl]phenytoin,-2.450759127943448
+3-(hydroxymethyl)phenytoin,-2.727900599159099
+"3-pentanoyloxymethylphenytoin;  5,5-diphenyl-3-pentanoyloxymethylhydantoin",-4.97921772281623
+"5,5-diphenylhydantoin-3-methyl  octanoate",-5.894553868071875
+"[2,5-dioxo-4,4-di(phenyl)imidazolidin-1-yl]methyl butanoate",-4.558673887337575
+3-(acetyloxymethyl)phenytoin,-3.3990374112141035
+3-Heptanoyloxymethylphenytoin,-5.569485760722541
+3-Hexanoyloxymethylphenyltoin,-5.245674266391014
+cinnarizine;  stugeron,-4.528060029084122
+1-[2-(benzoyloxy)propoxy]propan-2-yl benzoate 1-{[1-(benzoyloxy)propan-2-yl]oxy}propan-2-yl benzoate 2-{[1-(benzoyloxy)propan-2-yl]oxy}propyl benzoate,-4.599525255511076
+iridomyrmecin,-2.1573403281337917
+4-(2-phenylpropan-2-yl)-N-[4-(2-phenylpropan-2-yl)phenyl]aniline,-6.52547452810604
+"Benzenamine, N-phenyl-, styrenated",-6.475434867453167
+ethyl thiabendazole-1-carboxylate; 1-ethoxycarbonylthiabendazole; 1-ethoxycarbonyl-2-(4-thiazolyl)benzimidazole,-4.272895448379805
+1-(propoxycarbonyl)thiabendazole,-4.565852877788812
+1-(isobutoxycarbonyl)thiabendazole; 1-isobutoxycarbonyl-2-(thiazol-4-yl)benzimidazole,-4.566281073065593
+methyl thiabendazole-1-carboxylate; 1-methoxycarbonylthiabendazole; 1-methoxycarbonyl-2-(4-thiazolyl)benzimidazole,-3.9633762982271334
+thiabendazole,-3.599556440371733
+"disodium 7-[(dichloro-1,3,5-triazin-2-yl)amino]-4-hydroxy-3-(2-{4-[2-(sulfonatooxy)ethanesulfonyl]phenyl}diazen-1-yl)naphthalene-2-sulfonate",-1.0594023481360988
+"tris(2-hydroxyethyl)-1,3,5-triazinane-2,4,6-trione",-1.0446000473822128
+"(2,4,6-trioxo-1,3,5-triazine-1,3,5(2H,4H,6H)-triyl)tri-2,1-ethanediyl triacrylate",-2.62028651238705
+"tris(prop-2-en-1-yl)-1,3,5-triazinane-2,4,6-trione",-2.1289629809498933
+"1,3,5-trichloroisocyanuric acid",-2.60684321613847
+cyanuric acid,-1.8113242204197626
+"7-Chloro-2',4'-dihydroxy-4,6-dimethoxy-6'-methyl-3H-spiro[1-benzofuran-2,1'-cyclohexan]-3-one",-2.9806628350592748
+tebufenpyrad,-4.8209296519027935
+"rufinamide;  1-(2,6-difluorobenzyl)-1h-1,2,3-triazole-4-carboxamide",-2.579244088768238
+"3,3-dimethyl-6-[[2-(4-methylphenoxy)acetyl]amino]-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",-2.3101778328702522
+"3,3-dimethyl-7-oxo-6-[[2-(phenoxy)acetyl]amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",-2.1653273382746154
+difenoconazole,-5.387749901821027
+procion blue mx-r,-4.449495623502981
+"5,5-diethyl-2-sulfanylidene-1,3-diazinane-4,6-dione",-1.9390287215815931
+"5-butyl-5-(2-hydroxyethyl)-2-sulfanylidene-1,3-diazinane-4,6-dione",-1.814592604772783
+5-ethyl-5-pentyl-2-thiobarbituric  acid,-2.6972665781906686
+thiopental;  5-ethyl-5-(2-pentyl)-2-thiobarbituric  acid,-2.4685994481303095
+5-ethyl-5-hexyl-2-thiobarbituric  acid,-3.016816883560117
+"5-(2-hydroxyethyl)-5-(3-methylbutyl)-2-sulfanylidene-1,3-diazinane-4,6-dione",-1.8674836807267536
+"5-(2-Hydroxyethyl)-5-isobutyl-2-thioxodihydro-4,6(1H,5H)-pyrimidinedione",-1.7161002083238572
+"5-ethyl-5-(2-hydroxyethyl)-2-sulfanylidene-1,3-diazinane-4,6-dione",-1.4325546913611498
+"5-(2-hydroxyethyl)-5-propyl-2-sulfanylidene-1,3-diazinane-4,6-dione",-1.5794816763512394
+thiamylal,-2.4936880458958477
+5-ethyl-5-propyl-2-thiobarbituric acid,-2.0628702469694056
+"5-(2-Hydroxyethyl)-5-pentyl-2-thioxodihydro-4,6(1H,5H)-pyrimidinedione",-2.0880248393115
+"5-(2-hydroxyethyl)-5-(2-methylpentyl)-2-sulfanylidene-1,3-diazinane-4,6-dione",-2.214563551730053
+"5-(2-Ethylbutyl)-5-(2-hydroxyethyl)-2-thioxodihydro-4,6(1H,5H)-pyrimidinedione",-2.0457088477909595
+5-butyl-5-ethyl-2-thiobarbituric acid,-2.1637311879509786
+"1,3,5-triazinane-2,4,6-trione; 1,3,5-triazine-2,4,6-triamine",-2.3123515874055216
+"2-benzyl-3-methyl-2,3-dihydro-1h-imidazo[5,1b]quinazolin-9-one; 2-benzyl-3-methylimidazoquinazolone",-3.6279842085657465
+4-Amino-N-(3H-pyrrol-2-yl)benzenesulfonamide,-2.1257290061275116
+2-[({4-[(oxiran-2-ylmethoxy)methyl]cyclohexyl}methoxy)methyl]oxirane,-1.5776486901940376
+"6-sulfanylidene-7,9-dihydro-3H-purine-2,8-dione",-3.389650219113227
+cyprazine,-3.0695949017472692
+cyromazine,-2.2496170691366677
+sodium 4-{5-hydroxy-3-methyl-4-[(E)-2-[4-methyl-3-(phenylsulfamoyl)phenyl]diazen-1-yl]-1H-pyrazol-1-yl}benzene-1-sulfonate,-1.948665239687088
+"2-pyrrolidinone, 5-methyl-1-phenyl-",-1.8001275195803212
+flurochloridone,-4.365134455970159
+decamethylcyclopentasiloxane,-6.006642070684063
+metazachlor,-3.21249188323205
+"azo dye n2;  5-(4-chloro-2-nitrophenylazo)-1-ethyl-6-hydroxy-4-methyl-2-oxo-1,2-dihydropyridine-3-carbonitrile",-5.741497184560636
+"4-[(E)-2-(1-butyl-5-cyano-2-hydroxy-4-methyl-6-oxo-1,6-dihydropyridin-3-yl)diazen-1-yl]-N-(2-ethylhexyl)benzene-1-sulfonamide",-6.106764992053884
+"2-(3-Methoxypropyl)-9(or 10)-methylbenzimidazo(2,1-b)benzo(lmn)(3,8)phenanthroline-1,3,6(2H)-trione",-5.6348773075150635
+"4-{4-[4-(4-methoxyphenyl)piperazin-1-yl]phenyl}-4,5-dihydro-1H-1,2,4-triazol-5-one",-3.0135629873755443
+"1-(butan-2-yl)-4-{4-[4-(4-hydroxyphenyl)piperazin-1-yl]phenyl}-4,5-dihydro-1H-1,2,4-triazol-5-one",-4.3263539226337375
+fenpropimorph,-4.209209548166448
+fenpropimorph,-4.195347528249913
+RTI 16,-3.7360416079800745
+"1,5-dimethyl-2-phenyl-4-propan-2-ylpyrazol-3-one",-2.5242042206171087
+"1-butyl-3-(1,5-dimethyl-3-oxo-2-phenylpyrazol-4-yl)urea",-3.326345247537703
+aminopyrine,-1.437966524162644
+4-aminoantipyrine;  4-aminophenazone;  ampyrone,-1.5000000801490372
+antipyrine,-1.4523017343342772
+"(1,5-dimethyl-3-oxo-2-phenylpyrazol-4-yl)urea",-2.2161080147967787
+"1-(1,5-dimethyl-3-oxo-2-phenylpyrazol-4-yl)-3-ethylurea",-2.371647389272305
+2-carboxy-7-methylsulfinylxanthone; 7-methylsulfinylxanthone-2-carboxylic acid; 7-methylsulfinyl-9-oxo-9h-xanthene-2-carboxylic acid,-3.5590418010949563
+Gentisin,-4.0361440846421095
+2-carboxy-7-methylthioxanthone; 7-methylthioxanthone-2-carboxylic; 7-methylsulfanyl-9-oxo-9h-xanthene-2-carboxylic acid acid,-4.558646679770886
+trixylyl phosphate,-6.007619102167785
+(4-nitrophenyl) diphenyl phosphate,-5.648296575542121
+tricresyl_phosphate,-4.829265350890343
+cresyl diphenyl phosphate,-5.644011888268605
+"phosphoric acid, bis(methylphenyl) phenyl ester",-5.659370624464589
+Tricresyl phosphate,-5.511303276401211
+triphenyl phosphate;  tpp,-5.395454753375244
+t-butylphenyl diphenyl phosphate,-6.046495464522279
+tri-p-cresyl phosphate,-5.83696267059941
+diphenyl 4-(propan-2-yl)phenyl phosphate phenyl bis[4-(propan-2-yl)phenyl] phosphate triphenyl phosphate tris[4-(propan-2-yl)phenyl] phosphate,-6.422070880711397
+isopropyl phenyl diphenyl phosphate,-5.4928309482423305
+fosthiazate,-3.0999652400066458
+"dialuminium tris[2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)benzoate]",-7.0283265268967465
+"dialuminium tris[2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)-3,4,5,6-tetrachlorobenzoate]",-8.091317003285067
+4-piperidin-4-ylmorpholine,0.10534236951190712
+"3-methyl-3,4-dihydro-1H-1,4-benzodiazepine-2,5-dione",-1.9739945034767707
+"7-chloro-3,4-dihydro-1H-1,4-benzodiazepine-2,5-dione",-2.5004065234078325
+"3-methyl-1-(2,3,4,5-tetrahydroxypentyl)-3,4-dihydro-1,4-benzodiazepine-2,5-dione",-1.4473332907331737
+"1-(2,3,4,5-tetrahydroxypentyl)-3,4-dihydro-1,4-benzodiazepine-2,5-dione",-1.3561795977393343
+"3,4-Dihydro-1H-1,4-benzodiazepine-2,5-dione",-1.9015597642027604
+flamprop-isopropyl,-5.181279956822655
+3'-methylphthalanilic acid,-3.5882042719840506
+N-(4-carbamoylphenyl)-4-methoxy-3-nitrobenzamide,-3.8894091431972635
+flamprop-methyl,-4.691920531957146
+4-amino-N-(4-carbamoylphenyl)benzamide,-2.767911961939673
+xipamide,-3.6011100125695847
+n-phenylphthalamic acid,-3.2968344654132524
+"benzamide, n-hydroxy-2-iodo-n-phenyl-",-4.540091638148892
+flutolanil,-5.195905477881066
+sodium 4-[(4-methyl-3-nitrobenzoyl)amino]benzenesulfonate,-1.51537169585707
+"salicylanilide, 4'-chloro-5-nitro-",-4.600371974711773
+"salicylanilide, 4'-chloro-3-nitro-",-4.904827836658943
+"benzamide, n-(3,4-dichlorophenyl)-n-[(dimethylam",-5.216218947593705
+3-Fluoro-n-hydroxy-n-phenylbenzamide,-3.627432386016223
+N-(4-Chlorophenyl)-n-hydroxy-4-methylbenzamide,-4.436633154789149
+salicylanilide,-3.2639940721927836
+"N-(4-amino-2,5-diethoxyphenyl)benzamide",-4.289682979719692
+3-Fluoro-n-hydroxy-n-(2-methylphenyl)benzamide,-3.932188154116216
+"N-Hydroxy-3,5-dimethoxy-n-phenylbenzamide",-3.7146519916523517
+"2,4-Dichloro-n-hydroxy-n-(3-methylphenyl)benzamide",-5.059951266655586
+"2,4-Dichloro-n-hydroxy-n-(2-methylphenyl)benzamide",-5.193286471386246
+"N-Hydroxy-3,5-dimethoxy-n-(2-methylphenyl)benzamide",-4.24976073638818
+"N-Hydroxy-3,5-dimethoxy-n-(3-methylphenyl)benzamide",-4.245230359052013
+mepronil,-4.690721329294496
+4-methoxy-3-nitro-N-phenylbenzamide,-4.65033103289022
+"benzamide, 3,5-dinitro-n-phenyl-n-hydroxy-",-4.227370336056312
+3-amino-4-methoxy-N-phenylbenzamide,-3.531629054851252
+flamprop,-3.9496936753274006
+"benzamide, 2-iodo-n-phenyl",-4.781797383408664
+"methyl 2-amino-4-[(2,5-dichlorophenyl)carbamoyl]benzoate",-5.370902232250881
+2-[[4-(acetylsulfamoyl)phenyl]carbamoyl]benzoic acid,-2.8336851682401263
+N-Hydroxy-N-phenylbenzamide,-3.1376818432698546
+niclosamide,-5.33816665105108
+benzoylprop ethyl,-5.24657028995662
+"methyl 4-[(2,5-dichlorophenyl)carbamoyl]-2-nitrobenzoate",-5.820278346243315
+4-benzoylaminophenyl  acetate;  acetic acid 4-benzoylaminophenyl ester,-3.843791496898522
+acetic acid 4-(4-acetylaminobenzoylamino)phenyl ester,-4.222955489391326
+"benzamide, 2,4-dichloro-n-hydroxy-n-phenyl-",-4.827863722245384
+sodium 4-[(3-amino-4-methylbenzoyl)amino]benzenesulfonate,-1.1150435248015211
+"d-alaninic acid,",-5.1965561558119955
+tecloftalam,-6.155865882750758
+flamprop-m-methyl,-4.6629095668924885
+flamprop-m-isopropyl,-5.203656988229885
+niclosamide ethanolamine salt,-3.6087870379850058
+2-ethoxy-N-hydroxy-N-phenylbenzamide,-3.8953493578830383
+N-(4-carbamoylphenyl)-4-nitrobenzamide,-3.635845482072333
+6-pteridinone;  5h-pteridin-6-one,-1.80931426300238
+"1-ethyl-6-hydroxy-4-methyl-5-[(E)-2-(2-nitrophenyl)diazen-1-yl]-2-oxo-1,2-dihydropyridine-3-carbonitrile",-4.195754864780662
+"5-[(E)-2-(3,4-dichlorophenyl)diazen-1-yl]-6-hydroxy-1,4-dimethyl-2-oxo-1,2-dihydropyridine-3-carbonitrile",-5.023258338883896
+"4-[(E)-2-(5-cyano-2-hydroxy-1,4-dimethyl-6-oxo-1,6-dihydropyridin-3-yl)diazen-1-yl]-N-(2-ethylhexyl)benzamide",-5.539981171052024
+"5-[(4-chloro-2-nitrophenyl)diazenyl]-1-ethyl-6-hydroxy-4-methyl-2-oxo-1,2-dihydropyridine-3-carbonitrile",-5.010571778686006
+"cyclohexanone, 2-(1-cyclohexen-1-yl)-",-3.241671204261306
+piperalin,-4.412872906556507
+1-phenylpyrazolidin-3-one,-1.257078820699013
+"1-[[4-(1,3-benzothiazol-2-yl)phenyl]methyl-ethoxyphosphoryl]pyrrolidin-2-one",-5.130539519465673
+"14h-Benz[4,5]isoquino[2,1-a]perimidin-14-one",-6.480768916779432
+thiamine,-0.8646110832878764
+buthidazole,-2.0396172779892794
+sulfaproxyline,-3.4768113563074174
+"benzamide, n- (4-aminophenyl)sulfonyl -",-2.9192079047491886
+sufentanil,-3.775038578126962
+clozapine,-3.990916062896275
+"(3S,4aS,8aR)-N-tert-butyl-3,4,4a,5,6,7,8,8a-octahydro-1H-isoquinolin-2-ium-3-carboxamide",-0.956717988516484
+delmadinone acetate,-5.626514936930834
+nevirapine,-4.145288087931116
+indoprofen,-3.7744658532442763
+Methenamine,-0.39135770410070775
+carvedilol,-4.354584319256761
+"Sparsomycin (3,8mg/ml)",-2.2872470138718826
+bromacil,-2.5716015390538622
+isocil,-2.19080504525271
+3-butyryl-5-fluorouracil,-2.0533783262867535
+"2-(4-methyl-2,6-dioxo-3H-pyrimidin-5-yl)acetic acid",-1.7888779023064985
+"2,4(1h,3h)-pyrimidinedione, 1-methyl-5-nitro-",-2.0329766529883377
+3-propanoyloxymethyl-5-fluorouracil,-1.9496072569310627
+24pyrimidinedione6methyl,-1.29340655728831
+5-aminouracil,-1.4720891529429954
+1-(n-propylcarbamoyl)-5-fluorouracil;  1-propylaminocarbonyl-5-fluorouracil,-2.288208397052116
+3-pentanoyl-5-fluorouracil;  3-valeroyl-5-fluorouracil,-2.4536919484207074
+"5-pyrimidineacetic acid, 1,2,3,4-tetrahydro-2,4-",-1.7241319516871254
+"1,3-bis(pivaloyloxymethyl)-5-fluorouracil",-3.0454043766325825
+uracil,-0.9151284783732827
+"N-(6-amino-1,3-dimethyl-2,4-dioxo-1,2,3,4-tetrahydropyrimidin-5-yl)formamide",-1.6435131564293755
+"1,3-bis(acetoxymethyl)-5-fluorouracil",-2.328984926411109
+3-butanoyloxymethyl-5-fluorouracil,-2.1456081137922807
+1-(n-octylcarbamoyl)-5-fluorouracil;  1-octylaminocarbonyl-5-fluorouracil,-3.155856430564593
+1-(n-methyl)carbamoyl-5-fluorouracil,-1.8646480811959212
+3-propionyl-5-fluorouracil;  3-propanoyl-5-fluorouracil,-1.9860395950549148
+methyl  5-fluorouracil-1-carboxylate,-1.6836408235994824
+1-acetoxymethyl-5-fluorouracil,-1.9299399136024804
+3-pentanoyloxymethyl-5-fluorouracil;  3-valeroyloxymethyl-5-fluorouracil,-2.2988621602032913
+3-acetoxymethyl-5-fluorouracil,-1.7582155516088676
+5-bromouracil,-1.8241571063574267
+1-ethylcarbamoyl-5-fluorouracil;  1-ethylaminocarbonyl-5-fluorouracil,-2.127297367790521
+3-octanoyloxymethyl-5-fluorouracil,-2.9469239726143748
+"6-amino-1,3-dimethyl-1,2,3,4-tetrahydropyrimidine-2,4-dione",-0.917405232090698
+3-ethoxycarboxymethyl-5-fluorouracil;  3-(ethoxycarbonyloxymethyl)-5-fluorouracil,-2.071913256348456
+1-ethoxycarbonyl-5-fluorouracil,-2.069109203520457
+1-dimethylcarbamoyl-5-fluorouracil;  1-dimethylaminocarbonyl-5-fluorouracil,-1.8533349448393932
+terbacil,-2.242280925613804
+1-propanoyloxymethyl-5-fluorouracil,-1.9152855300587563
+3-ethoxycarbonyl-5-fluorouracil,-1.9885840001404198
+"1-(2,2-dimethylpropanoyloxymethyl)-5-fluorouracil;  1-pivaloyloxymethyl-5-fluorouracil",-2.2257097600858096
+amisometradine,-1.364494925776007
+5-fluorouracil-1-methyl  butyrate;  1-butanoyloxymethyl-5-fluorouracil,-2.1452467586994195
+5-fluorouracil-3-methyl  hexanoate;  3-hexanoyloxymethyl-5-fluorouracil,-2.4227101340928696
+"(2,4-dioxo-1H-pyrimidin-5-yl)sulfamic acid",-1.6641580429995773
+Orotic_Acid,-1.8614023590512656
+butyl  5-fluorouracil-1-carboxylate;  1-butoxycarbonyl-5-fluorouracil,-2.4358141840101597
+1-acetyl-5-fluorouracil,-1.7618650786115726
+"2,4(1h,3h)-pyrimidinedione, 5-ethyl-",-1.532906376985285
+isobutyl  5-fluorouracil-1-carboxylate;  1-isobutoxycarbonyl-5-fluorouracil,-2.4809495042733345
+"5-pyrimidinecarboxylic acid, 1,2,3,4-tetrahydro-",-1.9666750628596161
+1-(2-chloroethoxycarbonyl)-5-fluorouracil,-2.2152884319268855
+3-acetyl-5-fluorouracil,-1.8349818759394048
+hexyl  5-fluorouracil-1-carboxylate;  1-hexoxycarbonyl-5-fluorouracil,-2.8239552409488953
+"1(2h)-pyrimidinecarboxamide, n-butyl-5-fluoro-3,",-2.4218229454000753
+5-fluorouracil,-1.127384110334747
+5-methyluracil,-1.209529723755051
+1-methyluracil,-0.7730810867735073
+"4-[4-(4-chlorophenyl)-4-hydroxypiperidin-1-yl]-N,N-dimethyl-2,2-diphenylbutanamide",-1.5063523318944925
+anabasine,-0.868348432688164
+furilazole,-3.309665252462576
+nicotine,-0.761577209578857
+nicotine,-0.7749137075516799
+lenacil,-2.7128746852434
+etoxazole,-6.167278053619972
+"3-(1,3-benzothiazol-2-yl)-7-(diethylamino)-2-oxo-2H-chromene-4-carbonitrile",-6.367205318927557
+"N,N-dimethyl-3,3-diphenyloxolan-2-iminium bromide",-0.6491555285365109
+"n-(3-methyl-5-propylisoxazol-4-yl)-2-hydroxy-1,4-naphthoquinone-4-imine",-4.784274013730817
+4-(5-ethyl-3-methylisoxazol-4-ylimino)-2-hydroxy-4h-naphthalen-1-one,-4.600750019610054
+"2-hydroxy-n-(3,5-dimethyl-4-isoxazolyl)-1,4-naphthoquinone-4-imine",-4.429609723449248
+2-hydroxy-4-(3-methyl-5-pentylisoxazol-4-ylimino)-4h-naphthalen-1-one,-5.2380573549155915
+4-(hydroxy-phenylphosphoryl)benzoic acid,-1.9878385253681317
+oxadiazon,-5.626507107734264
+oxadiargyl,-5.50644320375527
+dimefuron,-4.282290212224187
+Indanthrene,-6.436243881049481
+1-(1-benzofuran-2-yl)ethan-1-one,-2.832372884779076
+"2-benzofurancarboxylic acid, 3-methoxy-",-2.637320734665193
+"(4S,4aS,5aS,6S,12aR)-7-chloro-4-(dimethylamino)-1,6,10,11,12a-pentahydroxy-3,12-dioxo-3,4,4a,5,5a,6,12,12a-octahydrotetracene-2-carboxamide hydrochloride",-1.7261760061463796
+tetracycline,-2.520252064268577
+cevadine,-2.367625641966504
+N-[3-(morpholin-4-yl)propyl]naphthalen-1-amine,-2.9125070087533613
+norethindrone  biphenyl-4-carboxylate,-6.872152699620228
+RTI 9,-4.280168744651833
+RTI 11,-4.040274065382343
+n-phosphorylated cimicoxib;  n-[4-(4-chloro-5-(3-fluoro-4-methoxyphenyl)imidazol-1-yl)phenylsulfonyl]phosphoramidic acid,-3.6505574585632017
+"lithium(1+) ion 4-[(E)-2-(5-amino-3-methyl-1-phenyl-1H-pyrazol-4-yl)diazen-1-yl]-2,5-dichlorobenzene-1-sulfonate",-1.8867516341920783
+Vertofix,-5.214452504228173
+3-isothiocyanatophenyl  nicotinate,-4.8139623235272815
+cyclacillin;  wy-4508;   6-(1-aminocyclohexanecarboxamido)penicillanic acid,-1.9019613750669209
+tripelenamine,-2.3206430381190617
+"N-(2,6-dimethylphenyl)-2-piperazine-1,4-diium-1-ylacetamide",-1.0586397460312618
+"sulfatroxazole;  4,5-dimethyl-3-sulfaisoxazole",-2.735253650797573
+sulfamethoxazole,-2.578747180628704
+"octasodium 7,7'-[(2,2'-disulphonato[1,1'-biphenyl]-4,4'-diyl)bis[imino(6-chloro-1,3,5-triazine-4,2-diyl)imino[2-(carbamoylamino)]-4,1-phenylene]azo]]bis(naphthalene-1,3,6-trisulphonate)",-0.7306163055795623
+thiazafluron,-2.7280187974646206
+"3-(5-Tert-butyl-1,3,4-thiadiazol-2-yl)-1-(2,2-dimethoxyethyl)-1-methylurea",-2.4441966776658175
+"1-[5-(2-chloro-1,1-dimethylethyl)-[1,3,4]thiadiazol-2-yl]-1,3-dimethylurea",-2.274527515394072
+"5-creatinylamido-2-sulfamoyl-1,3,4-thiadiazole",-1.7139960517310855
+tebuthiuron,-2.088790383994757
+acetazolamide,-2.030442014207548
+"2-sulfamoyl-5-(n,n-dimethylsulfamoylamido)-1,3,4-thiadiazole",-2.347568928205683
+ethidimuron,-1.7811060216277124
+"3-[2-(n-methylguanidino)-acetylamino]-n-(5-sulfamoyl-[1,3,4]thiadiazol-2-yl)propionamide",-1.8435777443423926
+"2-aminosulfonyl-5-methylsulfonamido-1,3,4-thiadiazole",-2.000530066904287
+methidathion,-2.725913651345748
+"2-furansulfonamide, 4-(4-methoxybenzoyl)-",-2.6656410493936638
+disodium 4-[(3-carboxylato-2-hydroxynaphthalen-1-yl)methyl]-3-hydroxynaphthalene-2-carboxylate,-4.729987757012555
+"N-(4-carbamoylphenyl)-4-[(E)-2-{2-oxo-1-[(2-oxo-2,3-dihydro-1H-1,3-benzodiazol-5-yl)carbamoyl]propyl}diazen-1-yl]benzamide",-6.433669201428198
+pholcodine,-1.616765701727908
+"{2-butyl-4-chloro-1-[(4-{2-[2-(triphenylmethyl)-2H-1,2,3,4-tetrazol-5-yl]phenyl}phenyl)methyl]-1H-imidazol-5-yl}methanol",-6.6767571135452615
+guanine,-2.9400642646024706
+trimazosin,-2.493229746359965
+methylcyclopentadienyl manganese,-2.527618174106665
+"4,11-diamino-2-[3-(2-methoxyethoxy)propyl]-1H-naphtho[2,3-f]isoindole-1,3,5,10(2H)-tetrone",-2.992187178603575
+"4,11-diamino-2-(3-methoxypropyl)-1H,2H,3H,5H,10H-naphtho[2,3-f]isoindole-1,3,5,10-tetrone",-3.3088326724014663
+fenpyroximate,-6.201563534696412
+"4(1h)-pteridinone, hydrazone",-1.8330278352194622
+dibenzylamine,-2.8024621290717477
+pyraflufen-ethyl,-5.4497431092899475
+isopropazol,-6.187171017750071
+sulfaphenazole,-3.644208343059458
+nitrofurantoin,-3.0920817418696664
+nifurtoinol;  3-(hydroxymethyl)nitrofurantoin,-2.7894360963058618
+nitrofurantoin,-3.1632725342967443
+"1,3-dimethyltetrahydropyrimidin-2(1H)-one",0.23744186070394474
+"3-methyl-2-(2-oxo-1,3-diazinan-1-yl)butanoic acid",-0.7054339014781578
+1-(6-methyl-2-oxohexahydropyrimidin-4-yl)urea,-0.9287045917129593
+benzo(f)quinoline,-3.716674298568487
+"N-(10-benzamido-6,13-diacetamido-2,9-diethoxy-5,12-dioxa-7,14-diazapentacen-3-yl)benzamide",-7.120663913499382
+Indanthren Rubine rs,-6.85504077211539
+"5,7,12,14-tetrahydro-5,12-diazapentacene-7,14-dione",-6.041779896730737
+"2,9-dichloro-5,7,12,14-tetrahydro-5,12-diazapentacene-7,14-dione",-6.710988162220659
+"1,2-dichloro-5,12-dihydroquino[2,3-b]acridine-7,14-dione",-6.895589694351682
+"4,11-dichloro-5,7,12,14-tetrahydro-5,12-diazapentacene-7,14-dione",-6.861911842339197
+"2,9-dimethyl-5,7,12,14-tetrahydro-5,12-diazapentacene-7,14-dione",-6.10817053976293
+(4-methyl-4-phenylpent-1-en-2-yl)benzene,-5.859162763518884
+polychloro copper phthalocyanine,-7.5742725226868375
+benznidazole,-2.482511001136431
+cyclanilide,-3.3727981562898828
+fervenulin,-1.5452546354707497
+N-(2-hydroxyoxolan-3-yl)-4-methyl-2-(phenylcarbamothioylamino)pentanamide,-1.9859154542900093
+"Eburnamenine-14-carboxylic acid, ethyl ester, (3alpha,16alpha)-",-4.75171774457323
+"2-amino-5-[(4-amino-3-sulfophenyl)[(1E)-3-sulfocyclohexa-2,5-dien-1-ylidene]methyl]-3-methylbenzene-1-sulfonic acid",-0.8103604239349576
+"N-ethyl-4'-{[4-(ethylamino)-2-methylphenyl][4-(ethylimino)-3-methylcyclohexa-2,5-dien-1-ylidene]methyl}-3-methylbiphenyl-2-amine acetate",-5.63754233221483
+"(4-(4-aminophenyl)(4-iminocyclohexa-2,5-dienylidene)methyl)-2-methylaniline hydrochloride",-1.6756987612382706
+"4-Bromo-5-(4-bromophenyl)dihydro-2,3-furandione",-3.8438166765116177
+Picene,-7.831197145808109
+"4-(aminomethyl)-9-methoxyfuro[3,2-g]chromen-7-one",-2.903077239934049
+"9-hydroxyfuro[3,2-g]chromen-7-one",-3.3492407865336964
+"furo[3,2-g]chromen-7-one",-3.697353796047795
+"6-amino-3-methylfuro[3,2-g]chromen-7-one",-3.6924081339772017
+"4-methoxyfuro[3,2-g]chromen-7-one",-3.7892980132986436
+"2,5,9-trimethylpyrano[5,6-f][1]benzoxol-7-one",-4.4550161715344405
+"9-methoxyfuro[3,2-g]chromen-7-one",-3.7907281583754924
+"6-methoxy-3-methylfuro[3,2-g]chromen-7-one",-4.189095523587503
+"Methyl 3,9-dimethyl-7-oxo-7H-furo[3,2-g]chromene-6-carboxylate",-4.91303994278441
+"2,5-dimethylpyrano[5,6-f][1]benzoxol-7-one",-4.26364462984318
+"methyl 5,9-dimethyl-7-oxopyrano[3,2-f][1]benzoxole-2-carboxylate",-4.732867102868555
+"2-benzyl-4,4,6-trimethyl-1,3-dioxane",-3.2437087580663286
+"1,1,3,3-tetramethylbutyl hydroperoxide",-5.246964733240279
+"1-methyl-2-propyl-1,2,3,4-tetrahydro-2,4a,9-triazaanthracen-10-one",-2.4471462934456
+"2-ethyl-1-methyl-1,2,3,4-tetrahydro-2,4a,9-triazaanthracen-10-one; ethyl-methylpyridoquinazolone",-1.876376279256365
+"2-ethyl-1,4-dimethyl-1,2,3,4-tetrahydro-2,4a,9-triazaanthracen-10-one",-2.6425184047845245
+"1,4-dimethyl-2-propyl-1,2,3,4-tetrahydro-2,4a,9-triazaanthracen-10-one",-3.09836727292638
+"1,2,4-trimethyl-1,2,3,4-tetrahydro-2,4a,9-triazaanthracen-10-one; trimethylpyridoquinazolone",-1.9566161738788495
+C.i. Direct blue 80,-1.4237541447347777
+"dibenzo[a,c]anthracene",-8.072203106110743
+2-cyclohexylidene-2-phenylacetonitrile,-4.283975983856857
+"benzyl({[(2,6-dimethylphenyl)carbamoyl]methyl})diethylazanium benzoate hydrate",-3.2624898135620706
+"7-hydroxy-6,7-dihydro-5h-2-sulfamoylthieno[3,2-b]thiopyran",-2.3116625264065354
+Pigment Red 224,-7.131811578279168
+hexazinone,-1.7866138335413417
+3-hydroxy-2-(3-hydroxyquinolin-2-yl)-1H-inden-1-one,-5.652167799526586
+10-methylacridin-9-one,-3.3959113717885936
+"N,N'-dicyclohexylethane-1,2-diamine",-2.727806466085489
+imibenconazole,-5.980831712041981
+sulcotrione,-3.0776179812092233
+iodipamide;  adipiodone,-5.179555979564444
+"7-amino-4-hydroxy-3-[[4-[(4-sulphophenyl)azo]phenyl]azo]naphthalene-2-sulphonic acid, compound with 2,2',2''-nitrilotriethanol (1:2)",-1.6993393305926123
+fosthietan,-2.4613749769009687
+Naphthalimide,-3.253857052911556
+"[1,3-dihydro-5,6-bis[[(2-hydroxy-1-naphthyl)methylene]amino]-2H-benzimidazol-2-onato(2-)-N5,N6,O5,O6]nickel",-7.216917188408746
+"2,3-dihydro-1,2-benzothiazol-3-one",-2.384531612012337
+"8h-purin-8-one, 1,7-dihydro-",-2.1075825597689954
+bayer 15080,-4.28882928722239
+acronine;  acromycine;  acronycine,-4.7145551709067135
+"disodium 2-(2,4,5,7-tetraiodo-6-oxido-3-oxoxanthen-9-yl)benzoate",-2.2502353299745863
+disodium 2-(6-oxido-3-oxo-3H-xanthen-9-yl)benzoate,-1.849683409326688
+"disodium 2-(2,4,5,7-tetrabromo-6-oxido-3-oxo-3H-xanthen-9-yl)benzoate",-2.2120433022675376
+fluorescein (red),-4.74992624493946
+2-chloro-4-[(4-'acetylpiperazin-1'-yl)acryloyl]phenyl   benzodioxan-6''-yl  sulfide,-4.988894134003325
+"sodium 2-{[4-(cyclohexylamino)-9,10-dioxo-9,10-dihydroanthracen-1-yl]amino}-5-ethoxybenzene-1-sulfonate",-3.336147287123148
+imiprothrin,-3.053348856996611
+isosorbide dinitrate,-2.1947886689561997
+"1,4:3,6-dianhydro-D-glucitol",0.45791364592933903
+isosorbide  dinitrate,-2.1902726814418583
+"(3R,3aR,6S,6aR)-3,6-dimethoxy-hexahydrofuro[3,2-b]furan",-0.22421286691691078
+Cyhexatin,-5.144769550100384
+4-(4-butylcyclohexyl)cyclohexan-1-one,-5.007121282577972
+cobalt(2+) bis[3-(3-ethylcyclopentyl)propanoate],-3.3513708503143853
+1-({[(piperidine-1-carbothioyldisulfanyl)disulfanyl]disulfanyl}methanethioyl)piperidine,-6.307375153308311
+benzyl (2E)-3-phenylprop-2-enoate,-4.763002260972954
+Androstanedione  ,-5.0879471834327195
+Sulfolane,-0.5903894519848781
+"2,4,7(1h,3h,8h)-pteridinetrione;  2,4,7-pteridinetrione",-3.3333253366864026
+"disodium 4-[(E)-2-{2,4-dihydroxy-5-[(E)-2-(2-hydroxy-3,5-dinitrophenyl)diazen-1-yl]-3-[(E)-2-(4-nitrophenyl)diazen-1-yl]phenyl}diazen-1-yl]-5-hydroxynaphthalene-2,7-disulfonate",-1.6426102460031298
+barium(2+) ion bis(5-chloro-4-ethyl-2-[(E)-2-(2-hydroxynaphthalen-1-yl)diazen-1-yl]benzene-1-sulfonate),-5.753414999632126
+barium(2+) ion bis(5-chloro-2-[(E)-2-(2-hydroxynaphthalen-1-yl)diazen-1-yl]-4-methylbenzene-1-sulfonate),-5.816250478795973
+strontium bis{5-chloro-2-[(2-hydroxy-1-naphthyl)diazenyl]-4-methylbenzenesulfonate},-5.7621712820677065
+Apazone,-2.7730931862770323
+"(2R,3R,4R,5R)-hexane-1,2,3,4,5,6-hexol; (2S,3S,4S,5S,6R)-6-{[(2S,3S,4R,5S,6R)-2-carboxy-4,5,6-trihydroxyoxan-3-yl]oxy}-3,4,5-trihydroxyoxane-2-carboxylic acid; [(2S,3R,4R,5S,6S)-3-hydroxy-6-{[(2S,3R,4R,5S,6S)-3-hydroxy-6-{[(2S,3R,4R,5S,6S)-6-{[(2S,3R,4R,5S,6S)-3-hydroxy-6-{[(2S,3R,4R,5S,6R)-6-hydroxy-2-methyl-4,5-bis(sulfooxy)oxan-3-yl]oxy}-2-methyl-5-(sulfooxy)oxan-4-yl]oxy}-2-methyl-4,5-bis(sulfooxy)oxan-3-yl]oxy}-2-methyl-5-(sulfooxy)oxan-4-yl]oxy}-2-methyl-5-(sulfooxy)oxan-4-yl]oxidanesulfonic acid",-1.0915370015719756
+"3,3,6,6-tetraethylpiperazine-2,5-dione",-1.6250720029220453
+"3,6-diethyl-3,6-dimethylpiperazine-2,5-dione",-1.1673986690863924
+"3,6-dimethylpiperazine-2,5-dione",-0.6057580782910359
+"3-isobutylpiperazine-2,5-dione",-0.9874366295781778
+"2,5-piperazinedione, 3-(1-methylethyl)-",-0.8468636409543399
+"piperazine-2,5-dione, 3-methyl-",-0.24905279257835594
+"2,5-piperazinedione, 1,4-bis(hydroxymethyl)-",-0.04400910897132739
+"2,5-piperazinedione",-0.12328671937597475
+"3,6-dimethylpiperazine-2,5-dione",-0.6803403172596908
+"thidiazuron; 1-(1,2,3-thiadiazol-5-yl)-3-phenylurea",-3.1708075571222856
+"1-(4-{[4-(2,5-dioxo-2,5-dihydro-1H-pyrrol-1-yl)phenyl]methyl}phenyl)-2,5-dihydro-1H-pyrrole-2,5-dione",-4.4764381303131575
+aztreonam,-2.20886867003577
+6-methyl-3h-pteridin-4-one;  4-hydroxy-6-methylpteridine,-1.8326513481482887
+"2-amino-6,7-diethyl-3h-pteridin-4-one;  2-amino-6,7-diethyl-4-hydroxypteridine",-3.108653488487485
+"6,7-dimethyl-3h-pteridin-4-one;  4-hydroxy-6,7-dimethylpteridine",-1.9032991352990556
+3-methyl-3h-pteridin-4-one,-1.0908479569803533
+7-methyl-3h-pteridin-4-one,-1.9967159932410783
+2-benzyl-2-(dimethylamino)-1-[4-(morpholin-4-yl)phenyl]butan-1-one,-3.8293696651079516
+2-(dimethylamino)-2-[(4-methylphenyl)methyl]-1-[4-(morpholin-4-yl)phenyl]butan-1-one,-4.201284264211614
+"2-(1,5-dimethylpyrazol-3-yl)oxy-4,6-dimethylpyrimidine",-2.4021217396233134
+2-isopropylphenyl  2'-nitro-4'-[(4''-acetylpiperazin-1''-yl)acryloyl]phenyl  sulfide,-5.877770060629805
+"hexasodium;(3~{Z})-5-[[4-morpholin-4-yl-6-[4-[(~{E})-2-[4-[[4-morpholin-4-yl-6-[[(7~{Z})-8-oxo-7-(phenylhydrazinylidene)-3,6-disulfonatonaphthalen-1-yl]amino]-1,3,5-triazin-2-yl]amino]-2-sulfonatophenyl]ethenyl]-3-sulfonatoanilino]-1,3,5-triazin-2-yl]amino]-4-oxo-3-(phenylhydrazinylidene)naphthalene-2,7-disulfonate",-0.9418260440922495
+fenarimol,-5.08634300143323
+"5-pyrimidinemethanol, .alpha.-(2-chlorophenyl)-.",-4.677403275088357
+equilin,-4.585553028751905
+equilin,-4.537238442549231
+"2-[2-[4-[(2-cyanoethyl)methylamino]phenyl]vinyl]-1,3,3-trimethyl-3H-indolium hydrogen sulphate",-2.8726600632186488
+"2-[(E)-2-[4-(diethylamino)phenyl]ethenyl]-1,3,3-trimethyl-3H-indol-1-ium acetate",-3.4000058783890763
+"2-[2-[4-(diethylamino)phenyl]vinyl]-1,3,3-trimethyl-3H-indolium dihydrogen phosphate",-2.6983084735197735
+"2-[2-[4-[(2-cyanoethyl)methylamino]phenyl]vinyl]-1,3,3-trimethyl-3H-indolium dihydrogen phosphate",-2.6393643823991777
+"benzoic acid, anhydride",-4.029809084725743
+RTI 22,-3.771597900097556
+RTI 23,-4.004020771871056
+RTI 24,-4.478099353307951
+RTI 5,-3.6913990372765726
+"5-[(n,n-dimethylaminosulfonyl)imido]-4-methyl-2-aminosulfonyl-1,3,4-thiadiazoline",-2.105499527659438
+methazolamide analog a14,-2.682216355839303
+"2-sulfamoyl-4-methyl-5-mesylimido-1,3,4-thiadiazoline;  nr.29",-1.943487710165849
+methazolamide,-1.8376226527970918
+famoxadone,-6.225594906500104
+1-(acetoxymethyl)allopurinol,-2.2192035205429836
+1-propanoylallopurinol,-2.2317239946262952
+"1-(n,n-diethylsuccinamoyloxymethyl)allopurinol",-2.3514568261907476
+"1,5-bis(butanoyloxymethyl)allopurinol",-2.9362720835447567
+"n9-(n,n-diethylglycyloxymethyl)allopurinol",-1.9519266597274452
+1-acetylallopurinol,-2.1572824677102753
+allopurin-1-yl-methyl  butyrate;   1-(butanoyloxymethyl)allopurinol,-2.42263165587302
+1-butanoylallopurinol,-2.409975414615849
+1-(pivaloyloxymethyl)allopurinol,-2.5594281325791743
+"1,5-bis(pivaloyloxymethyl)allopurinol",-3.3263656533702983
+"1,5-bis(hydroxymethyl)allopurinol",-1.424053594653269
+Naphthalic anhydride,-3.731159203952982
+bioresmethrin,-6.141121004572591
+"6'-(dibutylamino)-3'-methyl-2'-(phenylamino)-3H-spiro[2-benzofuran-1,9'-xanthene]-3-one",-6.822873683616706
+"1,3,2-oxazaphosphepin-2(3h)-amine, n,n-bis(2-chl",-1.4881185325597985
+"azinphos-ethyl, o-analog",-3.331495417539576
+azinphos-methyl;  methyl-azinphos,-3.5780126200671405
+azinphos ethyl,-4.186476975338081
+"sodium 4-chloro-3-{4-[(E)-2-[5-chloro-2-(2-chlorophenoxy)phenyl]diazen-1-yl]-3-methyl-5-oxo-4,5-dihydro-1H-pyrazol-1-yl}benzene-1-sulfonate",-4.40045795138408
+"disodium 5-benzamido-4-hydroxy-3-[(E)-2-[2-(2-methylphenoxy)phenyl]diazen-1-yl]naphthalene-2,7-disulfonate",-1.5834144758967443
+"(diphenylphosphoroso)(2,4,6-trimethylphenyl)methanone",-5.163466288888927
+5-methyl-5-phenylhexan-3-one,-3.057200549227054
+"(octahydro-4,7-methano-1H-indenediyl)bis(methylene) diacrylate",-4.563626879880485
+"octahydro-1H-4,7-methanoindene-1-carbaldehyde",-2.658814081410929
+Tricyclodecanyl acetate,-2.9601982990528395
+"tricyclo[2.2.2.2~1,4~]decane-2,5-diyldimethanol",-1.6103472625915949
+isonoruron,-2.589463753788202
+quinhydrone,-1.0472313876179187
+tifatol,-3.4315443162442256
+"4-benzothiazolol, 2-amino-",-2.06832768376781
+2-sulfamoyl-6-(aminoacetamidoacetoxyethoxy)benzothiazole,-2.292838200699612
+2-(thiocyanatemethylthio)benzothiazole,-4.6261693923343525
+2-methylthiobenzothiazole,-3.635321207017114
+"2-chloro-1,3-benzothiazole",-3.341984093647711
+"2-(1,3-benzothiazol-2-ylsulfanyl)acetic acid",-2.8729927291439172
+ethoxzolamide;  2-sulfamoyl-6-ethoxybenzothiazole; 6-ethoxybenzothiazole-2-sulfonamide,-2.656419124627888
+"6-(2,2-dimethylpropanoyloxy)-2-sulfamoylbenzothiazole",-3.168611176646221
+methabenzthiazuron,-2.5445560990125253
+"1,3-benzothiazole-2-sulfonamide",-2.422248366912975
+benzthiazuron,-2.946601521838775
+"6-HYDROXY-1,3-BENZOTHIAZOLE-2-SULFONAMIDE",-2.29879528977992
+"guanidine, 2-benzothiazolyl-",-2.136925420027743
+"(1,3-benzothiazol-2-ylsulfanyl)(tert-butyl)amine",-4.305892190179402
+"N-(2-sulfamoyl-1,3-benzothiazol-6-yl)acetamide",-2.444452415494797
+"1,3-benzothiazole",-2.0270083373788115
+bensultap,-3.428327094565108
+"N,N-dimethyl-3-[1-(phenylmethyl)cycloheptyl]oxypropan-1-amine",-3.797097480929609
+allopurin-2-yl-methyl  butyrate;  2-(butanoyloxymethyl)allopurinol,-2.210491918001405
+"2,5-bis(butanoyloxymethyl)allopurinol",-2.8662489893191228
+2-(pivaloyloxymethyl)allopurinol,-2.3101425121792203
+"2,5-bis(pivaloyloxymethyl)allopurinol",-3.2256901818168715
+"2,5-bis(acetoxymethyl)allopurinol",-2.1969504647492157
+propargite,-4.663331337151275
+"2-[(E)-2-{4-[ethyl(2-hydroxyethyl)amino]phenyl}diazen-1-yl]-6-methoxy-3-methyl-1,3-benzothiazol-3-ium acetate",-2.6502919042485904
+"2-[(E)-2-{4-[ethyl(2-hydroxyethyl)amino]phenyl}diazen-1-yl]-6-methoxy-3-methyl-1,3-benzothiazol-3-ium chloride",-1.243713207132116
+"2-[(E)-2-{4-[ethyl(2-hydroxyethyl)amino]phenyl}diazen-1-yl]-6-methoxy-3-methyl-1,3-benzothiazol-3-ium methyl sulfate",-2.553827531780173
+coronene,-8.365316062866905
+"1,2,3-trimethylbenzene; 1H-indene; 2,3-dihydro-1H-indene",-5.4255376566321685
+"octasodium 2,2'-{1,4-phenylenebis[imino(6-chloro-1,3,5-triazine-4,2-diyl)imino(8-hydroxy-3,6-disulfonatonaphthalene-7,1-diyl)diazene-2,1-diyl]}dinaphthalene-1,5-disulfonate",-0.7320482998969424
+"bis(5-oxo-L-prolinato-N1,O2)zinc",-0.6188387241158018
+copper(2+) ion bis(5-oxopyrrolidine-2-carboxylate),-0.8852002132468048
+"tetrasodium 2,2'-ethene-1,2-diylbis[5-({4-morpholin-4-yl-6-[(4-sulfonatophenyl)amino]-1,3,5-triazin-2-yl}amino)benzenesulfonate]",-1.7910530489705845
+nalidixic acid methyl ester;  methyl  nalidixate,-2.6783619546736155
+"n,n-diethylcarbamoylmethyl nalidixate;  nalidixic acid (n,n-diethylcarbamoyl)methyl ester",-3.223158544039854
+nalidixic_acid,-2.480438227498381
+acetoxymethyl  nalidixate;  nalidixic acid acetoxymethyl ester,-3.0987449419532567
+propanoyloxymethyl  nalidixate;  nalidixic acid propanoyloxymethyl ester,-3.3812456238702
+butanoyloxymethyl nalidixate;  nalidixic acid butanoyloxymethyl ester,-3.938888868023953
+isobutanoyloxymethyl nalidixate;  nalidixic acid isobutanoyloxymethyl ester,-3.732899307969331
+"1,1':4',1''-terphenyl",-6.417401423702773

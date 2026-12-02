@@ -1,0 +1,37 @@
+{
+ "name": "lipophilicity_astrazeneca",
+ "seed": 5,
+ "variant": "A",
+ "metric": "mae",
+ "n_train": 2940,
+ "n_valid": 420,
+ "n_test_rows": 840,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.5611763348838776,
+  "base": 0.6203026557590821,
+  "full+gin": 0.5110655611838507,
+  "full": 0.5370651337572535,
+  "mord+gin": 0.5050835273920035,
+  "mord": 0.5219721484742759
+ },
+ "stage2": {
+  "d4_l23": 0.46866022693442344,
+  "d4_l230": 0.48693415739396445,
+  "d6_l23": 0.4919293621128721,
+  "d6_l210": 0.4904308697933932,
+  "d6_l230": 0.4968464095194763
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": true,
+  "hp": "d4_l23",
+  "valid_score": 0.46866022693442344
+ },
+ "test_score": 0.4763582970011007,
+ "n_test_scored": 840,
+ "seconds": 976
+}

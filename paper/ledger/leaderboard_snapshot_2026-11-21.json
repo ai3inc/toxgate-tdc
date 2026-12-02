@@ -1,0 +1,3255 @@
+{
+ "retrieved_utc": "2026-11-21T06:35:17Z",
+ "source": "https://tdcommons.ai/benchmark/admet_group/",
+ "pages": {
+  "Caco2_Wang": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/",
+   "sha16": "60ab03951ae8c67e",
+   "metric_header": "MAE",
+   "n_rows": 24,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "CaliciBoost",
+     "contact": "Weibin Ren",
+     "score": 0.256,
+     "std": 0.006
+    },
+    {
+     "rank": 2,
+     "model": "XG Boost",
+     "contact": "Rob Learsch",
+     "score": 0.274,
+     "std": 0.004
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.276,
+     "std": 0.005
+    },
+    {
+     "rank": 4,
+     "model": "BaseBoosting",
+     "contact": "Andrew Li",
+     "score": 0.285,
+     "std": 0.005
+    },
+    {
+     "rank": 5,
+     "model": "MolMapNet-D",
+     "contact": "Shen Wan Xiang",
+     "score": 0.287,
+     "std": 0.005
+    },
+    {
+     "rank": 6,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.287,
+     "std": 0.005
+    },
+    {
+     "rank": 7,
+     "model": "XGBoost",
+     "contact": "Andrew Li",
+     "score": 0.289,
+     "std": 0.011
+    },
+    {
+     "rank": 8,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.297,
+     "std": 0.008
+    },
+    {
+     "rank": 9,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.321,
+     "std": 0.005
+    },
+    {
+     "rank": 10,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.326,
+     "std": 0.042
+    },
+    {
+     "rank": 11,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.33,
+     "std": 0.024
+    },
+    {
+     "rank": 12,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.335,
+     "std": 0.033
+    },
+    {
+     "rank": 13,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.341,
+     "std": 0.004
+    },
+    {
+     "rank": 14,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.344,
+     "std": 0.015
+    },
+    {
+     "rank": 15,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.35,
+     "std": 0.018
+    },
+    {
+     "rank": 16,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.393,
+     "std": 0.024
+    },
+    {
+     "rank": 17,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.401,
+     "std": 0.032
+    },
+    {
+     "rank": 18,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.446,
+     "std": 0.036
+    },
+    {
+     "rank": 19,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.502,
+     "std": 0.036
+    },
+    {
+     "rank": 20,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.53,
+     "std": 0.102
+    },
+    {
+     "rank": 21,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.546,
+     "std": 0.052
+    },
+    {
+     "rank": 22,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.599,
+     "std": 0.104
+    },
+    {
+     "rank": 23,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.908,
+     "std": 0.06
+    },
+    {
+     "rank": 24,
+     "model": "admet_ai_v2",
+     "contact": "xuhu",
+     "score": 6.328,
+     "std": 0.101
+    }
+   ]
+  },
+  "HIA_Hou": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/02hia/",
+   "sha16": "8ca599d1218434c1",
+   "metric_header": "AUROC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.993,
+     "std": 0.005
+    },
+    {
+     "rank": 2,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.99,
+     "std": 0.002
+    },
+    {
+     "rank": 3,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.989,
+     "std": 0.001
+    },
+    {
+     "rank": 4,
+     "model": "RFStacker",
+     "contact": "Andrew Li",
+     "score": 0.988,
+     "std": 0.002
+    },
+    {
+     "rank": 5,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.986,
+     "std": 0.0
+    },
+    {
+     "rank": 6,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.985,
+     "std": 0.003
+    },
+    {
+     "rank": 7,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.981,
+     "std": 0.002
+    },
+    {
+     "rank": 8,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.981,
+     "std": 0.009
+    },
+    {
+     "rank": 9,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.978,
+     "std": 0.006
+    },
+    {
+     "rank": 10,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.975,
+     "std": 0.004
+    },
+    {
+     "rank": 11,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.974,
+     "std": 0.007
+    },
+    {
+     "rank": 12,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.972,
+     "std": 0.008
+    },
+    {
+     "rank": 13,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.965,
+     "std": 0.005
+    },
+    {
+     "rank": 14,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.948,
+     "std": 0.018
+    },
+    {
+     "rank": 15,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.943,
+     "std": 0.014
+    },
+    {
+     "rank": 16,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.936,
+     "std": 0.024
+    },
+    {
+     "rank": 17,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.926,
+     "std": 0.017
+    },
+    {
+     "rank": 18,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.869,
+     "std": 0.026
+    },
+    {
+     "rank": 19,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.818,
+     "std": 0.01
+    },
+    {
+     "rank": 20,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.807,
+     "std": 0.072
+    }
+   ]
+  },
+  "Pgp_Broccatelli": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/03pgp/",
+   "sha16": "19b466cb506181b2",
+   "metric_header": "AUROC",
+   "n_rows": 16,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.938,
+     "std": 0.002
+    },
+    {
+     "rank": 2,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.935,
+     "std": 0.006
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.93,
+     "std": 0.002
+    },
+    {
+     "rank": 4,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.929,
+     "std": 0.01
+    },
+    {
+     "rank": 5,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.929,
+     "std": 0.006
+    },
+    {
+     "rank": 6,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.923,
+     "std": 0.005
+    },
+    {
+     "rank": 7,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.918,
+     "std": 0.007
+    },
+    {
+     "rank": 8,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.908,
+     "std": 0.012
+    },
+    {
+     "rank": 9,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.902,
+     "std": 0.02
+    },
+    {
+     "rank": 10,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.895,
+     "std": 0.021
+    },
+    {
+     "rank": 11,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.892,
+     "std": 0.012
+    },
+    {
+     "rank": 12,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.886,
+     "std": 0.016
+    },
+    {
+     "rank": 13,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.88,
+     "std": 0.006
+    },
+    {
+     "rank": 14,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.86,
+     "std": 0.036
+    },
+    {
+     "rank": 15,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.845,
+     "std": 0.003
+    },
+    {
+     "rank": 16,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.818,
+     "std": 0.0
+    }
+   ]
+  },
+  "Bioavailability_Ma": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/04bioav/",
+   "sha16": "66e14c9b2972c037",
+   "metric_header": "AUROC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.942,
+     "std": 0.002
+    },
+    {
+     "rank": 2,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.938,
+     "std": 0.002
+    },
+    {
+     "rank": 3,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.935,
+     "std": 0.006
+    },
+    {
+     "rank": 4,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.93,
+     "std": 0.002
+    },
+    {
+     "rank": 5,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.929,
+     "std": 0.01
+    },
+    {
+     "rank": 6,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.929,
+     "std": 0.006
+    },
+    {
+     "rank": 7,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.928,
+     "std": 0.008
+    },
+    {
+     "rank": 8,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.926,
+     "std": 0.008
+    },
+    {
+     "rank": 9,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.923,
+     "std": 0.005
+    },
+    {
+     "rank": 10,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.922,
+     "std": 0.0
+    },
+    {
+     "rank": 11,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.918,
+     "std": 0.007
+    },
+    {
+     "rank": 12,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.908,
+     "std": 0.012
+    },
+    {
+     "rank": 13,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.902,
+     "std": 0.02
+    },
+    {
+     "rank": 14,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.895,
+     "std": 0.021
+    },
+    {
+     "rank": 15,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.892,
+     "std": 0.012
+    },
+    {
+     "rank": 16,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.886,
+     "std": 0.016
+    },
+    {
+     "rank": 17,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.88,
+     "std": 0.006
+    },
+    {
+     "rank": 18,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.86,
+     "std": 0.036
+    },
+    {
+     "rank": 19,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.845,
+     "std": 0.003
+    },
+    {
+     "rank": 20,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.818,
+     "std": 0.0
+    }
+   ]
+  },
+  "Lipophilicity_AstraZeneca": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/05lipo/",
+   "sha16": "474d6b8372d8802c",
+   "metric_header": "MAE",
+   "n_rows": 21,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.456,
+     "std": 0.008
+    },
+    {
+     "rank": 2,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.467,
+     "std": 0.006
+    },
+    {
+     "rank": 3,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.47,
+     "std": 0.009
+    },
+    {
+     "rank": 4,
+     "model": "BaseBoosting KyQVZ6b2",
+     "contact": "David Huang",
+     "score": 0.479,
+     "std": 0.007
+    },
+    {
+     "rank": 5,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.512,
+     "std": 0.01
+    },
+    {
+     "rank": 6,
+     "model": "CMPNN",
+     "contact": "Devansh Amin",
+     "score": 0.515,
+     "std": 0.008
+    },
+    {
+     "rank": 7,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.525,
+     "std": 0.003
+    },
+    {
+     "rank": 8,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.535,
+     "std": 0.012
+    },
+    {
+     "rank": 9,
+     "model": "StackingRegressor (DeepMol)",
+     "contact": "DeepMol team",
+     "score": 0.538,
+     "std": 0.001
+    },
+    {
+     "rank": 10,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.539,
+     "std": 0.002
+    },
+    {
+     "rank": 11,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.541,
+     "std": 0.011
+    },
+    {
+     "rank": 12,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.547,
+     "std": 0.024
+    },
+    {
+     "rank": 13,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.563,
+     "std": 0.023
+    },
+    {
+     "rank": 14,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.572,
+     "std": 0.007
+    },
+    {
+     "rank": 15,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.574,
+     "std": 0.017
+    },
+    {
+     "rank": 16,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.617,
+     "std": 0.003
+    },
+    {
+     "rank": 17,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.621,
+     "std": 0.005
+    },
+    {
+     "rank": 18,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.626,
+     "std": 0.013
+    },
+    {
+     "rank": 19,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.656,
+     "std": 0.012
+    },
+    {
+     "rank": 20,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.701,
+     "std": 0.009
+    },
+    {
+     "rank": 21,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.743,
+     "std": 0.02
+    }
+   ]
+  },
+  "Solubility_AqSolDB": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/06aqsol/",
+   "sha16": "1c30286502776c45",
+   "metric_header": "MAE",
+   "n_rows": 18,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.741,
+     "std": 0.013
+    },
+    {
+     "rank": 2,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.761,
+     "std": 0.025
+    },
+    {
+     "rank": 3,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.775,
+     "std": 0.006
+    },
+    {
+     "rank": 4,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.776,
+     "std": 0.008
+    },
+    {
+     "rank": 5,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.789,
+     "std": 0.003
+    },
+    {
+     "rank": 6,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.792,
+     "std": 0.002
+    },
+    {
+     "rank": 7,
+     "model": "CMPNN",
+     "contact": "Devansh Amin",
+     "score": 0.796,
+     "std": 0.038
+    },
+    {
+     "rank": 8,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.827,
+     "std": 0.047
+    },
+    {
+     "rank": 9,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.828,
+     "std": 0.002
+    },
+    {
+     "rank": 10,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.829,
+     "std": 0.022
+    },
+    {
+     "rank": 11,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.907,
+     "std": 0.02
+    },
+    {
+     "rank": 12,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.939,
+     "std": 0.03
+    },
+    {
+     "rank": 13,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.947,
+     "std": 0.016
+    },
+    {
+     "rank": 14,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 1.023,
+     "std": 0.023
+    },
+    {
+     "rank": 15,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 1.026,
+     "std": 0.02
+    },
+    {
+     "rank": 16,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 1.04,
+     "std": 0.045
+    },
+    {
+     "rank": 17,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 1.076,
+     "std": 0.016
+    },
+    {
+     "rank": 18,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 1.203,
+     "std": 0.019
+    }
+   ]
+  },
+  "BBB_Martins": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/07bbb/",
+   "sha16": "c16fd0cacf4abcc8",
+   "metric_header": "AUROC",
+   "n_rows": 26,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.924,
+     "std": 0.003
+    },
+    {
+     "rank": 2,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.92,
+     "std": 0.006
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.916,
+     "std": 0.001
+    },
+    {
+     "rank": 4,
+     "model": "Lantern RADR Ensemble",
+     "contact": "Rick Fontenot",
+     "score": 0.915,
+     "std": 0.002
+    },
+    {
+     "rank": 5,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.913,
+     "std": 0.001
+    },
+    {
+     "rank": 6,
+     "model": "Lantern RADR Deep Neural Network",
+     "contact": "Rick Fontenot",
+     "score": 0.912,
+     "std": 0.003
+    },
+    {
+     "rank": 7,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.91,
+     "std": 0.024
+    },
+    {
+     "rank": 8,
+     "model": "Lantern RADR Random Forest",
+     "contact": "Rick Fontenot",
+     "score": 0.908,
+     "std": 0.002
+    },
+    {
+     "rank": 9,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.906,
+     "std": 0.035
+    },
+    {
+     "rank": 10,
+     "model": "Lantern RADR SVM",
+     "contact": "Rick Fontenot",
+     "score": 0.905,
+     "std": 0.007
+    },
+    {
+     "rank": 11,
+     "model": "Lantern RADR Logistic Regression",
+     "contact": "Rick Fontenot",
+     "score": 0.903,
+     "std": 0.002
+    },
+    {
+     "rank": 12,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.901,
+     "std": 0.007
+    },
+    {
+     "rank": 13,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.897,
+     "std": 0.004
+    },
+    {
+     "rank": 14,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.892,
+     "std": 0.012
+    },
+    {
+     "rank": 15,
+     "model": "CMPNN",
+     "contact": "Devansh Amin",
+     "score": 0.89,
+     "std": 0.016
+    },
+    {
+     "rank": 16,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.889,
+     "std": 0.016
+    },
+    {
+     "rank": 17,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.869,
+     "std": 0.027
+    },
+    {
+     "rank": 18,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.868,
+     "std": 0.007
+    },
+    {
+     "rank": 19,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.855,
+     "std": 0.011
+    },
+    {
+     "rank": 20,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.842,
+     "std": 0.016
+    },
+    {
+     "rank": 21,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.836,
+     "std": 0.009
+    },
+    {
+     "rank": 22,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.823,
+     "std": 0.015
+    },
+    {
+     "rank": 23,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.821,
+     "std": 0.112
+    },
+    {
+     "rank": 24,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.811,
+     "std": 0.013
+    },
+    {
+     "rank": 25,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.781,
+     "std": 0.03
+    },
+    {
+     "rank": 26,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.725,
+     "std": 0.019
+    }
+   ]
+  },
+  "PPBR_AZ": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/08ppbr/",
+   "sha16": "66bac829d9dfbdd1",
+   "metric_header": "MAE",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "Gradient Boost",
+     "contact": "Rob Learsch",
+     "score": 7.44,
+     "std": 0.024
+    },
+    {
+     "rank": 2,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 7.526,
+     "std": 0.106
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 7.66,
+     "std": 0.058
+    },
+    {
+     "rank": 4,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 7.696,
+     "std": 0.125
+    },
+    {
+     "rank": 5,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 7.788,
+     "std": 0.21
+    },
+    {
+     "rank": 6,
+     "model": "BaseBoosting KyQVZ6b2",
+     "contact": "David Huang",
+     "score": 7.914,
+     "std": 0.096
+    },
+    {
+     "rank": 7,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 7.99,
+     "std": 0.104
+    },
+    {
+     "rank": 8,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 8.2,
+     "std": 0.114
+    },
+    {
+     "rank": 9,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 8.288,
+     "std": 0.173
+    },
+    {
+     "rank": 10,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 8.68,
+     "std": 0.262
+    },
+    {
+     "rank": 11,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 9.185,
+     "std": 0.0
+    },
+    {
+     "rank": 12,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 9.292,
+     "std": 0.384
+    },
+    {
+     "rank": 13,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 9.373,
+     "std": 0.335
+    },
+    {
+     "rank": 14,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 9.445,
+     "std": 0.224
+    },
+    {
+     "rank": 15,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 9.942,
+     "std": 0.121
+    },
+    {
+     "rank": 16,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 9.994,
+     "std": 0.319
+    },
+    {
+     "rank": 17,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 10.075,
+     "std": 0.202
+    },
+    {
+     "rank": 18,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 10.194,
+     "std": 0.373
+    },
+    {
+     "rank": 19,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 11.106,
+     "std": 0.358
+    },
+    {
+     "rank": 20,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 12.848,
+     "std": 0.362
+    }
+   ]
+  },
+  "VDss_Lombardo": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/09vdss/",
+   "sha16": "5392bd9eb255e212",
+   "metric_header": "Spearman",
+   "n_rows": 19,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.713,
+     "std": 0.007
+    },
+    {
+     "rank": 2,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.707,
+     "std": 0.009
+    },
+    {
+     "rank": 3,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.628,
+     "std": 0.023
+    },
+    {
+     "rank": 4,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.627,
+     "std": 0.01
+    },
+    {
+     "rank": 5,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.609,
+     "std": 0.014
+    },
+    {
+     "rank": 6,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.582,
+     "std": 0.031
+    },
+    {
+     "rank": 7,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.561,
+     "std": 0.025
+    },
+    {
+     "rank": 8,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.559,
+     "std": 0.019
+    },
+    {
+     "rank": 9,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.535,
+     "std": 0.027
+    },
+    {
+     "rank": 10,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.497,
+     "std": 0.011
+    },
+    {
+     "rank": 11,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.493,
+     "std": 0.011
+    },
+    {
+     "rank": 12,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.491,
+     "std": 0.046
+    },
+    {
+     "rank": 13,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.485,
+     "std": 0.092
+    },
+    {
+     "rank": 14,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.475,
+     "std": 0.022
+    },
+    {
+     "rank": 15,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.457,
+     "std": 0.05
+    },
+    {
+     "rank": 16,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.389,
+     "std": 0.075
+    },
+    {
+     "rank": 17,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.258,
+     "std": 0.162
+    },
+    {
+     "rank": 18,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.241,
+     "std": 0.145
+    },
+    {
+     "rank": 19,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.226,
+     "std": 0.114
+    }
+   ]
+  },
+  "CYP2C9_Veith": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/10cyp2c9i/",
+   "sha16": "38612faa6cdb9589",
+   "metric_header": "AUPRC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.859,
+     "std": 0.001
+    },
+    {
+     "rank": 2,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.839,
+     "std": 0.003
+    },
+    {
+     "rank": 3,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.829,
+     "std": 0.003
+    },
+    {
+     "rank": 4,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.823,
+     "std": 0.006
+    },
+    {
+     "rank": 5,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.789,
+     "std": 0.004
+    },
+    {
+     "rank": 6,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.786,
+     "std": 0.004
+    },
+    {
+     "rank": 7,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.783,
+     "std": 0.002
+    },
+    {
+     "rank": 8,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.777,
+     "std": 0.003
+    },
+    {
+     "rank": 9,
+     "model": "ColorRefinement + Weighted Ensemble LGBM",
+     "contact": "Parker Burchett",
+     "score": 0.767,
+     "std": 0.003
+    },
+    {
+     "rank": 10,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.758,
+     "std": 0.002
+    },
+    {
+     "rank": 11,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.754,
+     "std": 0.002
+    },
+    {
+     "rank": 12,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.751,
+     "std": 0.006
+    },
+    {
+     "rank": 13,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.749,
+     "std": 0.004
+    },
+    {
+     "rank": 14,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.742,
+     "std": 0.006
+    },
+    {
+     "rank": 15,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.739,
+     "std": 0.01
+    },
+    {
+     "rank": 16,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.735,
+     "std": 0.004
+    },
+    {
+     "rank": 17,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.715,
+     "std": 0.004
+    },
+    {
+     "rank": 18,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.713,
+     "std": 0.006
+    },
+    {
+     "rank": 19,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.556,
+     "std": 0.0
+    },
+    {
+     "rank": 20,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.536,
+     "std": 0.003
+    }
+   ]
+  },
+  "CYP2D6_Veith": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/11cyp2d6i/",
+   "sha16": "3e563293e130ec8f",
+   "metric_header": "AUPRC",
+   "n_rows": 19,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.79,
+     "std": 0.001
+    },
+    {
+     "rank": 2,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.739,
+     "std": 0.005
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.723,
+     "std": 0.003
+    },
+    {
+     "rank": 4,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.721,
+     "std": 0.009
+    },
+    {
+     "rank": 5,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.719,
+     "std": 0.004
+    },
+    {
+     "rank": 6,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.718,
+     "std": 0.006
+    },
+    {
+     "rank": 7,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.685,
+     "std": 0.0
+    },
+    {
+     "rank": 8,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.673,
+     "std": 0.007
+    },
+    {
+     "rank": 9,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.664,
+     "std": 0.012
+    },
+    {
+     "rank": 10,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.649,
+     "std": 0.016
+    },
+    {
+     "rank": 11,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.646,
+     "std": 0.014
+    },
+    {
+     "rank": 12,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.644,
+     "std": 0.085
+    },
+    {
+     "rank": 13,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.627,
+     "std": 0.009
+    },
+    {
+     "rank": 14,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.616,
+     "std": 0.02
+    },
+    {
+     "rank": 15,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.616,
+     "std": 0.007
+    },
+    {
+     "rank": 16,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.587,
+     "std": 0.011
+    },
+    {
+     "rank": 17,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.544,
+     "std": 0.053
+    },
+    {
+     "rank": 18,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.358,
+     "std": 0.0
+    },
+    {
+     "rank": 19,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.348,
+     "std": 0.004
+    }
+   ]
+  },
+  "CYP3A4_Veith": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/12cyp3a4i/",
+   "sha16": "0208801c930b0994",
+   "metric_header": "AUPRC",
+   "n_rows": 19,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.916,
+     "std": 0.0
+    },
+    {
+     "rank": 2,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.904,
+     "std": 0.002
+    },
+    {
+     "rank": 3,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.902,
+     "std": 0.002
+    },
+    {
+     "rank": 4,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.884,
+     "std": 0.001
+    },
+    {
+     "rank": 5,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.881,
+     "std": 0.001
+    },
+    {
+     "rank": 6,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.877,
+     "std": 0.001
+    },
+    {
+     "rank": 7,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.876,
+     "std": 0.003
+    },
+    {
+     "rank": 8,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.875,
+     "std": 0.002
+    },
+    {
+     "rank": 9,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.867,
+     "std": 0.002
+    },
+    {
+     "rank": 10,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.862,
+     "std": 0.003
+    },
+    {
+     "rank": 11,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.855,
+     "std": 0.004
+    },
+    {
+     "rank": 12,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.851,
+     "std": 0.006
+    },
+    {
+     "rank": 13,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.849,
+     "std": 0.004
+    },
+    {
+     "rank": 14,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.84,
+     "std": 0.01
+    },
+    {
+     "rank": 15,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.829,
+     "std": 0.007
+    },
+    {
+     "rank": 16,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.827,
+     "std": 0.009
+    },
+    {
+     "rank": 17,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.821,
+     "std": 0.003
+    },
+    {
+     "rank": 18,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.696,
+     "std": 0.004
+    },
+    {
+     "rank": 19,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.654,
+     "std": 0.0
+    }
+   ]
+  },
+  "CYP2C9_Substrate_CarbonMangels": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/13cyp2c9s/",
+   "sha16": "727b75c26f7dd577",
+   "metric_header": "AUPRC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.474,
+     "std": 0.025
+    },
+    {
+     "rank": 2,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.441,
+     "std": 0.033
+    },
+    {
+     "rank": 3,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.437,
+     "std": 0.008
+    },
+    {
+     "rank": 4,
+     "model": "Random Forest",
+     "contact": "Andrew Li",
+     "score": 0.437,
+     "std": 0.022
+    },
+    {
+     "rank": 5,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.433,
+     "std": 0.017
+    },
+    {
+     "rank": 6,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.417,
+     "std": 0.01
+    },
+    {
+     "rank": 7,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.417,
+     "std": 0.005
+    },
+    {
+     "rank": 8,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.415,
+     "std": 0.008
+    },
+    {
+     "rank": 9,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.4,
+     "std": 0.008
+    },
+    {
+     "rank": 10,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.392,
+     "std": 0.026
+    },
+    {
+     "rank": 11,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.382,
+     "std": 0.019
+    },
+    {
+     "rank": 12,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.381,
+     "std": 0.045
+    },
+    {
+     "rank": 13,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.38,
+     "std": 0.015
+    },
+    {
+     "rank": 14,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.375,
+     "std": 0.032
+    },
+    {
+     "rank": 15,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.367,
+     "std": 0.059
+    },
+    {
+     "rank": 16,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.36,
+     "std": 0.04
+    },
+    {
+     "rank": 17,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.359,
+     "std": 0.059
+    },
+    {
+     "rank": 18,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.347,
+     "std": 0.018
+    },
+    {
+     "rank": 19,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.344,
+     "std": 0.051
+    },
+    {
+     "rank": 20,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.281,
+     "std": 0.0
+    }
+   ]
+  },
+  "CYP2D6_Substrate_CarbonMangels": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/14cyp2d6s/",
+   "sha16": "66efe1e5c8c94f3f",
+   "metric_header": "AUPRC",
+   "n_rows": 18,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.736,
+     "std": 0.024
+    },
+    {
+     "rank": 2,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.731,
+     "std": 0.037
+    },
+    {
+     "rank": 3,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.72,
+     "std": 0.002
+    },
+    {
+     "rank": 4,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.713,
+     "std": 0.009
+    },
+    {
+     "rank": 5,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.704,
+     "std": 0.015
+    },
+    {
+     "rank": 6,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.704,
+     "std": 0.028
+    },
+    {
+     "rank": 7,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.695,
+     "std": 0.032
+    },
+    {
+     "rank": 8,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.686,
+     "std": 0.031
+    },
+    {
+     "rank": 9,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.685,
+     "std": 0.029
+    },
+    {
+     "rank": 10,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.677,
+     "std": 0.047
+    },
+    {
+     "rank": 11,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.671,
+     "std": 0.066
+    },
+    {
+     "rank": 12,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.632,
+     "std": 0.037
+    },
+    {
+     "rank": 13,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.617,
+     "std": 0.039
+    },
+    {
+     "rank": 14,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.574,
+     "std": 0.03
+    },
+    {
+     "rank": 15,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.572,
+     "std": 0.062
+    },
+    {
+     "rank": 16,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.498,
+     "std": 0.015
+    },
+    {
+     "rank": 17,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.485,
+     "std": 0.037
+    },
+    {
+     "rank": 18,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.478,
+     "std": 0.018
+    }
+   ]
+  },
+  "CYP3A4_Substrate_CarbonMangels": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/15cyp3a4s/",
+   "sha16": "91185ab3019e255e",
+   "metric_header": "AUROC",
+   "n_rows": 19,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.667,
+     "std": 0.019
+    },
+    {
+     "rank": 2,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.663,
+     "std": 0.008
+    },
+    {
+     "rank": 3,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.662,
+     "std": 0.031
+    },
+    {
+     "rank": 4,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.655,
+     "std": 0.003
+    },
+    {
+     "rank": 5,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.65,
+     "std": 0.006
+    },
+    {
+     "rank": 6,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.647,
+     "std": 0.008
+    },
+    {
+     "rank": 7,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.64,
+     "std": 0.016
+    },
+    {
+     "rank": 8,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.639,
+     "std": 0.012
+    },
+    {
+     "rank": 9,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.633,
+     "std": 0.013
+    },
+    {
+     "rank": 10,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.63,
+     "std": 0.008
+    },
+    {
+     "rank": 11,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.629,
+     "std": 0.027
+    },
+    {
+     "rank": 12,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.619,
+     "std": 0.03
+    },
+    {
+     "rank": 13,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.609,
+     "std": 0.025
+    },
+    {
+     "rank": 14,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.605,
+     "std": 0.0
+    },
+    {
+     "rank": 15,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.596,
+     "std": 0.018
+    },
+    {
+     "rank": 16,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.59,
+     "std": 0.023
+    },
+    {
+     "rank": 17,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.582,
+     "std": 0.021
+    },
+    {
+     "rank": 18,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.578,
+     "std": 0.02
+    },
+    {
+     "rank": 19,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.576,
+     "std": 0.025
+    }
+   ]
+  },
+  "Half_Life_Obach": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/16halflife/",
+   "sha16": "448a3ee7446773a1",
+   "metric_header": "Spearman",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.576,
+     "std": 0.025
+    },
+    {
+     "rank": 2,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.562,
+     "std": 0.008
+    },
+    {
+     "rank": 3,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.557,
+     "std": 0.034
+    },
+    {
+     "rank": 4,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.547,
+     "std": 0.032
+    },
+    {
+     "rank": 5,
+     "model": "Voting Regressor (KNN, SVM)",
+     "contact": "Euclia",
+     "score": 0.544,
+     "std": 0.034
+    },
+    {
+     "rank": 6,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.495,
+     "std": 0.042
+    },
+    {
+     "rank": 7,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.485,
+     "std": 0.039
+    },
+    {
+     "rank": 8,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.438,
+     "std": 0.011
+    },
+    {
+     "rank": 9,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.392,
+     "std": 0.065
+    },
+    {
+     "rank": 10,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.372,
+     "std": 0.026
+    },
+    {
+     "rank": 11,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.329,
+     "std": 0.083
+    },
+    {
+     "rank": 12,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.265,
+     "std": 0.032
+    },
+    {
+     "rank": 13,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.239,
+     "std": 0.019
+    },
+    {
+     "rank": 14,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.239,
+     "std": 0.1
+    },
+    {
+     "rank": 15,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.184,
+     "std": 0.111
+    },
+    {
+     "rank": 16,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.177,
+     "std": 0.165
+    },
+    {
+     "rank": 17,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.151,
+     "std": 0.068
+    },
+    {
+     "rank": 18,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.129,
+     "std": 0.114
+    },
+    {
+     "rank": 19,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.085,
+     "std": 0.068
+    },
+    {
+     "rank": 20,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.038,
+     "std": 0.138
+    }
+   ]
+  },
+  "Clearance_Hepatocyte_AZ": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/17clhepa/",
+   "sha16": "95c7d4ec147aa916",
+   "metric_header": "Spearman",
+   "n_rows": 18,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.536,
+     "std": 0.02
+    },
+    {
+     "rank": 2,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.498,
+     "std": 0.009
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.466,
+     "std": 0.012
+    },
+    {
+     "rank": 4,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.447,
+     "std": 0.028
+    },
+    {
+     "rank": 5,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.446,
+     "std": 0.029
+    },
+    {
+     "rank": 6,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.44,
+     "std": 0.003
+    },
+    {
+     "rank": 7,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.44,
+     "std": 0.011
+    },
+    {
+     "rank": 8,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.439,
+     "std": 0.026
+    },
+    {
+     "rank": 9,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.431,
+     "std": 0.006
+    },
+    {
+     "rank": 10,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.43,
+     "std": 0.021
+    },
+    {
+     "rank": 11,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.424,
+     "std": 0.008
+    },
+    {
+     "rank": 12,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.413,
+     "std": 0.028
+    },
+    {
+     "rank": 13,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.401,
+     "std": 0.037
+    },
+    {
+     "rank": 14,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.382,
+     "std": 0.007
+    },
+    {
+     "rank": 15,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.366,
+     "std": 0.063
+    },
+    {
+     "rank": 16,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.289,
+     "std": 0.022
+    },
+    {
+     "rank": 17,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.272,
+     "std": 0.068
+    },
+    {
+     "rank": 18,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.235,
+     "std": 0.021
+    }
+   ]
+  },
+  "Clearance_Microsome_AZ": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/18clmicro/",
+   "sha16": "8e714880d0596a5a",
+   "metric_header": "Spearman",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.63,
+     "std": 0.01
+    },
+    {
+     "rank": 2,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.628,
+     "std": 0.005
+    },
+    {
+     "rank": 3,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.626,
+     "std": 0.008
+    },
+    {
+     "rank": 4,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.625,
+     "std": 0.012
+    },
+    {
+     "rank": 5,
+     "model": "RFStacker",
+     "contact": "Andrew Li",
+     "score": 0.625,
+     "std": 0.002
+    },
+    {
+     "rank": 6,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.599,
+     "std": 0.025
+    },
+    {
+     "rank": 7,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.597,
+     "std": 0.025
+    },
+    {
+     "rank": 8,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.586,
+     "std": 0.014
+    },
+    {
+     "rank": 9,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.585,
+     "std": 0.034
+    },
+    {
+     "rank": 10,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.578,
+     "std": 0.007
+    },
+    {
+     "rank": 11,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.572,
+     "std": 0.01
+    },
+    {
+     "rank": 12,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.556,
+     "std": 0.015
+    },
+    {
+     "rank": 13,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.555,
+     "std": 0.022
+    },
+    {
+     "rank": 14,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.553,
+     "std": 0.013
+    },
+    {
+     "rank": 15,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.532,
+     "std": 0.033
+    },
+    {
+     "rank": 16,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.529,
+     "std": 0.015
+    },
+    {
+     "rank": 17,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.518,
+     "std": 0.005
+    },
+    {
+     "rank": 18,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.492,
+     "std": 0.02
+    },
+    {
+     "rank": 19,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.365,
+     "std": 0.055
+    },
+    {
+     "rank": 20,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.252,
+     "std": 0.116
+    }
+   ]
+  },
+  "LD50_Zhu": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/19ld50/",
+   "sha16": "ad9027a0c4c14e10",
+   "metric_header": "MAE",
+   "n_rows": 22,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "BaseBoosting KyQVZ6b2",
+     "contact": "David Huang",
+     "score": 0.552,
+     "std": 0.009
+    },
+    {
+     "rank": 2,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.573,
+     "std": 0.01
+    },
+    {
+     "rank": 3,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.585,
+     "std": 0.008
+    },
+    {
+     "rank": 4,
+     "model": "MACCS keys + autoML",
+     "contact": "Alexander Scarlat",
+     "score": 0.588,
+     "std": 0.005
+    },
+    {
+     "rank": 5,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.606,
+     "std": 0.024
+    },
+    {
+     "rank": 6,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.614,
+     "std": 0.004
+    },
+    {
+     "rank": 7,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.621,
+     "std": 0.003
+    },
+    {
+     "rank": 8,
+     "model": "QuGIN",
+     "contact": "Shuai Shi",
+     "score": 0.622,
+     "std": 0.015
+    },
+    {
+     "rank": 9,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.625,
+     "std": 0.022
+    },
+    {
+     "rank": 10,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.63,
+     "std": 0.012
+    },
+    {
+     "rank": 11,
+     "model": "CMPNN",
+     "contact": "Devansh Amin",
+     "score": 0.631,
+     "std": 0.021
+    },
+    {
+     "rank": 12,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.633,
+     "std": 0.003
+    },
+    {
+     "rank": 13,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.636,
+     "std": 0.001
+    },
+    {
+     "rank": 14,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.646,
+     "std": 0.011
+    },
+    {
+     "rank": 15,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.649,
+     "std": 0.026
+    },
+    {
+     "rank": 16,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.649,
+     "std": 0.019
+    },
+    {
+     "rank": 17,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.667,
+     "std": 0.02
+    },
+    {
+     "rank": 18,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.669,
+     "std": 0.03
+    },
+    {
+     "rank": 19,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.675,
+     "std": 0.011
+    },
+    {
+     "rank": 20,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.678,
+     "std": 0.012
+    },
+    {
+     "rank": 21,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.678,
+     "std": 0.003
+    },
+    {
+     "rank": 22,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.685,
+     "std": 0.025
+    }
+   ]
+  },
+  "hERG": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/20herg/",
+   "sha16": "845f9fe37654afa6",
+   "metric_header": "AUROC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.88,
+     "std": 0.002
+    },
+    {
+     "rank": 2,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.875,
+     "std": 0.014
+    },
+    {
+     "rank": 3,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.874,
+     "std": 0.014
+    },
+    {
+     "rank": 4,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.871,
+     "std": 0.004
+    },
+    {
+     "rank": 5,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.856,
+     "std": 0.009
+    },
+    {
+     "rank": 6,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.846,
+     "std": 0.016
+    },
+    {
+     "rank": 7,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.841,
+     "std": 0.02
+    },
+    {
+     "rank": 8,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.84,
+     "std": 0.007
+    },
+    {
+     "rank": 9,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.836,
+     "std": 0.025
+    },
+    {
+     "rank": 10,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.825,
+     "std": 0.007
+    },
+    {
+     "rank": 11,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.778,
+     "std": 0.046
+    },
+    {
+     "rank": 12,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.763,
+     "std": 0.015
+    },
+    {
+     "rank": 13,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.756,
+     "std": 0.023
+    },
+    {
+     "rank": 14,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.754,
+     "std": 0.037
+    },
+    {
+     "rank": 15,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.749,
+     "std": 0.032
+    },
+    {
+     "rank": 16,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.738,
+     "std": 0.038
+    },
+    {
+     "rank": 17,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.736,
+     "std": 0.023
+    },
+    {
+     "rank": 18,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.722,
+     "std": 0.034
+    },
+    {
+     "rank": 19,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.721,
+     "std": 0.045
+    },
+    {
+     "rank": 20,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.715,
+     "std": 0.011
+    }
+   ]
+  },
+  "AMES": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/21ames/",
+   "sha16": "48305b7c0a902fa0",
+   "metric_header": "AUROC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.871,
+     "std": 0.002
+    },
+    {
+     "rank": 2,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.87,
+     "std": 0.006
+    },
+    {
+     "rank": 3,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.869,
+     "std": 0.002
+    },
+    {
+     "rank": 4,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.868,
+     "std": 0.002
+    },
+    {
+     "rank": 5,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.852,
+     "std": 0.005
+    },
+    {
+     "rank": 6,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.85,
+     "std": 0.004
+    },
+    {
+     "rank": 7,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.849,
+     "std": 0.004
+    },
+    {
+     "rank": 8,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.847,
+     "std": 0.007
+    },
+    {
+     "rank": 9,
+     "model": "CMPNN",
+     "contact": "Devansh Amin",
+     "score": 0.843,
+     "std": 0.009
+    },
+    {
+     "rank": 10,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.842,
+     "std": 0.014
+    },
+    {
+     "rank": 11,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.842,
+     "std": 0.008
+    },
+    {
+     "rank": 12,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.837,
+     "std": 0.009
+    },
+    {
+     "rank": 13,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.823,
+     "std": 0.011
+    },
+    {
+     "rank": 14,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.823,
+     "std": 0.006
+    },
+    {
+     "rank": 15,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.818,
+     "std": 0.01
+    },
+    {
+     "rank": 16,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.814,
+     "std": 0.008
+    },
+    {
+     "rank": 17,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.794,
+     "std": 0.008
+    },
+    {
+     "rank": 18,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.776,
+     "std": 0.015
+    },
+    {
+     "rank": 19,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.755,
+     "std": 0.003
+    },
+    {
+     "rank": 20,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.716,
+     "std": 0.0
+    }
+   ]
+  },
+  "DILI": {
+   "url": "https://tdcommons.ai/benchmark/admet_group/22dili/",
+   "sha16": "2b9be704b16fdc1b",
+   "metric_header": "AUROC",
+   "n_rows": 20,
+   "rows": [
+    {
+     "rank": 1,
+     "model": "MiniMol",
+     "contact": "Blazej Banaszewski",
+     "score": 0.956,
+     "std": 0.006
+    },
+    {
+     "rank": 2,
+     "model": "ZairaChem",
+     "contact": "Gemma Turon",
+     "score": 0.925,
+     "std": 0.005
+    },
+    {
+     "rank": 3,
+     "model": "AttrMasking",
+     "contact": "Kexin Huang",
+     "score": 0.919,
+     "std": 0.008
+    },
+    {
+     "rank": 4,
+     "model": "CFA",
+     "contact": "Nan Jiang",
+     "score": 0.919,
+     "std": 0.014
+    },
+    {
+     "rank": 5,
+     "model": "MapLight + GNN",
+     "contact": "Jim Notwell",
+     "score": 0.917,
+     "std": 0.005
+    },
+    {
+     "rank": 6,
+     "model": "SimGCN",
+     "contact": "Suman Kalyan Bera",
+     "score": 0.909,
+     "std": 0.011
+    },
+    {
+     "rank": 7,
+     "model": "ADMETrix",
+     "contact": "Rohit Singh Yadav",
+     "score": 0.906,
+     "std": 0.016
+    },
+    {
+     "rank": 8,
+     "model": "Chemprop",
+     "contact": "Kyle Swanson",
+     "score": 0.899,
+     "std": 0.008
+    },
+    {
+     "rank": 9,
+     "model": "Chemprop-RDKit",
+     "contact": "Kyle Swanson",
+     "score": 0.887,
+     "std": 0.011
+    },
+    {
+     "rank": 10,
+     "model": "MapLight",
+     "contact": "Jim Notwell",
+     "score": 0.887,
+     "std": 0.006
+    },
+    {
+     "rank": 11,
+     "model": "AttentiveFP",
+     "contact": "Kexin Huang",
+     "score": 0.886,
+     "std": 0.015
+    },
+    {
+     "rank": 12,
+     "model": "DeepMol (AutoML)",
+     "contact": "DeepMol team",
+     "score": 0.885,
+     "std": 0.014
+    },
+    {
+     "rank": 13,
+     "model": "RDKit2D + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.875,
+     "std": 0.019
+    },
+    {
+     "rank": 14,
+     "model": "Euclia ML model",
+     "contact": "Euclia",
+     "score": 0.873,
+     "std": 0.024
+    },
+    {
+     "rank": 15,
+     "model": "ContextPred",
+     "contact": "Kexin Huang",
+     "score": 0.861,
+     "std": 0.018
+    },
+    {
+     "rank": 16,
+     "model": "GCN",
+     "contact": "Kexin Huang",
+     "score": 0.859,
+     "std": 0.033
+    },
+    {
+     "rank": 17,
+     "model": "NeuralFP",
+     "contact": "Kexin Huang",
+     "score": 0.851,
+     "std": 0.026
+    },
+    {
+     "rank": 18,
+     "model": "Morgan + MLP (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.832,
+     "std": 0.021
+    },
+    {
+     "rank": 19,
+     "model": "CNN (DeepPurpose)",
+     "contact": "Kexin Huang",
+     "score": 0.792,
+     "std": 0.016
+    },
+    {
+     "rank": 20,
+     "model": "Basic ML",
+     "contact": "Nilavo Boral",
+     "score": 0.7,
+     "std": 0.0
+    }
+   ]
+  }
+ }
+}

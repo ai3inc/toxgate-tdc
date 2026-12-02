@@ -1,0 +1,37 @@
+{
+ "name": "half_life_obach",
+ "seed": 1,
+ "variant": "B",
+ "metric": "spearman",
+ "n_train": 464,
+ "n_valid": 67,
+ "n_test_rows": 135,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {
+  "none": 0.14565809648605407,
+  "log10": 0.21185180878147006
+ },
+ "stage1": {
+  "base": 0.21185180878147006,
+  "full": 0.3460552200527009,
+  "mord": 0.33819259640350163
+ },
+ "stage2": {
+  "d4_l23": 0.360822584266933,
+  "d4_l230": 0.3503856498290366,
+  "d6_l23": 0.4081180615476493,
+  "d6_l210": 0.3552548888402158,
+  "d6_l230": 0.38608675061182196
+ },
+ "selected": {
+  "transform": "log10",
+  "desc": "full",
+  "gin": false,
+  "hp": "d6_l23",
+  "valid_score": 0.4081180615476493
+ },
+ "test_score": 0.5643035402886837,
+ "n_test_scored": 135,
+ "seconds": 140
+}

@@ -1,0 +1,37 @@
+{
+ "name": "clearance_hepatocyte_az",
+ "seed": 3,
+ "variant": "B",
+ "metric": "spearman",
+ "n_train": 717,
+ "n_valid": 100,
+ "n_test_rows": 243,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {
+  "none": 0.34811406525932087,
+  "log10": 0.40690570092447864
+ },
+ "stage1": {
+  "base": 0.40690570092447864,
+  "full": 0.37686653015508526,
+  "mord": 0.34881937093153864
+ },
+ "stage2": {
+  "d4_l23": 0.35109633681689073,
+  "d4_l230": 0.35473999924408295,
+  "d6_l23": 0.36029568254891065,
+  "d6_l210": 0.3999971726590597,
+  "d6_l230": 0.3963535102318675
+ },
+ "selected": {
+  "transform": "log10",
+  "desc": "base",
+  "gin": false,
+  "hp": "d6_l210",
+  "valid_score": 0.3999971726590597
+ },
+ "test_score": 0.4095524976800017,
+ "n_test_scored": 243,
+ "seconds": 89
+}

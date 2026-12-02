@@ -1,0 +1,10 @@
+ToxGate TDC protocol v2
+Copyright 2026 AI3 Inc.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except for the third-party files below.
+
+paper/vendor/maplight.py: from https://github.com/maplightrx/MapLight-TDC, MIT licence, unchanged. Licence text: paper/vendor/LICENSE.MapLight-TDC
+paper/vendor/chemeleon_fingerprint.py: from https://github.com/JacksonBurns/chemeleon, MIT licence, unchanged. Licence text: paper/vendor/LICENSE.chemeleon
+ginfast.py and src/features.py: our code; ginfast.py reads the public DGL-LifeSci GIN checkpoints (not included).
+
+The benchmark data are the Therapeutics Data Commons ADMET group (https://tdcommons.ai); each dataset keeps the licence and terms of its source. Only the prediction files (molecule identifier and predicted value) and the split indices are included here.

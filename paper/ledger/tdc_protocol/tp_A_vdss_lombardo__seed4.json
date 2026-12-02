@@ -1,0 +1,40 @@
+{
+ "name": "vdss_lombardo",
+ "seed": 4,
+ "variant": "A",
+ "metric": "spearman",
+ "n_train": 778,
+ "n_valid": 112,
+ "n_test_rows": 226,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {
+  "none": 0.4964469703144288,
+  "log10": 0.7410052845783945
+ },
+ "stage1": {
+  "base+gin": 0.7410052845783945,
+  "base": 0.6963027932230776,
+  "full+gin": 0.7178822425677247,
+  "full": 0.7132745357122359,
+  "mord+gin": 0.730031130703388,
+  "mord": 0.7295841538405033
+ },
+ "stage2": {
+  "d4_l23": 0.738207281157558,
+  "d4_l230": 0.716417028562615,
+  "d6_l23": 0.7386045549257072,
+  "d6_l210": 0.7320132277831869,
+  "d6_l230": 0.7264129491805656
+ },
+ "selected": {
+  "transform": "log10",
+  "desc": "base",
+  "gin": true,
+  "hp": "d6_l23",
+  "valid_score": 0.7386045549257072
+ },
+ "test_score": 0.6923456233524166,
+ "n_test_scored": 226,
+ "seconds": 643
+}

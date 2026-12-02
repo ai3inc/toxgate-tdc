@@ -1,0 +1,34 @@
+{
+ "name": "cyp2c9_veith",
+ "seed": 4,
+ "variant": "B",
+ "metric": "pr-auc",
+ "n_train": 8461,
+ "n_valid": 1209,
+ "n_test_rows": 2419,
+ "n_removed_train": 2,
+ "n_removed_valid": 1,
+ "transform": {},
+ "stage1": {
+  "base": 0.7743989600715335,
+  "full": 0.7848786378023298,
+  "mord": 0.7866922227514141
+ },
+ "stage2": {
+  "d4_l23": 0.7900820201017786,
+  "d4_l230": 0.7831720220275601,
+  "d6_l23": 0.7798305398138645,
+  "d6_l210": 0.78111274315537,
+  "d6_l230": 0.7868972057164613
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": false,
+  "hp": "d4_l23",
+  "valid_score": 0.7900820201017786
+ },
+ "test_score": 0.7795951193575755,
+ "n_test_scored": 2419,
+ "seconds": 518
+}

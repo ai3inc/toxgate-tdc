@@ -1,0 +1,129 @@
+{
+ "categories": {
+  "ahead_of_both": [
+   "lipophilicity_astrazeneca",
+   "solubility_aqsoldb",
+   "ppbr_az",
+   "ld50_zhu"
+  ],
+  "clearly_behind_at_least_one": [
+   "pgp_broccatelli",
+   "bioavailability_ma",
+   "bbb_martins",
+   "cyp2c9_veith",
+   "cyp2d6_veith",
+   "cyp3a4_veith",
+   "clearance_hepatocyte_az",
+   "clearance_microsome_az",
+   "herg"
+  ],
+  "neither": [
+   "caco2_wang",
+   "hia_hou",
+   "vdss_lombardo",
+   "half_life_obach",
+   "ames",
+   "dili"
+  ]
+ },
+ "counts": {
+  "ahead_of_both": 4,
+  "clearly_behind_at_least_one": 9,
+  "neither": 6
+ },
+ "n_benchmarks": 19,
+ "reference_gnn_gain": {
+  "gain_per_benchmark": {
+   "caco2_wang": -0.01009612368545132,
+   "hia_hou": 0.0054320987654322694,
+   "pgp_broccatelli": 0.009010930418555163,
+   "bioavailability_ma": 0.004256734286664288,
+   "lipophilicity_astrazeneca": 0.018834578668983415,
+   "solubility_aqsoldb": -0.004440552694082278,
+   "bbb_martins": -0.008114446529080777,
+   "ppbr_az": 0.18558287397255135,
+   "vdss_lombardo": 0.011010382867650659,
+   "cyp2c9_veith": 0.07315155651880179,
+   "cyp2d6_veith": 0.06729969089542909,
+   "cyp3a4_veith": 0.033825388525372535,
+   "half_life_obach": 0.009148024234456598,
+   "clearance_hepatocyte_az": 0.017593029118495473,
+   "clearance_microsome_az": 0.01745677546915403,
+   "ld50_zhu": -0.014427869264034499,
+   "herg": 0.016318114874815826,
+   "ames": 0.002822064265993185,
+   "dili": 0.030521739130434877
+  },
+  "spearman_overlap_vs_gain": 0.19218957532484962,
+  "p": 0.43054902803741496,
+  "n": 19,
+  "overlap_pct": {
+   "caco2_wang": 26.0,
+   "hia_hou": 44.4,
+   "pgp_broccatelli": 36.7,
+   "bioavailability_ma": 69.5,
+   "lipophilicity_astrazeneca": 21.0,
+   "solubility_aqsoldb": 25.3,
+   "bbb_martins": 35.0,
+   "ppbr_az": 18.4,
+   "vdss_lombardo": 18.1,
+   "cyp2c9_veith": 87.6,
+   "cyp2d6_veith": 89.6,
+   "cyp3a4_veith": 89.6,
+   "half_life_obach": 67.9,
+   "clearance_hepatocyte_az": 30.0,
+   "clearance_microsome_az": 17.6,
+   "ld50_zhu": 25.0,
+   "herg": 22.7,
+   "ames": 20.0,
+   "dili": 59.4
+  }
+ },
+ "v1_gin_gain": {
+  "gain_per_benchmark": {
+   "caco2_wang": -0.0037825707183062884,
+   "hia_hou": 0.0010699588477367517,
+   "pgp_broccatelli": 0.021420954412156634,
+   "bioavailability_ma": 0.007116727635517184,
+   "lipophilicity_astrazeneca": 0.03607528527493997,
+   "solubility_aqsoldb": 0.011560520163938937,
+   "bbb_martins": 0.008036272670419065,
+   "ppbr_az": 0.164561992566985,
+   "vdss_lombardo": -0.0012923301861634817,
+   "cyp2c9_veith": 0.09051325529319498,
+   "cyp2d6_veith": 0.12434499621920025,
+   "cyp3a4_veith": 0.043640287580329895,
+   "half_life_obach": 0.04882975069425177,
+   "clearance_hepatocyte_az": 0.10204556044249935,
+   "clearance_microsome_az": 0.01925309701116429,
+   "ld50_zhu": -0.0018681472272796817,
+   "herg": 0.013667157584683398,
+   "ames": 0.0020051303138890475,
+   "dili": -0.011217391304347735
+  },
+  "spearman_overlap_vs_gain": 0.20710840080668724,
+  "p": 0.39490413179682093,
+  "n": 19,
+  "overlap_pct": {
+   "caco2_wang": 26.0,
+   "hia_hou": 44.4,
+   "pgp_broccatelli": 36.7,
+   "bioavailability_ma": 69.5,
+   "lipophilicity_astrazeneca": 21.0,
+   "solubility_aqsoldb": 25.3,
+   "bbb_martins": 35.0,
+   "ppbr_az": 18.4,
+   "vdss_lombardo": 18.1,
+   "cyp2c9_veith": 87.6,
+   "cyp2d6_veith": 89.6,
+   "cyp3a4_veith": 89.6,
+   "half_life_obach": 67.9,
+   "clearance_hepatocyte_az": 30.0,
+   "clearance_microsome_az": 17.6,
+   "ld50_zhu": 25.0,
+   "herg": 22.7,
+   "ames": 20.0,
+   "dili": 59.4
+  }
+ }
+}

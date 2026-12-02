@@ -1,0 +1,47 @@
+{
+ "elapsed_h": 0.98,
+ "total": 190,
+ "done": 190,
+ "slots": {
+  "tg-ref-0": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-ref-1": {
+   "state": "gone",
+   "batch": [],
+   "creates": 2
+  },
+  "tg-ref-2": {
+   "state": "gone",
+   "batch": [],
+   "creates": 3
+  },
+  "tg-ref-3": {
+   "state": "idle",
+   "batch": [],
+   "creates": 3
+  },
+  "tg-ref-4": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-ref-5": {
+   "state": "gone",
+   "batch": [],
+   "creates": 1
+  },
+  "tg-ref-6": {
+   "state": "gone",
+   "batch": [],
+   "creates": 3
+  },
+  "tg-ref-7": {
+   "state": "gone",
+   "batch": [],
+   "creates": 2
+  }
+ }
+}

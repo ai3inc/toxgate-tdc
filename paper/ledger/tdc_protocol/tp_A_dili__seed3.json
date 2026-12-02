@@ -1,0 +1,37 @@
+{
+ "name": "dili",
+ "seed": 3,
+ "variant": "A",
+ "metric": "roc-auc",
+ "n_train": 331,
+ "n_valid": 48,
+ "n_test_rows": 96,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.9118165784832452,
+  "base": 0.9171075837742504,
+  "full+gin": 0.9294532627865961,
+  "full": 0.8959435626102292,
+  "mord+gin": 0.9118165784832452,
+  "mord": 0.9153439153439153
+ },
+ "stage2": {
+  "d4_l23": 0.9365079365079365,
+  "d4_l230": 0.9206349206349207,
+  "d6_l23": 0.9382716049382717,
+  "d6_l210": 0.9365079365079365,
+  "d6_l230": 0.9435626102292769
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "full",
+  "gin": true,
+  "hp": "d6_l230",
+  "valid_score": 0.9435626102292769
+ },
+ "test_score": 0.9139130434782609,
+ "n_test_scored": 96,
+ "seconds": 607
+}

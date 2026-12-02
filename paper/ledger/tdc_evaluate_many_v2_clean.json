@@ -1,0 +1,85 @@
+{
+ "evaluate_many": {
+  "ames": [
+   0.875,
+   0.002
+  ],
+  "bbb_martins": [
+   0.909,
+   0.008
+  ],
+  "bioavailability_ma": [
+   0.696,
+   0.019
+  ],
+  "caco2_wang": [
+   0.281,
+   0.006
+  ],
+  "clearance_hepatocyte_az": [
+   0.446,
+   0.03
+  ],
+  "clearance_microsome_az": [
+   0.591,
+   0.006
+  ],
+  "cyp2c9_veith": [
+   0.796,
+   0.005
+  ],
+  "cyp2d6_veith": [
+   0.741,
+   0.007
+  ],
+  "cyp3a4_veith": [
+   0.887,
+   0.002
+  ],
+  "dili": [
+   0.928,
+   0.016
+  ],
+  "half_life_obach": [
+   0.546,
+   0.022
+  ],
+  "herg": [
+   0.847,
+   0.008
+  ],
+  "hia_hou": [
+   0.975,
+   0.008
+  ],
+  "ld50_zhu": [
+   0.607,
+   0.016
+  ],
+  "lipophilicity_astrazeneca": [
+   0.498,
+   0.012
+  ],
+  "pgp_broccatelli": [
+   0.922,
+   0.005
+  ],
+  "ppbr_az": [
+   7.116,
+   0.168
+  ],
+  "solubility_aqsoldb": [
+   0.739,
+   0.018
+  ],
+  "vdss_lombardo": [
+   0.716,
+   0.006
+  ]
+ },
+ "rows_filled_with_training_median": {
+  "solubility_aqsoldb": 2
+ },
+ "submit_dir": "results/tdc_submit_v2_clean",
+ "note": "TDC rounds to 3 decimals; std is the population sd"
+}

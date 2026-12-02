@@ -1,0 +1,125 @@
+{
+ "elapsed_h": 5.48,
+ "total": 285,
+ "done": 260,
+ "slots": {
+  "tg-v2-0": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-1": {
+   "state": "busy",
+   "batch": [
+    "v2:clearance_hepatocyte_az:5",
+    "v2:clearance_microsome_az:1",
+    "v2:clearance_microsome_az:2",
+    "v2:clearance_microsome_az:3",
+    "v2:clearance_microsome_az:4",
+    "v2:clearance_microsome_az:5",
+    "v2:vdss_lombardo:2",
+    "v2:vdss_lombardo:3",
+    "v2:vdss_lombardo:4",
+    "v2:vdss_lombardo:5",
+    "v2:half_life_obach:1",
+    "v2:half_life_obach:2",
+    "v2:half_life_obach:3",
+    "v2:half_life_obach:4",
+    "v2:half_life_obach:5",
+    "v2:herg:1",
+    "v2:herg:2",
+    "mg:ppbr_az:2"
+   ],
+   "creates": 0
+  },
+  "tg-v2-2": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-3": {
+   "state": "busy",
+   "batch": [
+    "v2:herg:3",
+    "v2:herg:4",
+    "v2:herg:5",
+    "v2:bioavailability_ma:1",
+    "v2:bioavailability_ma:2",
+    "v2:bioavailability_ma:3",
+    "v2:bioavailability_ma:4",
+    "v2:bioavailability_ma:5",
+    "v2:hia_hou:1",
+    "v2:hia_hou:2",
+    "v2:hia_hou:3",
+    "v2:hia_hou:4",
+    "v2:hia_hou:5",
+    "v2:dili:1",
+    "v2:dili:2",
+    "v2:dili:3",
+    "v2:dili:4",
+    "v2:dili:5",
+    "mg:cyp2d6_veith:1",
+    "mg:cyp2d6_veith:2",
+    "mg:lipophilicity_astrazeneca:1",
+    "mg:caco2_wang:1"
+   ],
+   "creates": 0
+  },
+  "tg-v2-4": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-5": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-6": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-7": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-8": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-9": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-v2-10": {
+   "state": "busy",
+   "batch": [
+    "v2:caco2_wang:1",
+    "v2:caco2_wang:2",
+    "v2:caco2_wang:3",
+    "v2:caco2_wang:4",
+    "v2:caco2_wang:5",
+    "v2:pgp_broccatelli:1",
+    "v2:pgp_broccatelli:2",
+    "v2:pgp_broccatelli:3",
+    "v2:pgp_broccatelli:4",
+    "v2:pgp_broccatelli:5",
+    "v2:clearance_hepatocyte_az:1",
+    "v2:clearance_hepatocyte_az:2",
+    "v2:clearance_hepatocyte_az:3",
+    "v2:clearance_hepatocyte_az:4",
+    "mg:bbb_martins:1"
+   ],
+   "creates": 0
+  },
+  "tg-v2-11": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  }
+ }
+}

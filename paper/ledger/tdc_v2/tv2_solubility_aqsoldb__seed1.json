@@ -1,0 +1,83 @@
+{
+ "name": "solubility_aqsoldb",
+ "seed": 1,
+ "protocol": "v2",
+ "metric": "mae",
+ "smoke": false,
+ "iterations": {
+  "screening": 800,
+  "grid": 2000
+ },
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 6975,
+ "n_valid": 997,
+ "n_test_rows": 1997,
+ "n_removed_train": 11,
+ "n_removed_valid": 2,
+ "transform": {},
+ "stage1": {
+  "base+none": 0.8834278224997492,
+  "base+gin": 0.8564377637038891,
+  "base+chem": 0.860020443786862,
+  "full+none": 0.8323899036365583,
+  "full+gin": 0.8321867213616723,
+  "full+chem": 0.8232282078183913,
+  "mord+none": 0.809455696404472,
+  "mord+gin": 0.8112736916162102,
+  "mord+chem": 0.8153407420566154,
+  "mapl+none": 0.8402030590942952,
+  "mapl+gin": 0.842322620070131,
+  "mapl+chem": 0.8359801849418615
+ },
+ "lanes": {
+  "clean": {
+   "selected_features": "mord+none",
+   "stage2": {
+    "d4_l23": 0.7971348013668847,
+    "d4_l230": 0.8187202428297402,
+    "d6_l23": 0.7949900197771741,
+    "d6_l210": 0.8052472507771891,
+    "d6_l230": 0.8091552411698382,
+    "d4_l23_mae": 0.7989314092458121,
+    "d4_l230_mae": 0.7938463864410341,
+    "d6_l23_mae": 0.8051335694366092,
+    "d6_l210_mae": 0.7935366033289498,
+    "d6_l230_mae": 0.7989620762942705
+   },
+   "selected_hp": "d6_l210_mae",
+   "valid_score": 0.7935366033289498,
+   "test_score": 0.7379607115019913,
+   "n_test_scored": 1997
+  },
+  "all": {
+   "selected_features": "mord+none",
+   "stage2": {
+    "d4_l23": 0.7971348013668847,
+    "d4_l230": 0.8187202428297402,
+    "d6_l23": 0.7949900197771741,
+    "d6_l210": 0.8052472507771891,
+    "d6_l230": 0.8091552411698382,
+    "d4_l23_mae": 0.7989314092458121,
+    "d4_l230_mae": 0.7938463864410341,
+    "d6_l23_mae": 0.8051335694366092,
+    "d6_l210_mae": 0.7935366033289498,
+    "d6_l230_mae": 0.7989620762942705
+   },
+   "selected_hp": "d6_l210_mae",
+   "valid_score": 0.7935366033289498,
+   "test_score": 0.7379607115019913,
+   "n_test_scored": 1997
+  }
+ },
+ "selected_transform": "none",
+ "seconds": 2335
+}

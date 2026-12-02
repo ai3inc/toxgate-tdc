@@ -1,0 +1,38 @@
+{
+ "name": "ppbr_az",
+ "seed": 1,
+ "variant": "B",
+ "metric": "mae",
+ "n_train": 1274,
+ "n_valid": 180,
+ "n_test_rows": 559,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {
+  "none": 10.556734336186244,
+  "log10": 11.577389350923246,
+  "logit": 9.509984638795439
+ },
+ "stage1": {
+  "base": 9.509984638795439,
+  "full": 9.969028486977967,
+  "mord": 9.466694752200238
+ },
+ "stage2": {
+  "d4_l23": 9.651868713569293,
+  "d4_l230": 9.841843226113026,
+  "d6_l23": 9.20468822342565,
+  "d6_l210": 9.484037892152179,
+  "d6_l230": 9.41075809315716
+ },
+ "selected": {
+  "transform": "logit",
+  "desc": "mord",
+  "gin": false,
+  "hp": "d6_l23",
+  "valid_score": 9.20468822342565
+ },
+ "test_score": 7.651438488905212,
+ "n_test_scored": 559,
+ "seconds": 520
+}

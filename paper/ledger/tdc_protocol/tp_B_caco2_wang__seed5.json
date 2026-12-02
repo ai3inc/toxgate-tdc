@@ -1,0 +1,34 @@
+{
+ "name": "caco2_wang",
+ "seed": 5,
+ "variant": "B",
+ "metric": "mae",
+ "n_train": 635,
+ "n_valid": 90,
+ "n_test_rows": 182,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base": 0.37795522319010866,
+  "full": 0.36646246470832744,
+  "mord": 0.3732775092688256
+ },
+ "stage2": {
+  "d4_l23": 0.3820580519143298,
+  "d4_l230": 0.36863304873145,
+  "d6_l23": 0.3688378250266345,
+  "d6_l210": 0.37414500288849156,
+  "d6_l230": 0.3561826955439881
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "full",
+  "gin": false,
+  "hp": "d6_l230",
+  "valid_score": 0.3561826955439881
+ },
+ "test_score": 0.30366548193281,
+ "n_test_scored": 182,
+ "seconds": 100
+}

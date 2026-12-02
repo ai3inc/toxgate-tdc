@@ -1,0 +1,34 @@
+{
+ "name": "solubility_aqsoldb",
+ "seed": 4,
+ "variant": "B",
+ "metric": "mae",
+ "n_train": 6976,
+ "n_valid": 996,
+ "n_test_rows": 1997,
+ "n_removed_train": 10,
+ "n_removed_valid": 3,
+ "transform": {},
+ "stage1": {
+  "base": 0.8285532794956284,
+  "full": 0.7638992068066476,
+  "mord": 0.7536912767364139
+ },
+ "stage2": {
+  "d4_l23": 0.7506663665751756,
+  "d4_l230": 0.7578901124305447,
+  "d6_l23": 0.7437325068274084,
+  "d6_l210": 0.7375208260598947,
+  "d6_l230": 0.7526551016560958
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": false,
+  "hp": "d6_l210",
+  "valid_score": 0.7375208260598947
+ },
+ "test_score": 0.7248551690220403,
+ "n_test_scored": 1995,
+ "seconds": 531
+}

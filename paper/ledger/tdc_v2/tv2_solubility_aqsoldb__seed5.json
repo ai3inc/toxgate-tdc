@@ -1,0 +1,83 @@
+{
+ "name": "solubility_aqsoldb",
+ "seed": 5,
+ "protocol": "v2",
+ "metric": "mae",
+ "smoke": false,
+ "iterations": {
+  "screening": 800,
+  "grid": 2000
+ },
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 5033,
+ "n_valid": 2939,
+ "n_test_rows": 1997,
+ "n_removed_train": 12,
+ "n_removed_valid": 1,
+ "transform": {},
+ "stage1": {
+  "base+none": 1.103928940566324,
+  "base+gin": 1.0400917673304233,
+  "base+chem": 1.0303943764927257,
+  "full+none": 1.0400626507033488,
+  "full+gin": 1.0256250830920157,
+  "full+chem": 1.0156336036171785,
+  "mord+none": 1.044299822421876,
+  "mord+gin": 1.0264194068720773,
+  "mord+chem": 1.0562164903639533,
+  "mapl+none": 1.0637331941613302,
+  "mapl+gin": 1.053291788980579,
+  "mapl+chem": 1.0497756004172454
+ },
+ "lanes": {
+  "clean": {
+   "selected_features": "full+chem",
+   "stage2": {
+    "d4_l23": 1.0425855549829364,
+    "d4_l230": 1.0323735793858984,
+    "d6_l23": 1.0302254619843194,
+    "d6_l210": 1.0166305715312507,
+    "d6_l230": 1.0225164503728021,
+    "d4_l23_mae": 1.0150687317421787,
+    "d4_l230_mae": 1.0203662687749488,
+    "d6_l23_mae": 1.0087325918064218,
+    "d6_l210_mae": 1.0185225147462054,
+    "d6_l230_mae": 1.009452459910661
+   },
+   "selected_hp": "d6_l23_mae",
+   "valid_score": 1.0087325918064218,
+   "test_score": 0.7713650521782804,
+   "n_test_scored": 1997
+  },
+  "all": {
+   "selected_features": "full+chem",
+   "stage2": {
+    "d4_l23": 1.0425855549829364,
+    "d4_l230": 1.0323735793858984,
+    "d6_l23": 1.0302254619843194,
+    "d6_l210": 1.0166305715312507,
+    "d6_l230": 1.0225164503728021,
+    "d4_l23_mae": 1.0150687317421787,
+    "d4_l230_mae": 1.0203662687749488,
+    "d6_l23_mae": 1.0087325918064218,
+    "d6_l210_mae": 1.0185225147462054,
+    "d6_l230_mae": 1.009452459910661
+   },
+   "selected_hp": "d6_l23_mae",
+   "valid_score": 1.0087325918064218,
+   "test_score": 0.7713650521782804,
+   "n_test_scored": 1997
+  }
+ },
+ "selected_transform": "none",
+ "seconds": 2425
+}

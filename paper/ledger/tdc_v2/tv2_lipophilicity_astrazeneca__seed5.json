@@ -1,0 +1,83 @@
+{
+ "name": "lipophilicity_astrazeneca",
+ "seed": 5,
+ "protocol": "v2",
+ "metric": "mae",
+ "smoke": false,
+ "iterations": {
+  "screening": 800,
+  "grid": 2000
+ },
+ "versions": {
+  "rdkit": "2026.9.2",
+  "catboost": "1.2.10",
+  "torch": "2.15.0+cpu",
+  "chemprop": "2.3.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "mordredcommunity": "2.0.7"
+ },
+ "n_train": 2940,
+ "n_valid": 420,
+ "n_test_rows": 840,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+none": 0.6278333103854006,
+  "base+gin": 0.5531922994881235,
+  "base+chem": 0.5464611677436256,
+  "full+none": 0.5337757247372319,
+  "full+gin": 0.523791683974263,
+  "full+chem": 0.49953700202999646,
+  "mord+none": 0.502695782989766,
+  "mord+gin": 0.4978668135811329,
+  "mord+chem": 0.5162286058326726,
+  "mapl+none": 0.5194937636703245,
+  "mapl+gin": 0.5124359035767946,
+  "mapl+chem": 0.48774306354505026
+ },
+ "lanes": {
+  "clean": {
+   "selected_features": "mapl+chem",
+   "stage2": {
+    "d4_l23": 0.4744949574367779,
+    "d4_l230": 0.4904577769486615,
+    "d6_l23": 0.48675907149367026,
+    "d6_l210": 0.4919509634395589,
+    "d6_l230": 0.4814487280627758,
+    "d4_l23_mae": 0.5070529142244894,
+    "d4_l230_mae": 0.5122755105589288,
+    "d6_l23_mae": 0.5279090273977574,
+    "d6_l210_mae": 0.5181564972057269,
+    "d6_l230_mae": 0.5257265412541684
+   },
+   "selected_hp": "d4_l23",
+   "valid_score": 0.4744949574367779,
+   "test_score": 0.5016590024314933,
+   "n_test_scored": 840
+  },
+  "all": {
+   "selected_features": "mapl+chem",
+   "stage2": {
+    "d4_l23": 0.4744949574367779,
+    "d4_l230": 0.4904577769486615,
+    "d6_l23": 0.48675907149367026,
+    "d6_l210": 0.4919509634395589,
+    "d6_l230": 0.4814487280627758,
+    "d4_l23_mae": 0.5070529142244894,
+    "d4_l230_mae": 0.5122755105589288,
+    "d6_l23_mae": 0.5279090273977574,
+    "d6_l210_mae": 0.5181564972057269,
+    "d6_l230_mae": 0.5257265412541684
+   },
+   "selected_hp": "d4_l23",
+   "valid_score": 0.4744949574367779,
+   "test_score": 0.5016590024314933,
+   "n_test_scored": 840
+  }
+ },
+ "selected_transform": "none",
+ "seconds": 1857
+}

@@ -1,0 +1,90 @@
+{
+ "elapsed_h": 4.74,
+ "total": 190,
+ "done": 190,
+ "slots": {
+  "tg-tp-0": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-tp-1": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-tp-2": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-tp-3": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-tp-4": {
+   "state": "busy",
+   "batch": [
+    "A:pgp_broccatelli:5",
+    "A:clearance_hepatocyte_az:1",
+    "A:clearance_hepatocyte_az:2",
+    "A:clearance_hepatocyte_az:3",
+    "A:clearance_hepatocyte_az:4",
+    "A:clearance_hepatocyte_az:5",
+    "A:clearance_microsome_az:1",
+    "A:clearance_microsome_az:2",
+    "A:clearance_microsome_az:3",
+    "A:clearance_microsome_az:4",
+    "A:clearance_microsome_az:5",
+    "A:vdss_lombardo:2",
+    "A:vdss_lombardo:3",
+    "A:vdss_lombardo:4",
+    "A:vdss_lombardo:5",
+    "A:half_life_obach:1",
+    "A:half_life_obach:2",
+    "A:half_life_obach:3",
+    "A:half_life_obach:4",
+    "A:half_life_obach:5",
+    "A:herg:1",
+    "A:herg:2",
+    "A:herg:3",
+    "A:herg:4",
+    "A:herg:5",
+    "A:bioavailability_ma:1",
+    "A:bioavailability_ma:2",
+    "A:bioavailability_ma:3",
+    "A:bioavailability_ma:4",
+    "A:bioavailability_ma:5",
+    "A:hia_hou:1",
+    "A:hia_hou:2",
+    "A:hia_hou:3",
+    "A:hia_hou:4",
+    "A:hia_hou:5",
+    "A:dili:2",
+    "A:dili:3",
+    "A:dili:4",
+    "A:dili:5",
+    "B:cyp2d6_veith:1",
+    "B:lipophilicity_astrazeneca:1",
+    "B:clearance_hepatocyte_az:1"
+   ],
+   "creates": 0
+  },
+  "tg-tp-5": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-tp-6": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  },
+  "tg-tp-7": {
+   "state": "gone",
+   "batch": [],
+   "creates": 0
+  }
+ }
+}

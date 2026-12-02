@@ -1,0 +1,37 @@
+{
+ "name": "bbb_martins",
+ "seed": 5,
+ "variant": "A",
+ "metric": "roc-auc",
+ "n_train": 1382,
+ "n_valid": 198,
+ "n_test_rows": 406,
+ "n_removed_train": 0,
+ "n_removed_valid": 1,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.9539738430583501,
+  "base": 0.955105633802817,
+  "full+gin": 0.9440392354124749,
+  "full": 0.9478118712273642,
+  "mord+gin": 0.9586267605633804,
+  "mord": 0.9383802816901408
+ },
+ "stage2": {
+  "d4_l23": 0.9556086519114687,
+  "d4_l230": 0.9479376257545271,
+  "d6_l23": 0.9527162977867203,
+  "d6_l210": 0.9449195171026157,
+  "d6_l230": 0.9445422535211266
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "mord",
+  "gin": true,
+  "hp": "d4_l23",
+  "valid_score": 0.9556086519114687
+ },
+ "test_score": 0.9180347091932458,
+ "n_test_scored": 406,
+ "seconds": 886
+}

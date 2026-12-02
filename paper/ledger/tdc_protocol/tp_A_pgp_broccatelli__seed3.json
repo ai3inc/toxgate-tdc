@@ -1,0 +1,37 @@
+{
+ "name": "pgp_broccatelli",
+ "seed": 3,
+ "variant": "A",
+ "metric": "roc-auc",
+ "n_train": 845,
+ "n_valid": 122,
+ "n_test_rows": 245,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {},
+ "stage1": {
+  "base+gin": 0.9198728139904612,
+  "base": 0.920826709062003,
+  "full+gin": 0.9271860095389507,
+  "full": 0.8845786963434022,
+  "mord+gin": 0.9046104928457869,
+  "mord": 0.8925278219395866
+ },
+ "stage2": {
+  "d4_l23": 0.9310015898251193,
+  "d4_l230": 0.9344992050874404,
+  "d6_l23": 0.9217806041335453,
+  "d6_l210": 0.9227344992050875,
+  "d6_l230": 0.9195548489666137
+ },
+ "selected": {
+  "transform": "none",
+  "desc": "full",
+  "gin": true,
+  "hp": "d4_l230",
+  "valid_score": 0.9344992050874404
+ },
+ "test_score": 0.9289522793921622,
+ "n_test_scored": 245,
+ "seconds": 547
+}

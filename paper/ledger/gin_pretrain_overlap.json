@@ -1,0 +1,280 @@
+{
+ "sets": {
+  "chembl_filtered": {
+   "rows": 456309,
+   "unique_canonical": 456238,
+   "unique_parents": 445181
+  },
+  "zinc_2m": {
+   "rows": 2000000,
+   "unique_canonical": 1999869,
+   "unique_parents": 1870648
+  }
+ },
+ "benchmarks": {
+  "ames": {
+   "test_in_chembl_filtered_canonical": 290,
+   "test_in_chembl_filtered_parent": 424,
+   "test_in_zinc_2m_canonical": 67,
+   "test_in_zinc_2m_parent": 196,
+   "test_unique": 1453,
+   "train_val_in_chembl_filtered_canonical": 1671,
+   "train_val_in_chembl_filtered_parent": 2064,
+   "train_val_in_zinc_2m_canonical": 396,
+   "train_val_in_zinc_2m_parent": 736,
+   "train_val_unique": 5802
+  },
+  "bbb_martins": {
+   "test_in_chembl_filtered_canonical": 138,
+   "test_in_chembl_filtered_parent": 175,
+   "test_in_zinc_2m_canonical": 28,
+   "test_in_zinc_2m_parent": 63,
+   "test_unique": 394,
+   "train_val_in_chembl_filtered_canonical": 543,
+   "train_val_in_chembl_filtered_parent": 734,
+   "train_val_in_zinc_2m_canonical": 84,
+   "train_val_in_zinc_2m_parent": 331,
+   "train_val_unique": 1581
+  },
+  "bioavailability_ma": {
+   "test_in_chembl_filtered_canonical": 89,
+   "test_in_chembl_filtered_parent": 112,
+   "test_in_zinc_2m_canonical": 11,
+   "test_in_zinc_2m_parent": 46,
+   "test_unique": 128,
+   "train_val_in_chembl_filtered_canonical": 399,
+   "train_val_in_chembl_filtered_parent": 460,
+   "train_val_in_zinc_2m_canonical": 51,
+   "train_val_in_zinc_2m_parent": 165,
+   "train_val_unique": 512
+  },
+  "caco2_wang": {
+   "test_in_chembl_filtered_canonical": 47,
+   "test_in_chembl_filtered_parent": 63,
+   "test_in_zinc_2m_canonical": 6,
+   "test_in_zinc_2m_parent": 30,
+   "test_unique": 181,
+   "train_val_in_chembl_filtered_canonical": 183,
+   "train_val_in_chembl_filtered_parent": 250,
+   "train_val_in_zinc_2m_canonical": 32,
+   "train_val_in_zinc_2m_parent": 122,
+   "train_val_unique": 725
+  },
+  "clearance_hepatocyte_az": {
+   "test_in_chembl_filtered_canonical": 61,
+   "test_in_chembl_filtered_parent": 68,
+   "test_in_zinc_2m_canonical": 8,
+   "test_in_zinc_2m_parent": 16,
+   "test_unique": 203,
+   "train_val_in_chembl_filtered_canonical": 215,
+   "train_val_in_chembl_filtered_parent": 243,
+   "train_val_in_zinc_2m_canonical": 39,
+   "train_val_in_zinc_2m_parent": 76,
+   "train_val_unique": 817
+  },
+  "clearance_microsome_az": {
+   "test_in_chembl_filtered_canonical": 39,
+   "test_in_chembl_filtered_parent": 42,
+   "test_in_zinc_2m_canonical": 9,
+   "test_in_zinc_2m_parent": 15,
+   "test_unique": 221,
+   "train_val_in_chembl_filtered_canonical": 180,
+   "train_val_in_chembl_filtered_parent": 198,
+   "train_val_in_zinc_2m_canonical": 27,
+   "train_val_in_zinc_2m_parent": 51,
+   "train_val_unique": 881
+  },
+  "cyp2c9_substrate_carbonmangels": {
+   "test_in_chembl_filtered_canonical": 81,
+   "test_in_chembl_filtered_parent": 112,
+   "test_in_zinc_2m_canonical": 15,
+   "test_in_zinc_2m_parent": 37,
+   "test_unique": 135,
+   "train_val_in_chembl_filtered_canonical": 329,
+   "train_val_in_chembl_filtered_parent": 450,
+   "train_val_in_zinc_2m_canonical": 74,
+   "train_val_in_zinc_2m_parent": 160,
+   "train_val_unique": 531
+  },
+  "cyp2c9_veith": {
+   "test_in_chembl_filtered_canonical": 2118,
+   "test_in_chembl_filtered_parent": 2212,
+   "test_in_zinc_2m_canonical": 149,
+   "test_in_zinc_2m_parent": 323,
+   "test_unique": 2419,
+   "train_val_in_chembl_filtered_canonical": 8660,
+   "train_val_in_chembl_filtered_parent": 8987,
+   "train_val_in_zinc_2m_canonical": 638,
+   "train_val_in_zinc_2m_parent": 1394,
+   "train_val_unique": 9673
+  },
+  "cyp2d6_substrate_carbonmangels": {
+   "test_in_chembl_filtered_canonical": 92,
+   "test_in_chembl_filtered_parent": 124,
+   "test_in_zinc_2m_canonical": 18,
+   "test_in_zinc_2m_parent": 44,
+   "test_unique": 134,
+   "train_val_in_chembl_filtered_canonical": 316,
+   "train_val_in_chembl_filtered_parent": 435,
+   "train_val_in_zinc_2m_canonical": 72,
+   "train_val_in_zinc_2m_parent": 152,
+   "train_val_unique": 530
+  },
+  "cyp2d6_veith": {
+   "test_in_chembl_filtered_canonical": 2353,
+   "test_in_chembl_filtered_parent": 2449,
+   "test_in_zinc_2m_canonical": 193,
+   "test_in_zinc_2m_parent": 385,
+   "test_unique": 2626,
+   "train_val_in_chembl_filtered_canonical": 9327,
+   "train_val_in_chembl_filtered_parent": 9666,
+   "train_val_in_zinc_2m_canonical": 704,
+   "train_val_in_zinc_2m_parent": 1506,
+   "train_val_unique": 10504
+  },
+  "cyp3a4_substrate_carbonmangels": {
+   "test_in_chembl_filtered_canonical": 80,
+   "test_in_chembl_filtered_parent": 114,
+   "test_in_zinc_2m_canonical": 18,
+   "test_in_zinc_2m_parent": 47,
+   "test_unique": 134,
+   "train_val_in_chembl_filtered_canonical": 328,
+   "train_val_in_chembl_filtered_parent": 448,
+   "train_val_in_zinc_2m_canonical": 71,
+   "train_val_in_zinc_2m_parent": 151,
+   "train_val_unique": 533
+  },
+  "cyp3a4_veith": {
+   "test_in_chembl_filtered_canonical": 2210,
+   "test_in_chembl_filtered_parent": 2283,
+   "test_in_zinc_2m_canonical": 157,
+   "test_in_zinc_2m_parent": 342,
+   "test_unique": 2467,
+   "train_val_in_chembl_filtered_canonical": 8796,
+   "train_val_in_chembl_filtered_parent": 9099,
+   "train_val_in_zinc_2m_canonical": 687,
+   "train_val_in_zinc_2m_parent": 1446,
+   "train_val_unique": 9861
+  },
+  "dili": {
+   "test_in_chembl_filtered_canonical": 57,
+   "test_in_chembl_filtered_parent": 82,
+   "test_in_zinc_2m_canonical": 7,
+   "test_in_zinc_2m_parent": 32,
+   "test_unique": 96,
+   "train_val_in_chembl_filtered_canonical": 234,
+   "train_val_in_chembl_filtered_parent": 324,
+   "train_val_in_zinc_2m_canonical": 21,
+   "train_val_in_zinc_2m_parent": 115,
+   "train_val_unique": 379
+  },
+  "half_life_obach": {
+   "test_in_chembl_filtered_canonical": 91,
+   "test_in_chembl_filtered_parent": 113,
+   "test_in_zinc_2m_canonical": 11,
+   "test_in_zinc_2m_parent": 41,
+   "test_unique": 134,
+   "train_val_in_chembl_filtered_canonical": 347,
+   "train_val_in_chembl_filtered_parent": 434,
+   "train_val_in_zinc_2m_canonical": 61,
+   "train_val_in_zinc_2m_parent": 167,
+   "train_val_unique": 531
+  },
+  "herg": {
+   "test_in_chembl_filtered_canonical": 29,
+   "test_in_chembl_filtered_parent": 66,
+   "test_in_zinc_2m_canonical": 4,
+   "test_in_zinc_2m_parent": 21,
+   "test_unique": 128,
+   "train_val_in_chembl_filtered_canonical": 113,
+   "train_val_in_chembl_filtered_parent": 304,
+   "train_val_in_zinc_2m_canonical": 23,
+   "train_val_in_zinc_2m_parent": 111,
+   "train_val_unique": 520
+  },
+  "hia_hou": {
+   "test_in_chembl_filtered_canonical": 52,
+   "test_in_chembl_filtered_parent": 82,
+   "test_in_zinc_2m_canonical": 16,
+   "test_in_zinc_2m_parent": 35,
+   "test_unique": 117,
+   "train_val_in_chembl_filtered_canonical": 197,
+   "train_val_in_chembl_filtered_parent": 346,
+   "train_val_in_zinc_2m_canonical": 35,
+   "train_val_in_zinc_2m_parent": 110,
+   "train_val_unique": 461
+  },
+  "ld50_zhu": {
+   "test_in_chembl_filtered_canonical": 366,
+   "test_in_chembl_filtered_parent": 435,
+   "test_in_zinc_2m_canonical": 61,
+   "test_in_zinc_2m_parent": 181,
+   "test_unique": 1466,
+   "train_val_in_chembl_filtered_canonical": 1719,
+   "train_val_in_chembl_filtered_parent": 1935,
+   "train_val_in_zinc_2m_canonical": 324,
+   "train_val_in_zinc_2m_parent": 711,
+   "train_val_unique": 5876
+  },
+  "lipophilicity_astrazeneca": {
+   "test_in_chembl_filtered_canonical": 176,
+   "test_in_chembl_filtered_parent": 194,
+   "test_in_zinc_2m_canonical": 32,
+   "test_in_zinc_2m_parent": 57,
+   "test_unique": 840,
+   "train_val_in_chembl_filtered_canonical": 796,
+   "train_val_in_chembl_filtered_parent": 872,
+   "train_val_in_zinc_2m_canonical": 133,
+   "train_val_in_zinc_2m_parent": 236,
+   "train_val_unique": 3360
+  },
+  "pgp_broccatelli": {
+   "test_in_chembl_filtered_canonical": 90,
+   "test_in_chembl_filtered_parent": 152,
+   "test_in_zinc_2m_canonical": 19,
+   "test_in_zinc_2m_parent": 36,
+   "test_unique": 245,
+   "train_val_in_chembl_filtered_canonical": 310,
+   "train_val_in_chembl_filtered_parent": 541,
+   "train_val_in_zinc_2m_canonical": 73,
+   "train_val_in_zinc_2m_parent": 173,
+   "train_val_unique": 967
+  },
+  "ppbr_az": {
+   "test_in_chembl_filtered_canonical": 63,
+   "test_in_chembl_filtered_parent": 69,
+   "test_in_zinc_2m_canonical": 13,
+   "test_in_zinc_2m_parent": 23,
+   "test_unique": 343,
+   "train_val_in_chembl_filtered_canonical": 350,
+   "train_val_in_chembl_filtered_parent": 386,
+   "train_val_in_zinc_2m_canonical": 67,
+   "train_val_in_zinc_2m_parent": 122,
+   "train_val_unique": 1454
+  },
+  "solubility_aqsoldb": {
+   "test_in_chembl_filtered_canonical": 505,
+   "test_in_chembl_filtered_parent": 631,
+   "test_in_zinc_2m_canonical": 111,
+   "test_in_zinc_2m_parent": 323,
+   "test_unique": 1997,
+   "train_val_in_chembl_filtered_canonical": 2099,
+   "train_val_in_chembl_filtered_parent": 2738,
+   "train_val_in_zinc_2m_canonical": 537,
+   "train_val_in_zinc_2m_parent": 1152,
+   "train_val_unique": 7985
+  },
+  "vdss_lombardo": {
+   "test_in_chembl_filtered_canonical": 40,
+   "test_in_chembl_filtered_parent": 141,
+   "test_in_zinc_2m_canonical": 7,
+   "test_in_zinc_2m_parent": 70,
+   "test_unique": 221,
+   "train_val_in_chembl_filtered_canonical": 141,
+   "train_val_in_chembl_filtered_parent": 580,
+   "train_val_in_zinc_2m_canonical": 17,
+   "train_val_in_zinc_2m_parent": 256,
+   "train_val_unique": 890
+  }
+ }
+}

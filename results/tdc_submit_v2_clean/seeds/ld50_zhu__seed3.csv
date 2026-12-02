@@ -1,0 +1,1479 @@
+Drug_ID,Y_pred
+"1,3,4-Thiadiazole, 2-amino-",2.475631198022961
+Not Available,2.6582048279230297
+"Phosphorodithioic acid, O,O-dimethyl S-((5-methoxy-1,3,4-thiadiazol-2-yl)methyl) ester",3.37576743346943
+"Phosphorodithioic acid, O,O-diethyl S-((5-methoxy-1,3,4-thiadiazol-2-yl)methyl) ester",3.9193362126605775
+"Phosphorothioic acid, O,O-diethyl S-((5-methoxy-1,3,4-thiadiazol-2-yl)methyl) ester",4.2385537669991775
+"Phosphorodithioic acid, O,O-dimethyl S-((5-ethoxy-1,3,4-thiadiazol-2-yl)methyl) ester",3.3053812872329034
+"Phosphorodithioic acid, O,O-diethyl S-((5-ethoxy-1,3,4-thiadiazol-2-yl)methyl) ester",3.8167938526194973
+"Phosphorothioic acid, O,O-diethyl S-((5-ethoxy-1,3,4-thiadiazol-2-yl)methyl) ester",4.141559289037566
+"Phosphorodithioic acid, O,O-dimethyl S-((5-(2-methoxyethoxy)-1,3,4-thiadiazol-2-yl)methyl) ester",3.2039106465678215
+"Phosphorodithioic acid, O,O-diethyl S-((5-(2-methoxyethoxy)-1,3,4-thiadiazol-2-yl)methyl) ester",3.682359462632012
+"Phosphorothioic acid, O,O-diethyl S-((5-(2-methoxyethyl)-1,3,4-thiadiazol-2-yl)methyl) ester",3.9082946594417343
+"Phosphorodithioic acid, O,O-dimethyl S-((5-(methylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",3.6105938424670327
+"Phosphorodithioic acid, O,O-diethyl S-((5-(methylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",4.136613020258701
+"Phosphorothioic acid, O,O-diethyl S-((5-(methylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",4.2460711094813535
+"Phosphorodithioic acid, O,O-dimethyl S-((5-(ethylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",3.533075167372073
+"Phosphorodithioic acid, O,O-diethyl S-((5-(ethylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",4.05510117018024
+"Urea, 1,3-dimethyl-1-(5-ethylsulfonyl-1,3,4-thiadiazol-2-yl)-",2.917283697755215
+"Phosphorothioic acid, O,O-dimethyl S-((5-(ethylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",3.7672116411783434
+"Phosphorothioic acid, O,O-diethyl S-((5-(ethylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",4.267179647265427
+"Phosphorodithioic acid, O,O-dimethyl S-((5-(1-methylethyl)thio)-1,3,4-thiadiazol-2-yl)methyl) ester",3.1758676910828596
+"Phosphorodithioic acid, O,O-diethyl S-((5-((1-methylethyl)thio)-1,3,4-thiadiazol-2-yl)methyl)ester",3.7574197310495014
+"Phosphorothioic acid, O,O-diethyl S-((5-((1-methylethyl)thio)-1,3,4-thiadiazol-2-yl)methyl) ester",4.032485420704787
+"Phosphorodithioic acid, O,O-dimethyl S-((5-(2-propenylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",3.4849391346383514
+"Phosphorodithioic acid, O,O-diethyl S-((5-(2-propenylthio)-1,3,4-thiadiazol-2-yl)methyl) ester",3.9293872266989722
+"Urea, 1-(5-(t-butyl)-1,3,4-thiadiazol-2-yl)-1,3-dimethyl-",2.741317583274461
+"1,3,4-Thiadiazole, 2-(N,N'-dimethylureido)-5-trifluoromethyl-",2.9120847685082683
+"2,7:3,6-Dimethanonaphth(2,3-b)oxirene, 3,4,5,6,9,9-hexachloro-1a,2,2a,3,6,6a,7,7a-octahydro-, (1aalpha,2beta,2abeta,3alpha,6alpha,6abeta,7beta,7aalpha)-",4.374246761148045
+"2,7:3,6-Dimethanonaphth(2,3-b)oxirene, 3,4,5,6,9,9-hexachloro-1a,2,2a,3,6,6a,7,7a-octahydro-, (1aalpha,2beta,2aalpha,3beta,6beta,6aalpha,7beta,7aalpha)-",4.374246761148045
+"1,4:5,8-Dimethanonaphthalen-9-ol, 1,2,3,4,10,10-hexachloro-6,7-epoxy-1,4,4a,5,6,7,8,8a-octahydro-",4.2664761207838815
+"2,7:3,6-Dimethanonaphth(2,3-b)oxiren-8-ol, 3,4,5,6,9,9-hexachloro-1a,2,2a,3,6,6a,7,7a-octahydro-, stereoisomer",4.2664761207838815
+"2,6-Epoxy-2H-naphthaceno(1,2-b)oxocin-9,16-dione, 4-(dimethylamino)-3,4,5,6,11,12,13,14-octahydro-3,5,8,10,13-pentahydroxy-11-methoxy-6,13-dimethyl-, (2R-(2alpha,3beta,4alpha,5beta,6alpha,11alpha,13alpha))-",3.239160240199383
+"Thioxanthene-delta(sup 9),gamma-propylamine, 2-chloro-N,N-dimethyl-, (Z)-",2.76319579782732
+"2H-1,3,5-Thiadiazine-2-thione, tetrahydro-5-(2-hydroxyethyl)-3-methyl-",2.6411787531877025
+"2H-1,3,5-Thiadiazine-3(4H)-acetic acid, dihydro-5-methyl-6-thioxo-",2.5093909550322477
+"2H-1,3,5-Thiadiazine-2-thione, tetrahydro-3,5-dimethyl-",2.747698423890415
+"2,4-Pyrimidinediamine, 5-((3,5-diethoxy-4-(1H-pyrrol-1-yl)phenyl)methyl)-",2.5173649430066423
+"m-Xylene-alpha,alpha'-dioxirane",2.389243042191641
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxamide, 1,6,7,8-tetrahydro-1,6-dimethyl-4-oxo-",2.2161893612624404
+"4H-(1,2,4)Triazolo(4,3-a)(1,4)benzodiazepine, 8-chloro-1-methyl-6-phenyl-",2.3656515092370647
+"4H-(1,2,4)Triazolo(4,3-a)(1,4)benzodiazepine, 8-chloro-6-phenyl-",2.3863622311309585
+"9H-Purin-6-amine, N-cyclopropyl-9-(cyclopropylmethyl)-",3.1422862046957487
+"Formamide, N-cyclopropyl-N-(9-(cyclopropylmethyl)-9H-purin-6-yl)-",2.705750106575251
+"Methanimidamide, N,N''-(6-(diethylamino)-1,3,5-triazine-2,4-diyl)bis(N,N'-bis(2,2,6,6-tetramethyl-4-piperidinyl)-",2.6701771012108617
+"Azirino(2',3':3,4)pyrrolo(1,2-a)indole-4,7-dione, 6-amino-8-(((aminocarbonyl)oxy)methyl)-1,1a,2,8,8a,8b- hexahydro-8a-methoxy-1,5-dimethyl-,(1aR-(1aalpha,8beta,8aalpha,8balpha))- (9CI)",3.8913224052567963
+"Azirino(2',3':3,4)pyrrolo(1,2-a)indole-4,7-dione, 6-amino-8-(((aminocarbonyl)oxy)methyl)-1,1a,2,8,8a,8b-hexahydro-8a-methoxy-5-methyl-, (1aS,8S,8aR,8bS)-",4.07302412873621
+"Sulfurous acid, 1-((p-tert-butylphenoxy)methyl)propyl o-tolyl ester",2.289484673962437
+"Pyridinium, 1-((2-carboxy-8-oxo-7-((2-thienylacetyl)amino)-5-thia-1-azabicyclo(4.2.0)-oct-2-en-3-yl)methyl)-, hydroxide, inner salt, (6R-trans)-",2.6875550840644213
+"Dibenzo(b,e)(1,4)dioxin, 2,3,7,8-tetrachloro-",2.584007333738064
+"Dibenzo-p-dioxin, 1,2,3,4,6,7,8,9-octachloro-",3.086120967561601
+"Dibenzo-p-dioxin, 1,2,3,4-tetrachloro-",2.625365077239066
+"Dibenzo(b,e)(1,4)dioxin, 2,3,7,8-tetrabromo-",2.7744122632014028
+"Dibenzo-p-dioxin, 1,2,3,4,6,7,8-heptachloro-",2.8594987077082203
+"Dibenzo-p-dioxin, 1,2,3,7,8-pentachloro-",2.73170903347535
+"Dibenzo(b,e)(1,4)dioxin",2.2090057400399905
+"Dibenzo(b,e)(1,4)dioxin, 1,2,3,4,7,8-hexachloro-",2.716692299095926
+"1,4-Benzenediamine, N-cyclohexyl-N'-phenyl-",2.3613071976944124
+"5H-(1)Benzopyrano(4,3-c)pyridine, 1,2,3,4-tetrahydro-5,5-dimethyl-8-(1,2-dimethylheptyl)-10-hydroxy-2-(2-propynyl)-",3.0198293198986272
+"1,3-Cyclopentadiene",2.080550470586625
+"1,3-Cyclopentadiene, 1,2,3,4,5,5-hexachloro-",2.58931144924074
+4-Ethoxy-2-methyl-5-(4-morpholinyl)-3(2H)-pyridazinone,2.469857704255106
+"Pyrimidine, 3,4,5,6-tetrahydro-2-(3-fluoro-4-methoxy-alpha-phenoxybenzyl)-",2.6482587566363702
+"Pyrimidine, 3,4,5,6-tetrahydro-2-(4-methoxy-alpha-phenoxybenzyl)-",2.6499543642215344
+"(1,3)Dioxolo(4,5-g)cinnoline-3-carboxylic acid, 1,4-dihydro-1-ethyl-4-oxo-",2.2403675756159083
+"1,3-Dioxolo(4,5-g)quinoline-7-carboxylic acid, 5-ethyl-5,8-dihydro-8-oxo-",2.3935582592412077
+"(1,4'-Bipiperidine)-4'-carboxamide, 1'-(3-cyano-3,3-diphenylpropyl)-",3.2771593052722388
+"1,3,5-Triazine-2,4,6(1H,3H,5H)-trione, 1,3,5-tris(oxiranylmethyl)-",2.8229105895001045
+"Benzimidazole, 4,5,7-tribromo-2-(trifluoromethyl)-",2.602409419161375
+"Benzimidazole, 4,7-dibromo-5,6-dichloro-2-(trifluoromethyl)-",2.69528496478546
+"4-Benzimidazolesulfonamide, N,N-diethyl-5,6,7-trichloro-2-(trifluoromethyl)-",2.7730044158700946
+"4-Benzimidazolesulfonamide, N,N-dimethyl-5,6,7-trichloro-2-(trifluoromethyl)-",2.6593097916367134
+"4-Benzimidazolesulfonic acid, 5,6,7-trichloro-2-(trifluoromethyl)-",2.3853986087507097
+"Benzimidazole, 5-ethyl-2-(trifluoromethyl)-",2.6307180791242932
+"Benzimidazole-5-carboxylic acid, 2-(trifluoromethyl)-, methyl ester",2.6447582520690416
+"Benzimidazole-5-carboxamide, 2-(trifluoromethyl)-",2.611706976013142
+"Benzimidazol-5-ol, 2-(trifluoromethyl)-",2.5034300131026814
+"5-Benzimidazolesulfonamide, 2-(trifluoromethyl)-",2.44976768873368
+"Benzimidazole, 4,6-difluoro-2-(trifluoromethyl)-",2.4405750877698154
+"Benzimidazole, 5,7-dibromo-4,6-dichloro-2-(trifluoromethyl)-",2.9257486762161857
+"Benzimidazole, 4,6-diiodo-2-(trifluoromethyl)-",2.755860125791039
+"Benzimidazole, 5-chloro-4-fluoro-2-(trifluoromethyl)-",2.573468371523704
+"Benzimidazole, 6-chloro-4-fluoro-2-(trifluoromethyl)-",2.5732428151168247
+"Benzimidazole, 5-bromo-4-nitro-2-(trifluoromethyl)-",2.491953458137777
+"Benzimidazole, 6-chloro-5-fluoro-2-(trifluoromethyl)-",2.511675008383195
+"Benzimidazole, 5,6-dibromo-4,7-dichloro-2-(trifluoromethyl)-",2.8407894544498835
+"Benzimidazole, 4-chloro-6-fluoro-2-(trifluoromethyl)-",2.538825663161463
+"Benzimidazole, 6-chloro-4,5,7-tribromo-2-(trifluoromethyl)-",2.66911871120297
+"Benzimidazole, 4-bromo-6-fluoro-2-(trifluoromethyl)-",2.6267568845917926
+"Benzimidazole, 4-bromo-6-chloro-2-(trifluoromethyl)-",2.671367259350233
+"Benzimidazole, 4-chloro-6-iodo-2-(trifluoromethyl)-",2.7350550841561194
+"Benzimidazole, 6-chloro-4-iodo-2-(trifluoromethyl)-",2.66944899314512
+"Benzimidazole, 5-chloro-4-methoxy-2-(trifluoromethyl)-",2.70099343578786
+"Benzimidazole, 5-chloro-4-methyl-2-(trifluoromethyl)-",2.606291923098013
+"Benzimidazole, 4-bromo-5-methyl-2-(trifluoromethyl)-",2.6509967150916873
+"Benzimidazole, 6-bromo-5-methyl-2-(trifluoromethyl)-",2.7221574318456527
+"Benzimidazole, 4-bromo-6-tert-butyl-2-(trifluoromethyl)-",2.952051894363186
+1H-Benzimidazole-2-propanoic acid (9CI),2.2132960984189487
+"Benzimidazole-6-carbonitrile, 4-chloro-2-(trifluoromethyl)-",2.7952304106673553
+"Benzimidazole-4-carbonitrile, 6-chloro-2-(trifluoromethyl)-",2.757980329333922
+"Benzimidazole, 2,4-bis(trifluoromethyl)-6-chloro-",2.3994741983453127
+"Benzimidazole, 5-methyl-4-nitro-2-(trifluoromethyl)-",2.3296022030242773
+"Benzimidazole, 6-chloro-5-methyl-2-(trifluoromethyl)-",2.5988692863637923
+"Benzimidazole, 4-chloro-7-nitro-2-(trifluoromethyl)-",2.3825494192818177
+"Benzimidazole-4,7-diol, 2-(trifluoromethyl)-",2.4741698952423943
+"Benzimidazole, 5,6-dimethoxy-2-(trifluoromethyl)-",2.6343667211255144
+"Benzimidazole, 4,7-dimethoxy-2-(trifluoromethyl)-",2.5574826445883247
+"Benzimidazole, 4,5,7-trifluoro-2-(trifluoromethyl)",2.527404575383758
+"Carbamic acid, (1-((butylamino)carbonyl)-1H-benzimidazol-2-yl)-, methyl ester",2.326453034001857
+"Benzimidazole, 6-bromo-4,5-dichloro-2-(trifluoromethyl)-",2.757654002772609
+"Benzimidazole, 5-bromo-4,6-dichloro-2-(trifluoromethyl)-",2.8409717303623965
+"Benzimidazole, 5-fluoro-2-(trifluoromethyl)-",2.4669301147658835
+"Benzimidazole, 4-bromo-5,6-dichloro-2-(trifluoromethyl)-",2.836902736431855
+"Benzimidazole, 5-fluoro-4,6,7-trichloro-2-(trifluoromethyl)-",2.7805187613224343
+"Benzimidazole, 4,6-dichloro-5-methoxy-2-(trifluoromethyl)-",2.6080984651806687
+"Benzimidazole, 5-chloro-4,6-dibromo-2-(trifluoromethyl)-",2.8368584063220377
+"Benzimidazole, 5-amino-2-(trifluoromethyl)-",2.401416335816876
+"Benzimidazole, 5-tert-butyl-2-(trifluoromethyl)-",2.702064134115891
+"Carbamic acid, ethyl-, 5,6-dichloro-2-(trifluoromethyl)-4-benzimidazolyl ester",2.9220727422820083
+"Carbamic acid, dimethyl-, 5,6-dichloro-2-(trifluoromethyl)-4-benzimidazolyl ester",3.0945373429239886
+"Benzimidazole, 6-bromo-5-chloro-4-methyl-2-(trifluoromethyl)-",2.740691604560779
+"Benzimidazole, 5,6-dimethyl-4-nitro-2-(trifluoromethyl)-",2.4702963423746054
+"Benzimidazole, 6-chloro-5-methyl-4-nitro-2-(trifluoromethyl)-",2.451082364855588
+"Benzimidazole, 5-methyl-2-(trifluoromethyl)-",2.5104885310530864
+"Benzimidazole, 6-bromo-5-methyl-4-nitro-2-(trifluoromethyl)-",2.556043510684675
+"Benzimidazole, 4-bromo-2-(trifluoromethyl)-",2.7177597165153893
+"Benzimidazole, 4,5,6-tribromo-2-(trifluoromethyl)-",2.8476952291119373
+"Benzimidazole, 4-nitro-2-(trifluoromethyl)-",2.5445033304594684
+"Benzimidazole, 4,6-dichloro-2-(trifluoromethyl)-",2.602030852102333
+"Benzimidazole, 4,6-dichloro-5,7-dinitro-2-(trifluoromethyl)-",2.8674110190777227
+"Benzimidazole, 4,5,6,7-tetrabromo-2-(trifluoromethyl)-",2.768963218630115
+"1H-Benzimidazole, 4,5,6,7-tetrachloro-2-(trifluoromethyl)-",2.6614441202702874
+"Benzimidazole, 4,5,7-trichloro-2-(trifluoromethyl)-",2.6741611295286036
+"Benzimidazole, 4,7-dichloro-2-(trifluoromethyl)-",2.4681478490578357
+"Benzimidazole, 6-bromo-4-nitro-2-(trifluoromethyl)-",2.62517862137478
+"Benzimidazole, 5,6-dinitro-2-(trifluoromethyl)-",2.8087580972703856
+"Benzimidazole, 5-chloro-6-nitro-2-(trifluoromethyl)-",2.7646939338391934
+"Benzimidazole, 4-bromo-6-nitro-2-(trifluoromethyl)-",2.725563799197518
+"Benzimidazole, 4-chloro-6-nitro-2-(trifluoromethyl)-",2.6082526624592215
+"Benzimidazole, 4,6-dinitro-2-(trifluoromethyl)-",2.831440523521511
+"1H-Benzimidazole, 5,6-dichloro-2-(trifluoromethyl)-",2.6507563931030385
+"1H-Benzimidazole, 5-chloro-4-nitro-2-(trifluoromethyl)-",2.4964389490996863
+"Benzimidazole, 5-nitro-2-(trifluoromethyl)-",2.755655624548833
+"Benzimidazole, 4,5-dichloro-2-(trifluoromethyl)-",2.650043766781921
+"1H-Benzimidazole, 2-(trifluoromethyl)- (9CI)",2.5519604261766786
+"Benzimidazole, 4-chloro-2-(trifluoromethyl)-",2.62233367435984
+"Benzimidazole, 5-bromo-2-(trifluoromethyl)-",2.5869095057409366
+"Benzimidazole, 5-chloro-2-(trifluoromethyl)-",2.520648461335648
+"Benzimidazole, 5,6-dichloro-4-nitro-2-(trifluoromethyl)-",2.602674870598978
+"Benzimidazole, 4,5-dichloro-6-nitro-2-(trifluoromethyl)-",2.7442998211637706
+"Benzimidazole-5-carbonitrile, 2-(trifluoromethyl)-",2.766999858249475
+"Acetamide, N-(2-(trifluoromethyl)-5-benzimidazolyl)-",2.492979037584221
+"Benzimidazole, 6-fluoro-4,5,7-tribromo-2-(trifluoromethyl)-",2.9863405688466145
+"Benzimidazole, 4,6-dichloro-5-nitro-2-(trifluoromethyl)-",2.9137597289420647
+"Benzimidazole, 5-methoxy-4,6,7-trifluoro-2-(trifluoromethyl)-",2.543475998530622
+"Benzimidazole, 5-methyl-4,6,7-trifluoro-2-(trifluoromethyl)-",2.6190151925120735
+"Benzimidazole, 4,6-dibromo-2-(trifluoromethyl)-",2.6910504866189813
+"Benzimidazole, 4-bromo-5,7-dichloro-6-fluoro-2-(trifluoromethyl)-",2.9009916179544755
+"Benzimidazole, 4-chloro-5,7-dibromo-6-fluoro-2-(trifluoromethyl)-",2.8985305332968694
+"Benzimidazole, 2,5-bis(trifluoromethyl)-",2.5784543118755123
+"Benzimidazol-6-ol, 5-chloro-2-(trifluoromethyl)-",2.430995936978276
+"Benzimidazole, 6,7-dibromo-4,5-dichloro-2-(trifluoromethyl)-",2.808333728073216
+"Benzimidazole, 4-chloro-5,6,7-tribromo-2-(trifluoromethyl)-",2.7952801361469914
+"Benzimidazol-5-ol, 4,6-dichloro-2-(trifluoromethyl)-",2.6131583000568943
+"Benzimidazole, 4-methyl-5,6,7-trichloro-2-(trifluoromethyl)-",2.7290474059582586
+"Benzimidazole, 6-bromo-5,7-dichloro-4-methyl-2-(trifluoromethyl)-",2.9016188733398054
+"Benzimidazole, 5-chloro-6,7-dibromo-4-methyl-2-(trifluoromethyl)-",2.8490112087147277
+"Benzimidazole, 5-iodo-2-(trifluoromethyl)-",2.646056392266689
+"Benzimidazole, 5-methoxy-4,6,7-trichloro-2-(trifluoromethyl)-",2.7084418869782296
+"Benzimidazole, 6-chloro-4,7-dinitro-5-methyl-2-(trifluoromethyl)-",2.5574066153430346
+"Benzimidazole, 5-amino-4,6,7-trichloro-2-(trifluoromethyl)-",2.62717257522945
+"Benzimidazole, 4-(dimethylamino)-5,6,7-trichloro-2-(trifluoromethyl)-",2.841620253922829
+"4-Benzimidazolesulfonamide, 5,6,7-trichloro-2-(trifluoromethyl)-",2.4144656851574466
+"Benzimidazole, 4,5,6,7-tetramethyl-2-(trifluoromethyl)-",2.5269734344961643
+"Benzimidazole, 5,6-dichloro-4,7-dimethoxy-2-(trifluoromethyl)-",2.6740409237219094
+"Benzimidazole, 4,7-dichloro-5,6-dimethoxy-2-(trifluoromethyl)-",2.6910930611685657
+"Benzimidazole, 4,5,6-trichloro-2-(trifluoromethyl)-",2.6856013055870354
+"Benzimidazole, 5-(methylsulfonyl)-2-(trifluoromethyl)-",2.5627441269994726
+"Propionamide, N-(2-(trifluoromethyl)-5-benzimidazolyl)-",2.5570226631843833
+"Benzimidazole, 6-chloro-4-nitro-2-(trifluoromethyl)-",2.497992901582407
+"Benzimidazole-5-carboxylic acid, 2-(trifluoromethyl)-, ethyl ester",2.680260163418388
+"Carbamic acid, (5-(propylthio)-1H-benzimidazol-2-yl)-, methyl ester",2.6953375886620554
+"Benzimidazole, 6-bromo-4-chloro-2-(trifluoromethyl)-",2.653428038580809
+"Benzimidazole, 4-bromo-5-chloro-6-fluoro-2-(trifluoromethyl)-",2.7843640764019844
+"Benzimidazole-6-carbonitrile, 4,5-dichloro-2-(trifluoromethyl)-",2.9191901153604998
+"Carbamic acid, (1-((5-cyanopentyl)carbamoyl)benzimidazol-2-yl)-, methyl ester",2.3259570632167703
+"Carbamic acid, 1H-benzimidazol-2-yl-, methyl ester",2.4368925123275997
+"Benzimidazole, 4-fluoro-5,6,7-trichloro-2-(trifluoromethyl)-",2.7732852956689538
+"Benzimidazole, 5,7-dichloro-4,6-difluoro-2-(trifluoromethyl)-",2.7045582387396214
+"Benzimidazol-4-ol, 5,6-dichloro-2-(trifluoromethyl)-",2.776922919981912
+"Benzimidazole, 5,7-dibromo-4,6-difluoro-2-(trifluoromethyl)-",2.8908550325466664
+"Benzimidazole, 4,5,6,7-tetrafluoro-2-(trifluoromethyl)-",2.646869606948733
+"Benzimidazole, 5-bromo-6-chloro-2-(trifluoromethyl)-",2.7586271270114673
+"1H-Benzimidazole, 5,6-dimethyl-2-(trifluoromethyl)- (9CI)",2.6319712360347602
+"Benzimidazole, 7-nitro-4,5,6-trichloro-2-(trifluoromethyl)-",2.653979813447642
+"Benzimidazole, 4,5,7-trichloro-6-nitro-2-(trifluoromethyl)-",2.813812305455778
+"Benzimidazole, 4-bromo-5,6,7-trichloro-2-(trifluoromethyl)-",2.7325422237864876
+"Benzimidazole, 4,7-dibromo-2-(trifluoromethyl)-",2.642762529455127
+"Benzimidazole, 4,5,7-trichloro-6-methyl-2-(trifluoromethyl)-",2.693587963563851
+"2,5,7-Metheno-3H-cyclopenta(a)pentalen-3-one, 3b,4,5,6,6,6a-hexachlorodecahydro-, (2-alpha,3a-beta,3b-beta,4-beta,5-beta,6a-beta,7-alpha,7a-beta,8R*)-",3.277997012844115
+"2H-1,2-Benzothiazine-3-carboxamide, 4-hydroxy-2-methyl-N-2-thiazolyl-, 1,1-dioxide",2.7139951168572494
+"2H-Benzo(a)quinolizine-3-propanenitrile, 1,3,4,6,7,11b-hexahydro-9,10-diethoxy-2-oxo-",2.7573652671551376
+"2H-Benzo(a)quinolizine-3-propanenitrile, 1,3,4,6,7,11b-hexahydro-9,10-dimethoxy-2-oxo-",2.6217321858232476
+"4-Thia-1-azabicyclo(3.2.0)hept-2-ene-2-carboxylic acid, 3-(((aminocarbonyl)oxy)methyl)-6-(1-hydroxyethyl)-7-oxo-, (acetyloxy)methyl ester, (5R-(5-alpha,6-beta(R*)))-",2.89634344205217
+"2,4(1H,3H)-Pyridinedione, 3,3-diethyl-",2.277192611484
+"5-Thiazoleacetic acid, 4-(4-chlorophenyl)-2-phenyl-",2.6808168582414433
+"Phosphorothioic acid, O-ethyl O,O-bis(4-nitrophenyl) ester (9CI)",3.96014417625734
+"Phosphorothioic acid, O,O-bis(p-nitrophenyl) O-methyl ester",3.6533442689941276
+"Phosphonothioic acid, methyl-, O-phenyl ester, O-ester with p-hydroxybenzonitrile",3.6312480225342894
+"Phosphonothioic acid, methyl-, O-(4-nitrophenyl) O-phenyl ester",3.7084709893548107
+"Phosphoramidothioic acid, (1-iminoethyl)-, O,O-bis(4-chlorophenyl) ester",3.155129721466682
+"Ergoline-8-carboxamide, 9,10-didehydro-N-(1-(hydroxymethyl)propyl)-6-methyl-, (8beta(S))-",2.9576349980712537
+"5H-Dibenz(b,e)azepine-2-acetic acid, 6,11-dihydro-5-methyl-11-oxo-",2.815127857920622
+"5H-Dibenz(b,e)azepine-2-acetic acid, 6,11-dihydro-11-oxo-",2.736476482574367
+"1H-Imidazole-1-carboxamide, N-propyl-N-(2-(2,4,6-trichlorophenoxy)ethyl)-",2.395078644895372
+"2(1H)-Quinolinone, 3,4-dihydro-6-(4-(4-phenyl-1-piperazinyl)-1-butenyl)-",2.6036816625265775
+"2(1H)-Quinolinone, 3,4-dihydro-6-(4-(4-(2-ethoxyphenyl)-1-piperazinyl)-1-butenyl)-",2.6377701104973577
+"3-Azabicyclo(3.2.2)nonane, 3-(2-(5-methoxy-2,7-dimethyl-1H-indol-3-yl)ethyl)-",2.8095941335330687
+"Morpholine, 4,4'-(3-(1-naphthyl)-1,5-pentamethylene)di-,",2.8029339015822314
+"1,3-Dioxolane-4-methanol, 2,2-dimethyl-",1.5074704893788422
+"2-Vinyl-1,3-dioxolane",1.8708545464228965
+"1,3-Dioxolane, 2-ethyl-2-methyl-",1.5653092297320743
+"1,3-Dioxolane, 4-methyl-2-(trichloromethyl)-",2.390723347804402
+"1,3-Dioxolane, 4-(chloromethyl)-2,2-dimethyl-",2.127341292728379
+"1,3-Dioxolane, 2-(1,2-dichloroethyl)-4-methyl-",2.490693901224763
+"1,3-Dioxolane, 4-methyl-2-vinyl-",1.987812126028534
+"1,3-Dioxolane, 4-carbamoyloxymethyl-2-methyl-2-nonyl-",2.2899600153135435
+"1,3-Dioxolane, 4-chloromethyl-2-(trichloromethyl)-",2.447017176866317
+"Succinic acid, (2-(trichloromethyl)-1,3-dioxolan-4-yl)methyl ester",2.1681242510395267
+"1,3-Dioxolane, 4,5-diallyloxy-2-(diallyloxymethyl)-",2.2647879556130106
+"1,3-Dioxolane, 2-methyl-",1.4599665872834398
+"2-Propanone, 1-(4-(chloromethyl)-1,3-dioxolan-2-yl)-",2.3439565194123153
+"1,3-Dioxolane",1.6946991448406716
+"Cyclopropanecarboxylic acid, 3-(((2-furanylmethoxy)imino)methyl)-2,2-dimethyl-, cyano(3-phenoxyphenyl)methyl ester",3.2907020203634887
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(3-nitrophenyl)-, 2-methoxyethyl 1-methylethyl ester",2.6219088748166657
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-4-(2-(difluoromethoxy)phenyl)-2,6-dimethyl-, dimethyl ester",3.0858432712814023
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(2-nitrophenyl)-, methyl 2-methylpropyl ester, (+-)-",2.7790112814157517
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(2-(3-(1,1-dimethylethoxy)-3-oxo-1-propenyl)phenyl)-, diethyl ester, (E)-",2.7085356909440774
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(2-nitrophenyl)-, dimethyl ester",2.7360179793571007
+"3,5-Pyridinedicarboxylic acid, 4-(2,3-dichlorophenyl)-1,4-dihydro-2,6-dimethyl-, ethyl methyl ester, (+-)-",2.654949323684879
+"3,5-Pyridinedicarboxylic acid, 2-cyano-1,4-dihydro-6-methyl-4-(3-nitrophenyl)-, 3-methyl 5-(1-methylethyl) ester",2.7634349820305286
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(alpha,alpha,alpha-trifluoro-o-tolyl)-, diethyl ester",2.8506126019644573
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(3-nitrophenyl)-, ethyl methyl ester, (+-)-",2.58560043332186
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(2-nitrophenyl)-, methyl 2-oxopropyl ester",2.7715229140672086
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(3-nitrophenyl)-, bis(2-propoxyethyl) ester",2.647378844084306
+"Sulfide, bis(2,3-epoxypropyl)",2.530778221731853
+"(-)-(1S,12bS)-1-Ethyl-1,2,3,4,6,7,12,12b-octahydroindolo(2,3-a)quinolizine-1-methanol",2.816546226592412
+"1H-Imidazo(4,5-b)pyridin-2(3H)-one, 5-chloro-1-methyl-3-phenyl-",2.341758804115007
+"2(1H)-Quinolinone, 6-(4-(4-(2-ethoxyphenyl)-1-piperazinyl)-1-butenyl)-",2.794121390250931
+"Cyclopropanecarboxylic acid, 2,2-dimethyl-3-(2-methyl-1-propenyl)-, (2-methyl-5-(2-propynyl)-3-furanyl)methyl ester, cis,trans-(+/-)-",2.4727461400061905
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(3-chlorophenyl)-1-piperazinyl)-1-propenyl)-",2.7310014079090252
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(2-ethoxyphenyl)-1-piperazinyl)-1-propenyl)-",2.61721043002668
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(3-methylphenyl)-1-piperazinyl)-1-propenyl)-",2.6033208093871876
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(2-methoxyphenyl)-1-piperazinyl)-1-propenyl)-",2.628149342464777
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(4-chlorophenyl)-1-piperazinyl)-1-propenyl)-",2.6742864587335182
+"1H-Purine-2,6-dione, 3,7-dihydro-7-(1,3-dioxolan-2-ylmethyl)-1,3-dimethyl- (9CI)",2.4432469984336223
+"2H-1-Benzopyran-2-one, 3-(3-(4'-bromo(1,1'-biphenyl)-4-yl)-1,2,3,4-tetrahydro-1-naphthalenyl)-4-hydroxy-",4.6155156516097104
+"Coumarin, 3-(3-(4-biphenylyl)-1,2,3,4-tetrahydro-1-naphthyl)-4-hydroxy-",3.953736676554861
+"5H-Dibenzo(a,d)cyclohepten-10-amine, 10,11-dihydro-N-isopropyl-",2.5019521223443144
+"5H-Dibenzo(a,d)cycloheptene-5-carboxamide, 10,11-dihydro-",2.2378048945683586
+"2,4-Piperidinedione, 3,3-diethyl-5-methyl-",2.1785339269616335
+"2H-1,3,4-Oxadiazin-2-one, 3,6-dihydro-5-phenyl-",2.586850342244589
+"Oxirane, 2,2'-(1,4-butanediyl)bis- (9CI)",2.14386921106477
+"2H-Pyran-2,4(3H)-dione, 3-acetyl-6-methyl-",2.338430378012347
+"Piperidine, 1-(5-(1,3-benzodioxol-5-yl)-1-oxo-2,4-pentadienyl)-, (E,E)- (9CI)",2.352624894643852
+"Spiro(4H-1-benzopyran-4,4'-imidazolidine)-2',5'-dione, 2,3-dihydro-6-chloro-2,2-dimethyl-1'-(3-(4-hydroxy-1-piperidinyl)propyl)-",3.2313000759343566
+"Spiro(4H-1-benzopyran-4,4'-imidazolidine)-2',5'-dione, 2,3-dihydro-2,2-dimethyl-6-fluoro-1'-(3-(4-hydroxy-1-piperidinyl)propyl)-",3.1150688297804563
+"1H-1,2,4-Triazole, 1-((2-(2,4-dichlorophenyl)-1,3-dioxolan-2-yl)methyl)-",2.5194415217061126
+"1H-1,2,4-Triazole, 1-((2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl)methyl)-",2.536549818775902
+"1H-1,2,4-Triazole, 1-((2-(2,4-dichlorophenyl)-4-ethyl-1,3-dioxolan-2-yl)methyl)-",2.6566733037873034
+"Benzeneacetic acid, 3-benzoyl-alpha-methyl-",2.6925205151169704
+"Benzophenone, 4-hydroxy- (6CI,7CI,8CI)",2.08106737200756
+"Benzoic acid, 6-benzoyl-3-methyl- (9CI)",2.020258576837604
+"Benzoic acid, 5-amino-2-benzoyl-",2.086624584439263
+"Benzoic acid, 2-benzoyl-5-chloro-",2.1911689121594056
+"Methanesulfonamide, N-(3-benzoylphenyl)-1,1-difluoro- (9CI)",2.3226509806184077
+"Methanone, (4-butylphenyl)(2-fluorophenyl)-",2.3305394659948098
+"Methanone, (4-methoxyphenyl)phenyl-",2.055329364508576
+"Carbamic acid, (3-benzoylphenyl)((trifluoromethyl)sulfonyl)-, ethyl ester",2.5805909378668628
+"Propanoic acid, 2-(4-(4-chlorobenzoyl)phenoxy)-2-methyl-",2.287613673954032
+"Benzenesulfonic acid, 5-benzoyl-4-hydroxy-2-methoxy-",2.052630896201152
+"Benzoic acid, 2-benzoyl-",2.0240904008663976
+"Benzophenone, 2,2',4,4'-tetrahydroxy-",2.0373079205365614
+"Methanone, (2,4-dihydroxyphenyl)phenyl-",2.2078512753149533
+"Methanone, (2-hydroxy-4-methoxyphenyl)phenyl-",2.168120718360761
+"Methanone, (2,3-dihydroxyphenyl)(3,4-dihydroxyphenyl)-",2.0883280894033733
+"o-Acetotoluidide, 4'-benzoyl-2-ethoxy-",2.192039992770256
+"Benzophenone, 4-amino-3-methyl-",2.2512452717771096
+"Methanone, (2,3,4-trihydroxyphenyl)(3,4,5-trihydroxyphenyl)-",2.2911615601126885
+"Benzoic acid, 2-benzoyl-5-ethyl-",2.1913411695290277
+"Benzeneheptanoic acid, zeta-(2,4,5-trimethyl-3,6-dioxo-1,4-cyclohexadien-1-yl)-, (+-)-",2.620550982733353
+"1-Piperidinebutanamide, 4-(4-chlorophenyl)-4-hydroxy-N,N-dimethyl-alpha,alpha-diphenyl-, 1-oxide, (E)-",3.157886109081356
+"1-Oxa-3,8-diazaspiro(4,5)decan-2-one, 8-(2-phenylethyl)- (9CI)",2.7444219110282324
+"Benzoic acid, 2-amino-, 3-phenyl-2-propenyl ester",1.8531515325328556
+"2-Propen-1-ol, 3-phenyl-, benzoate",1.696837917647109
+"11H-Dibenzo(b,e)(1,4)diazepin-11-one, 10-(2-(dimethylamino)ethyl)-5,10-dihydro-5-methyl-",2.6202905207146587
+"Cinchonan-3,9-diol, 10,11-dihydro-6'-methoxy-, 3-acetate, (3-alpha,9S)-",2.775409323516933
+"Cinchonan-9-ol, 6'-methoxy-, (9S)-",2.8466620504102678
+"Cinchonan-3,9-diol, 10,11-dihydro-6'-methoxy-, (9S)-",3.0216727215930526
+"4H-1,3-Thiazin-4-one, 2-(4-chlorophenyl)tetrahydro-3-methyl-, 1,1-dioxide",2.4401183452568547
+"4H-1,3-Thiazin-4-one, 2-(3,4-dichlorophenyl)tetrahydro-3-methyl-, 1,1-dioxide",2.384975780729154
+"2H-Pyran-6-carboxylic acid, 3,4-dihydro-2,2-dimethyl-4-oxo-, butyl ester",1.9830844849844056
+"2-Propenoic acid, 3-phenyl-, 2-phenylethyl ester",1.8002598837353183
+"(3aalpha,4alpha,5alpha,7alpha,7aalpha)-1,1-Dimethyl-3-(octahydro-4,7-methano-1H-inden-5-yl)urea",2.276099634859773
+"4,7-Methano-1H-indene-2-carboxaldehyde, octahydro-5-methoxy-",2.0575903177354107
+"4,7-Methanoindan, hexahydro-1,8-diamino-",2.3345889659565
+"Isocyanic acid, hexahydro-4,7-methanoindan-1,8-ylene ester",2.1923996252498723
+"Phenol, 2-(4,5-dihydro-4,4-dimethyl-2-oxazolyl)-",2.224826896796295
+"Cyclohexylamine, N-benzylidene- (6CI,7CI,8CI)",2.230864494291477
+"4(3H)-Quinazolinone, 2-methyl-3-(2-methylphenyl)-",2.086563725930941
+"4(3H)-Quinazolinone, 3-(p-ethoxyphenyl)-2-methyl-",2.18926924087712
+"4(3H)-Quinazolinone, 6-amino-2-(fluoromethyl)-3-(2-methylphenyl)- (9CI)",2.92469756755127
+"4(3H)-Quinazolinone, 3-(3,5-dimethyl-4-hydroxyphenyl)-2-methyl-",2.588447830757315
+"6-Quinazolinecarboxylic acid, 3,4-dihydro-3-(2-chlorophenyl)-5,7-dimethyl-2-((((methylamino)carbonyl)oxy)methyl)-4-oxo-, ethyl ester",3.030412972466684
+"4(3H)-Quinazolinone, 6-amino-2-methyl-3-(o-tolyl)-",2.299518506798794
+"3,12-Epoxy-12H-pyranol(4,3-j)-1,2-benzodioxepin-10(3H)-one, octahydro-3,6,9-trimethyl-, (3-alpha,5a-beta,6-beta,8a-beta,9-alpha,12-beta,12aR*)-(+)-",2.6128495267274294
+"Solanid-5-ene, 3-beta-((O-6-deoxy-alpha-L-mannopyranosyl-(1-2)-O-(beta-D-glucopyranosyl-(1-3))-beta-D-galactopyranosyl)oxy)-",3.348108105519097
+"2,6,7-Trioxa-1-phosphabicyclo(2.2.2)octane, 4-ethyl-, 1-oxide (9CI)",3.063899663358363
+"Carbonic acid, dithio-, cyclic S,S-(6-methyl-2,3-quinoxalinediyl) ester",2.1932016418654072
+"Glucitol, 1,4:3,6-dianhydro-, D-",1.7876546254400556
+"Glucitol, 1,4:3,6-dianhydro-, dinitrate, D-",2.362390419223374
+"Glucitol, 1,4:3,6-dianhydro-, 5-nitrate, D-",2.271098090926454
+"1H-Indole, 5,6-dimethoxy-2-methyl-3-(2-(4-phenyl-1-piperazinyl)ethyl)-",2.9829334771651093
+"2H-Pyran-2-methanamine, tetrahydro- (9CI)",1.8842433970729744
+D-Glucose,1.254726061827224
+"2H-Pyran, tetrahydro-2-ethoxy-4-methyl-",1.6002725387454837
+"2H-Pyran, 2,5-diethenyltetrahydro- (9CI)",1.9748457895445148
+"Pyran, tetrahydro-4-methyl-2-(2-methylpropenyl)- (6CI,7CI)",1.6792683155758172
+"beta-D-Glucopyranoside, (methyl-ONN-azoxy)methyl-",2.2068819615546826
+"Fructofuranose, 4-O-beta-D-galactopyranosyl-, D-",1.5485549205601707
+"Glucopyranoside, methyl-6-((((2-chloroethyl)nitrosoamino)carbonyl)amino)-6-deoxy-, alpha-D-",2.780241719319541
+"2H-Pyran-2-methanol, tetrahydro-",1.5521609326992771
+"Pregna-1,4-diene-3,20-dione, 9-fluoro-11,17-dihydroxy-16-methyl-21-((4-pyridinylcarbonyl)oxy)-, (11beta,16alpha)-",3.5046723175669925
+"1H-Pyrano(3',4':6,7)indolizino(1,2-b)quinoline-3,14(4H,12H)-dione, 4-ethyl-4-hydroxy-, (S)-",3.1536107692609128
+"Oxazolidine, N-nitroso-",1.9565483707989777
+"Oxazolidine, 4,4-dimethyl-",1.9922225055823943
+"Oxazolidine, 3-methyl-",1.8217067583114406
+"4H-Pyrido(1,2-a)pyrimidinium, 6,7,8,9-tetrahydro-3-(ethoxycarbonyl)-1-ethyl-6-methyl-4-oxo-",2.5807447860038826
+"Morpholine, 4,4'-tetrathiodi- (6CI,7CI,8CI)",2.9823612536367583
+"Dibenz(b,n)(1,4,7,10,13,16,19,22)octaoxacyclotetracosin, tetracosahydro-",2.32729233314034
+"9H-Fluoren-9-one, 2,4,7-trinitro-",2.666286502426867
+"3-Cyclohexene-1-carboxylic acid, (2-cyclohexenyl)methyl ester",1.6255307700384478
+"4H-1-Benzopyran-4-one, 2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-",2.312277616955093
+"4H-1-Benzopyran-4-one, 8-((dimethylamino)methyl)-7-methoxy-3-methyl-2-phenyl- (9CI)",3.0729806732992246
+"1-Pyrrolidinecarbothioic acid, (5-nitrofurfurylidene)hydrazide",2.7340501872427487
+"3-Benzofuranethanimidamide, 2-ethyl-N-hydroxy-N'-(2-(4-morpholinyl)ethyl)-",2.897439117119947
+"Methanone, (3,5-dibromo-4-hydroxyphenyl)(2-ethyl-3-benzofuranyl)-",2.739397010730645
+"Pyrrole, 2,5-dimethyl- (8CI)",1.8270210951216304
+"1H-1,2,4-Triazole-1-ethanol, alpha-(2-fluorophenyl)-alpha-(4-fluorophenyl)-",2.4239869427930856
+"2-Oxazolidinone, 5-(2-(3,6-dihydro-4-phenyl-1(2H)-pyridinyl)ethyl)-3-methyl-",2.7924171668889013
+"1H,10H-Pyrrolo(1,2-c)purine-10,10-diol, 2,6-diamino-4-(((amino-carbonyl)oxy)methyl)-3a,4,8,9-tetrahydro-, (3aS-(3a-alpha,4-alpha,10aR*))",2.802931417174452
+"5beta-Cholan-24-oic acid, 3,7,12-trioxo- (8CI)",2.514244592439066
+1H-Benzotriazole,2.4511161959415966
+"1H-Benzotriazole, 4(or 5)-methyl-",2.431247747663306
+"1H-Benzotriazole, 5-methyl-",2.275381586722953
+"8-Methoxy-3,4-methylenedioxy-10-nitrophenanthrene-1-carboxylic acid",2.2302442086040246
+"2-Pentanone, 4-methyl-1-(2,3,4,5-tetrahydro-5-methyl-(2,3'-bifuran)-5-yl)-, (2S-cis)- (9CI)",2.344393835103425
+"Acetic acid, 2-(4-(4-chlorobenzyl)phenoxy)-, 3-pyridinylmethyl ester",2.42843248827723
+"Pentanoic acid, 2-(4-((4-chlorophenyl)methyl)phenoxy)-2-methyl-, 3-pyridinylmethyl ester, (+-)-",2.5928537526266084
+"2,4,8,10-Tetraoxaspiro(5,5)undecane, 3,9-diethenyl- (9CI)",2.296979255266314
+"Propanedioic acid, 1,3-dithiolan-2-ylidene-, bis(1-methylethyl) ester",2.5494759387501444
+Not Available,2.649451473648334
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxamide, 1,6,7,8,9,9a-hexahydro-1,6-dimethyl-4-oxo-",2.300725252021625
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxylic acid, 1,6,7,8,9,9a-hexahydro-1-acetyl-6-methyl-4-oxo-, ethyl ester",2.446457604568113
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxylic acid, 1,6,7,8,9,9a-hexahydro-6-methyl-4-oxo-1-propionyl-, ethyl ester",2.3083264350388357
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxylic acid, 1,6,7,8,9,9a-hexahydro-6-methyl-4-oxo-, ethyl ester",2.3000933507386354
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxylic acid, 1,6,7,8,9,9a-hexahydro-1,6-dimethyl-4-oxo-, ethyl ester",2.25953510968642
+"4H-Pyrido(1,2-a)pyrimidine-1,3(6H)-dicarboxylic acid, 7,8,9,9a-tetrahydro-6-methyl-4-oxo-, diethyl ester",2.4934575213194607
+"4H-Pyrido(1,2-a)pyrimidine-3-carboxylic acid, 1,6,7,8,9,9a-hexahydro-1-ethyl-6-methyl-4-oxo-, ethyl ester",2.272868270089287
+"2H-1,2-Oxazine, 3,6-dihydro-2-nitroso-",2.7238328559014904
+"2H-1,3-Oxazine-2,4(3H)-dione, 5,5-diethyldihydro-",2.1462049120367452
+"Acetamide, 2-((2-furanylmethyl)sulfinyl)-N-(4-((4-(1-piperidinylmethyl)-2-pyridinyl)oxy)-2-butenyl)-, (Z)-",3.021680720772727
+"Phosphinothioic amide, P,P-bis(1-aziridinyl)-",3.097491289416206
+"(+-)-3,4,5-Trimethoxy-N-3-piperidylbenzamide",2.3969436388610807
+"Cyclohexanecarboxylic acid, 1-hydroxycyclopentyl ester",1.5540455978086452
+"Ethanamine, 2-((8-chlorodibenzo(b,f)thiepin-10-yl)oxy)-N,N-dimethyl-",2.823946706956517
+"1H-Imidazole-4-carboxamide, 5-hydroxy-1-beta-D-ribofuranosyl-",1.9354152014043458
+"2H-1-Benzopyran-2-one, 4-hydroxy-3-(1,2,3,4-tetrahydro-1-naphthalenyl)- (9CI)",3.159436672176796
+"2H-1,3-Oxazine-2,6(3H)-dione",1.7915892425246376
+"Morpholine, 4,4'-benzylidenedi- (7CI,8CI)",2.61267664317523
+"1,8-Naphthyridin-2(1H)-one, 3-methyl-1-phenyl-",2.41870910752716
+"2(1H)-Pyrimidinone, tetrahydro-5,5-dimethyl-, (3-(4-(trifluoromethyl)phenyl)-1-(2-(4-(trifluoromethyl)phenyl)ethenyl)-2-propenylidene)hydrazone",2.8872881914085466
+"Cyclopropanecarboxylic acid, 3-(2-chloro-3,3,3-trifluoro-1-propenyl)-2,2-dimethyl-, cyano(3-phenoxyphenyl)methyl ester",3.631584431862619
+"Cyclopropanecarboxylic acid, 2,2-dimethyl-3-(((2-methylpropoxy)imino)methyl)-, (3-phenoxyphenyl)methyl ester, (1R-(1-alpha,3-alpha(E)))-",2.939365951655745
+"Cyclopropanecarboxylic acid, 3-(((2,2-dimethylpropoxy)imino)methyl)-2,2-dimethyl-, cyano(3-phenoxyphenyl)methyl ester",3.234682943952575
+"Cyclopropanecarboxylic acid, 2,2-dimethyl-3-(2-methyl-1-propenyl)-, cyano(3-phenoxyphenyl)methyl ester",2.910806781530918
+"Cyclopropanecarboxylic acid, 3-(2-chloro-3,3,3-trifluoro-1-propenyl)-2,2-dimethyl-, cyano(3-phenoxyphenyl)methyl ester, (1-alpha(S*),3-alpha(Z))- (+-)-",3.631584431862619
+"Cyclopropanecarboxylic acid, 2,2,3,3-tetramethyl-, cyano(3-phenoxyphenyl)methyl ester",3.118009039423929
+"Cyclopropanecarboxylic acid, 3-(2,2-dibromoethenyl)-2,2-dimethyl-, cyano(3-phenoxyphenyl)methyl ester, (1R-(1-alpha(S*),3-alpha))-",3.1297614412803667
+"Cyclopropanecarboxylic acid, 2-(2,2-dichlorovinyl)-3,3-dimethyl-, ester with (4-fluoro-3-phenoxyphenyl)hydroxyacetonitrile",3.4268903631507883
+"(RS)-alpha-Cyano-3-phenoxybenzyl (1RS,3RS)-(1RS,3RS)-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate",3.2623903669652883
+"Cyclopropanecarboxylic acid, 3-(2,2-dichlorovinyl)-2,2-dimethyl-, 3-phenoxybenzyl ester, (+-)-, (cis,trans)-",2.9009990028871906
+"Cyclopropanecarboxylic acid, 2,2-dimethyl-3-(1,2,2,2-tetrabromoethyl)-, alpha-cyano(3-phenoxyphenyl)methyl ester, (1R-cis-(1alpha(S*),3alpha(RS*)))-",3.2204356667310057
+"(+-)-4'-Fluoro-4-(3,4,6,7,12,12a-hexahydropyrazino(1',2':1,6)pyrido(3,4-b)indol-2(1H)-yl)butyrophenone",3.069810558181846
+"Oxirane, 2,2'-((2-(oxiranylmethoxy)-1,3-phenylene)bis(methylene))bis-",2.3557235375872128
+"Benzoxazolium, 2-(2-ethoxy-1-propenyl)-3-(3-sulfopropyl)-, inner salt",2.639190108856698
+"1,2,4-Triazine-3,5-diamine, 6-(2,3-dichlorophenyl)-",2.6284740414199477
+"Isoquinoline, 1-(2-(4-chlorophenyl)ethyl)-1,2,3,4-tetrahydro-6,7-dimethoxy-2-methyl-",2.7953103064955953
+"1H,5H,10H-Dipyrido(2,1-f:3',2',1'-ij)(1,6)naphthyridin-10-one, 2,3,6,7,7a,8,13,13a,13b,13c-decahydro-, (7aS,13aR,13bR,13cS)-",2.647215837345791
+"Morpholine, 5,5-dimethyl-2-phenyl-",2.2515147492689085
+"1,4-Oxazine, tetrahydro-2-(alpha,alpha,alpha-trifluoro-m-tolyl)-",2.8366704812328196
+"Morpholine, 3-methyl-2-phenyl-",2.439509255626802
+"4(3H)-Quinazolinone, 2-methyl-3-(3-methyl-2-pyridinyl)-",2.2696141921539987
+"Cyclopenta(c)furo(3',2':4,5)furo(2,3-h)(1)benzopyran-1,11-dione, 2,3,6a,9a-tetrahydro-4-methoxy-, (6aR,9aS)-",3.1731117641364124
+"Phenazine, 3-(p-chloroanilino)-10-(p-chlorophenyl)-2,10-dihydro-2-(isopropylimino)- (8CI)",2.428910732642767
+"Urea, N,N''-methylenebis(N'-(1-(hydroxymethyl)-2,5-dioxo-4-imidazolidinyl)-",2.2243923794600677
+"1H-2,1,3-Benzothiadiazin-4(3H)-one, 3-(1-methylethyl)-, 2,2-dioxide",2.2673619732790167
+"2H-Benzimidazol-2-one, 1,3-dihydro-5-chloro-1-(1-(3-(2,3-dihydro-2-oxo-1H-benzimidazol-1-yl)propyl)-4-piperidinyl)-",2.6495072018300476
+"1H-Purine-2,6-dione, 3,7-dihydro-3-butyl-8-methyl-1-(2-propenyl)-",2.1802935153020693
+"1H-Purine-2,6-dione, 3,7-dihydro-3-propyl-",2.21925818993254
+"1H-Purine-2,6-dione, 3,7-dihydro-8-methyl-3-(2-methylpropyl)-1-(2-propenyl)-",2.2530878954609426
+"1H-Purine-2,6-dione, 3,7-dihydro-3-methyl-1-(5-oxohexyl)-7-propyl-",2.2312132428022275
+"1H-Purine-2,6-dione, 3,7-dihydro-7-(2-hydroxypropyl)-1,3-dimethyl- (9CI)",2.2470932505354515
+"1H-Purine-2,6-dione, 3,7-dihydro-7-(2-hydroxyethyl)-1,3-dimethyl- (9CI)",2.096807860183882
+"1H-Purine-2,6-dione, 3,7-dihydro-1,3-dimethyl-",2.013961809724328
+"1H-Purine-2,6-dione, 3,7-dihydro-3-butyl-8-methyl-1-propyl-",1.938992124692075
+"1H-Purine-2,6-dione, 3,7-dihydro-1,3,7-trimethyl-",2.107115774661318
+"1H-Purine-2,6-dione, 3,7-dihydro-8-methyl-3-(2-methylpropyl)-1-propyl-",2.0587479801541972
+"3,7-Dihydro-7-(5-hydroxyhexyl)-3-methyl-1-propyl-1H-purine-2,6-dione",2.274307667145173
+"1H-Purine-2,6-dione, 3,7-dihydro-3,7-dimethyl-1-(5-oxohexyl)-",2.3983914731716034
+"1H-Purine-2,6-dione, 3,7-dihydro-3,7-dimethyl-",2.023581595076392
+"7H-Purine-7-acetic acid, 1,2,3,6-tetrahydro-1,3-dimethyl-2,6-dioxo- (9CI)",2.176416642534209
+"1H-Purine-2,6-dione, 3,7-dihydro-1,8-dimethyl-3-(2-methylbutyl)-",2.2464759264343606
+"2,4-Thiazolidinedione, 3,5,5-trimethyl-, 2-(O-((((1,1,-dimethylethyl)dithio)methylamino)carbonyl)oxime)",3.8951865499227956
+"2-Propanol, 1,3-diphenoxy-",2.0270649796798272
+"Benzoic acid, 4-(3-(4-(1,1-dimethylethyl)phenoxy)-2-hydroxypropoxy)-",2.1544406200096615
+"4-Piperidinecarboxylic acid, 1-(3-cyano-3,3-diphenylpropyl)-4-phenyl-, ethyl ester (9CI)",3.2877784489113266
+"4-Piperidinecarboxylic acid, 1-(3-cyano-3,3-diphenylpropyl)-4-phenyl-",3.230294498859849
+"1-Piperidinebutanamide, 4-(4-chlorophenyl)-4-hydroxy-N,N-dimethyl-alpha,alpha-diphenyl-",3.111381831283161
+"2-Pyrrolidinone, 1-(8-quinolinyl)-",2.352758867855015
+"6-Hydroxy-1,3-benzoxathiol-2-one",1.9655111805983148
+"2-Propenoic acid, 3-(2-pyridinyl)-, 2-(4-(4-chlorophenyl)-1-piperazinyl)ethyl ester (9CI)",2.6595017922297495
+"1H-1,5-Benzodiazepine-1,5(2H)-diethanol, 3,4-dihydro-alpha,alpha'-bis(chloromethyl)-",2.4119954494862443
+"Bicyclo(3.1.1)hept-2-ene, mercapto-2,6,6-trimethyl-",1.9677958154378081
+"Bicyclo(3.1.1)hept-2-ene-2-methanol, 6,6-dimethyl-, acetate, (1S,5R)-",1.9895027804889693
+"Bicyclo(3.1.1)hept-2-ene-2-ethanol, 6,6-dimethyl-, acetate",1.8479823998231144
+"Bicyclo(3.1.1)hept-2-ene, 2,6,6-trimethyl-",1.595202430962464
+"Bicyclo(3.1.1)hept-2-ene-2-carboxaldehyde, 6,6-dimethyl-",1.8629063846313894
+"Bicyclo(3.1.1)hept-2-ene-2-ethanol, 6,6-dimethyl-",1.7790776790524343
+"p-Toluenesulfonamide, N-(5-isobutyl-1,3,4-thiadiazol-2-yl)-",2.257042312747673
+"Benzenesulfonamide, 4-amino-N-(5-methyl-1,3,4-thiadiazol-2-yl)-",1.9390681268298078
+"Benzenesulfonamide, 4-methoxy-N-(5-(2-methylpropyl)-1,3,4-thiadiazol-2-yl)- (9CI)",2.389797831508628
+"Benzenesulfonamide, N-(5-tert-butyl-1,3,4-thiadiazol-2-yl)-",2.451185751703579
+"Benzenesulfonamide, N-(5-tert-butyl-1,3,4-thiadiazol-2-yl)-p-methoxy-",2.4783777012733914
+"Benzenesulfonamide, 4-amino-N-(5-(1-methylethyl)-1,3,4-thiadiazol-2-yl)-",2.273036118814828
+"Benzenemethanol, alpha-((2-pyridinylamino)methyl)- (9CI)",2.3701664476152433
+"1H-Isoindole-1,3(2H)-dione, 2-((4-methylphenyl)thio)-",2.2415590178562774
+"Erythromycin, 9-(O-((2-methoxyethoxy)methyl)oxime), (9E)-",2.9497566247259366
+"2-Pyrrolidinone, 1-cyclohexyl-",1.8061147211559792
+"Ether, alpha-(bromomethyl)-p-cyclopentylbenzyl pentyl",3.1381577003014614
+"Ether, alpha-(bromomethyl)-p-cyclopentylbenzyl octyl",3.150971307453587
+"Ether, alpha-(bromomethyl)-p-cyclopentylbenzyl 2-ethylhexyl",3.126730411164697
+"Carbamic acid, methyl-, o-cyclopentylphenyl ester",3.1388195769509912
+"2-Propanol, 1-(2-cyclopentylphenoxy)-3-((1,1-dimethylethyl)amino)-, (S)-",2.4826976256640902
+"Cyclopentanecarboxylic acid, 1-phenyl-, 2-(2-(diethylamino)ethoxy)ethyl ester",2.7749504867763455
+"Ether, alpha-(bromomethyl)-p-cyclopentylbenzyl butyl",3.1392309935774327
+"Cyclopentanecarboxylic acid, 1-phenyl-, 2-(2-(dimethylamino)ethoxy) ethyl ester",2.6862970469258736
+"Pyridine, 3-(1-methyl-2-pyrrolidinyl)-, (S)- (9CI)",2.6301872947547222
+"4H-3,1-Benzoxazin-4-one, 2-phenyl-",1.9623305599497995
+"2,5-Methano-2H-indeno(1,2-b)oxirene, 2,3,4,5,6,7,7-heptachloro-1a,1b,5,5a,6,6a-hexahydro-, (1aalpha,1bbeta,2alpha,5alpha,5abeta,6beta,6aalpha)-",3.994065687032277
+"2,5-Methano-2H-indeno(1,2-b)oxirene, 2,3,4,5,6,6a,7,7-octachloro-1a,1b,5,5a,6,6a-hexahydro-",3.914570370199887
+"Thiazole, 2-amino-",2.3762098894246524
+"Ethanol, 2,2,2-trichloro-1-(2-thiazolylamino)-",2.2947208401692456
+"Thiazole, 4,5-dimethyl-",1.9988843258313864
+"Thiazole, 5-methoxy-2-methyl-",2.197709617250214
+"1,1-Ethenediamine, N-(2-(((2-((dimethylamino)methyl)-4-thiazolyl)methyl)thio)ethyl)-N'-methyl-2-nitro-",2.4777998765582807
+"Propanamide, N-(5-chloro-2-thiazolyl)- (9CI)",2.3389417511586044
+"Urea, 1-ethyl-3-(5-nitro-2-thiazolyl)-",2.3251111041081014
+"Thiazole, 2-nitro-",2.474900876551964
+"Propanimidamide, N'-(aminosulfonyl)-3-(((2-((diaminomethylene)amino)-4-thiazolyl)methyl)thio)-",2.2750118894037596
+"3(2H)-Pyridazinone, 4,5-dihydro-6-(2-(4-methoxyphenyl)-1H-benzimidazol-5-yl)-5-methyl-",2.5085255726240137
+"Cyclopropanepropionic acid, alpha-amino-2-methylene-, L-(+)-",1.9772284609250632
+"Benzenesulfenamide, 4-chloro-N-(((2,4-dimethylphenyl)imino)methyl)-N-methyl-",2.6954941523972336
+"Naphtho(2,3-b)-1,4-dithiin-2,3-dicarbonitrile, 5,10-dihydro-5,10-dioxo-",2.5835095010719726
+"4-Pyrimidinamine, 2-methyl-6-((3-pyridinylmethyl)thio)-, N-oxide",2.476083547561543
+"2-Pyrimidinamine, 4-methyl-6-((3-pyridinylmethyl)thio)-, N-oxide",2.6023526333274623
+"Pyrimidine, 4-((3-pyridinylmethyl)thio)-, N-oxide",2.4582955526067907
+"2(1H)-Pyridinone, 5-methyl-1-phenyl-",2.1552378553504092
+"2(1H)-Pyridone, 1-(m-aminophenyl)-",2.42654444464129
+"2H-Benzimidazole-2-thione, 5-chloro-1,3-dihydro- (9CI)",2.435771769185049
+"2H-Benzimidazole-2-thione, 1,3-dihydro-",2.490220596144062
+alpha-(Chloromethyl)-2-methyl-5-nitro-1H-imidazole-1-ethanol (9CI),2.147459086313596
+"1H-Imidazole-1-ethanol, 2-methyl-5-nitro-",1.8942402966463696
+"Phosphonamidothioic chloride, N,N-dimethyl-P-imidazol-1-yl-",2.973918409502649
+"1,2-Propanediol, 3-(2-nitro-1H-imidazol-1-yl)-, (9CI)",2.167481014993078
+"1-Imidazolecarboxylic acid, 2,4,5-tribromo-, butyl ester",2.5784933434442
+"1H-Imidazole, 2,4,5-tribromo-",2.6307190391273587
+1H-Imidazole,2.0003490759661116
+"1H-Imidazole, 4-methyl-",2.261420799841126
+"Imidazole, 4(or 5)-bromo- (6CI,7CI)",2.422926823293431
+"1H-Imidazole-1-ethanol, alpha-(methoxymethyl)-2-nitro-",2.199843147583829
+"1H-Imidazole, 2,4,5-triiodo- (9CI)",2.5836606196241565
+"Guanidine, N''-cyano-N-methyl-N'-(2-(((5-methyl-1H-imidazol-4-yl)methyl)thio)ethyl)-",2.666121072429729
+"1H-Imidazole, 1-(2-(ethylsulfonyl)ethyl)-2-methyl-5-nitro-",2.248710163992158
+"1H-Imidazole, 2,4,5-trichloro-",2.4621412601822823
+"Thiourea, N-methyl-N'-(2-(((5-methyl-1H-imidazol-4-yl)methyl)thio)ethyl)-",2.779427751373702
+1-Methyl-5-nitro-1H-imidazole-2-methanol carbamate ester (9CI),2.2298150900887626
+"1H-Imidazole-4-carboxamide, 5-(3,3-bis(2-chloroethyl)-1-triazenyl)- (9CI)",3.2048517415372872
+"1H-Imidazole-1-carboxamide, 2,4,5-tribromo-N,N-dimethyl- (9CI)",2.7098221565014082
+"1H-Imidazole-4-carboxamide, 5-(3,3-dimethyl-1-triazenyl)-",2.8017637168789533
+4-Nitro-1H-imidazole (9CI),2.253665446737579
+"2H-1,2-Benzothiazine-3-carboxylic acid, 4-hydroxy-2-methyl-, ethyl ester, 1,1-dioxide",2.4782749026105124
+"1,2,4-Thiadiazole, 5-ethoxy-3-(trichloromethyl)-",2.5116097540294664
+"9H-Purin-6-amine, 9-(cyclopropylmethyl)-N,N-dimethyl-",2.489273613999077
+"1H-Purine-2,6-dione, 3,7-dihydro-1,3-dimethyl-7-(3-(methylphenylamino)propyl)-",2.6264838856335238
+"10H-Phenothiazine, 10-((1-methyl-3-pyrrolidinyl)methyl)-",3.0277991714133092
+"2-Piperidineacetic acid, alpha-phenyl-, methyl ester",2.586881547088215
+"Pyrimidine, 1,4,5,6-tetrahydro-1-methyl-2-(2-(2-thienyl)ethenyl)-, (E)- (9CI)",2.6618965933708383
+"Pyrrolidine, 1-((4-ethoxy(1,1'-biphenyl)-3-yl)methyl)-",2.983972336000781
+"(1,1'-Biphenyl)-4-ol, 3-(1-pyrrolidinylmethyl)-",3.1851357749744875
+"Pyrrolidine, 1-((4-methoxy(1,1'-biphenyl)-3-yl)methyl)-",3.192336125631134
+"Imidocarbonic acid, phosphonodithio-, cyclic methylene P,P-diethyl ester",4.460311803072135
+"(5alpha,6beta)-6-Azido-4,5-epoxy-17-methylmorphinan-3-ol",3.3436061864516753
+"Morphinan-6-ol, 4,5-epoxy-3-methoxy-17-methyl-, (5alpha,6alpha)-",2.976367562018896
+"Morphinan-3,14-diol, 6-azido-4,5-epoxy-17-methyl-, (5-alpha,6-beta)-",3.5854300106680226
+"Morphinan, 6-beta-azido-4,5-alpha-epoxy-3-methoxy-17-methyl-",3.302910421918103
+"2-Pyrrolidinone, 3-chloro-4-(chloromethyl)-1-(3-(trifluoromethyl)phenyl)-",2.7383843583801175
+"Phosphine, triphenyl-",2.3329337264704373
+"1H-Imidazol-2-amine, 4,5-dihydro-N-(2,6-dichlorophenyl)-1-(2-quinolinylcarbonyl)-",2.9297045467655325
+"1-Piperazinecarboxylic acid, 4-methyl-, (5-nitrofurfurylidene)hydrazide",2.7185118027799295
+"Phenol, 4,4'-methylenedi- (8CI)",2.0441424814449505
+"Phenol, 2,2'-methylenebis(4-chloro-",2.758638589912401
+"Benzeneacetic acid, 4-chloro-alpha-(4-chlorophenyl)- (9CI)",2.3803071391384005
+"Butanoic acid, 2-(4-((4-chlorophenyl)methyl)phenoxy)-2-methyl-, ethyl ester, (+-)-",2.378748784292579
+"Benzeneacetamide, N,N-dimethyl-alpha-phenyl- (9CI)",2.1544894842386477
+"Isocyanic acid, methylenedi-p-phenylene ester",1.9649970381648187
+"Ethanamine, 2-(((4-(butylthio)phenyl)phenylmethyl)thio)-N,N-dimethyl- (9CI)",2.8183450386247086
+"Benzeneacetonitrile, alpha-phenyl-",2.3249529504803044
+"Benzenamine, 4,4'-methylenebis-",2.4229859467880397
+"Benzene, 1,1'-methylenebis-",1.772464239585026
+"Benzenemethanol, 4-chloro-alpha-(4-chlorophenyl)-alpha-methyl- (9CI)",2.2995276277409973
+"Benzene, 1,1'-(2,2,2-trichloroethylidene)bis(4-chloro-",2.362000170555505
+"Benzeneacetamide, alpha-phenyl- (9CI)",2.231521786300881
+"Phenol, 4,4'-(1-methylethylidene)bis-",2.0835520747017204
+"Isocyanic acid, 4-(p-isocyanatobenzyl)-m-phenylene ester",1.9150837704036028
+"3,3-Dibromo-5,5-dichloro-2,2-dihydroxydiphenylmethane",3.1458877238293548
+"Benzene, 1,1'-methylenebis(4-chloro-",1.9797331854503852
+"2,4-Xylenol, 6,6'-butylidenebis-",2.592486067408118
+"Benzene, methyl(1-phenylethyl)-",1.9956116498849947
+"Benzeneacetamide, alpha-hydroxy-alpha-phenyl- (9CI)",2.225417474739243
+"Benzene, 1,1'-(2,2-dichloroethylidene)bis(4-ethyl-",2.3965593038845245
+"Benzene, dimethyl(1-phenylethyl)-",1.8940717197259354
+"Benzeneacetic acid, 4-chloro-alpha-(4-chlorophenyl)-alpha-hydroxy-, 1-methylethyl ester",2.26404283720397
+"Phenol, 4,4'-(2,2,2-trifluoro-1-(trifluoromethyl)ethylidene)bis-",2.5763438776188776
+"Propionamide, 2-(p-aminophenyl)-2-phenyl-",2.54509058990159
+"Benzenemethanol, alpha-ethyl-alpha-phenyl-3-(trifluoromethyl)- (9CI)",2.659564595825387
+"6-Oxa-3,9-dithia-2,4,7-triazadec-7-enoic acid, 5-oxo-2,4,8-trimethyl-, (1-methylethylidene)di-4,1-phenylene ester",3.4335568594984545
+"3-Heptanone, 6-(dimethylamino)-4,4-diphenyl-",2.7889274985287855
+"Phenol, 2,2'-methylenebis(3,5,6-trichloro-",2.9508903933855466
+"Benzenemethanol, 4-chloro-alpha-(4-chlorophenyl)-alpha-(trichloromethyl)-",2.443978677339568
+"Benzenemethanol, alpha-phenyl-",2.0250829174406944
+"Benzenemethanol, 4-chloro-alpha-(4-chlorophenyl)-alpha-(ethoxymethyl)- (9CI)",2.3452503679451566
+"Benzeneacetic acid, 4-bromo-alpha-(4-bromophenyl)-alpha-hydroxy-, 1-methylethyl ester",2.400078437169924
+"Benzene, 1,1'-(2,2,2-trichloroethylidene)bis(4-methoxy- (9CI)",2.4919277182402007
+"Butane, 1,1-bis(p-chlorophenyl)-2-nitro-",2.5618452250806705
+"Phenol, 4,4'-(1-methylethylidene)bis(2,6-dichloro-",2.63061464706325
+"Benzene, 1,1'-ethylidenebis(4-chloro-",2.0629491233633184
+"Phenol, 4-chloro-2-(phenylmethyl)-",2.592546223852123
+"Ethanamine, N,N-dimethyl-2-(2-(phenylmethyl)phenoxy)-",2.5315140274898686
+"Methane, di-p-tolyl-",1.7508201373589458
+"Benzeneacetic acid, 4-chloro-alpha-(4-chlorophenyl)-alpha-hydroxy-, ethyl ester",2.2524001944800354
+"Benzene, 1,1'-methylenebis(2,4,5-trimethyl- (9CI)",1.9128374852824925
+"Benzeneacetic acid, alpha-phenyl-",2.154174566926632
+"Methane, bis(p-chlorophenyl)-dichloro-",2.1774662151532596
+"Phosphorodithioic acid, S-((4-chlorophenyl)phenylmethyl) O,O-diethyl ester",3.6565878102013727
+"Aniline, 4,4'-methylenebis(2-chloro- (8CI)",2.356779698267368
+"Phenol, 2,2'-methylenebis(3,4,6-trichloro-",2.9113307186662474
+"Benzene, 1,1'-methylenebis(methyl- (9CI)",1.7508201373589458
+"Benzeneacetyl chloride, alpha-phenyl- (9CI)",2.231398087031605
+"Benzene, 1,1'-(2,2-dichloroethylidene)bis(4-chloro- (9CI)",2.363346348462
+"Phenol, 2,2'-methylenebis(4-methyl-6-nonyl-",2.4111351691001484
+"Benzenepropanaminium, gamma-(aminocarbonyl)-N-ethyl-N,N-dimethyl-gamma-phenyl- (9CI)",3.066436317960391
+"Benzene, chlorodimethyl(1-phenylethyl)-",2.0860216466230748
+"Benzeneacetic acid, alpha-ethoxy-alpha-phenyl- (9CI)",1.9676629117243614
+"Benzene, chloromethyl(1-phenylethyl)-",2.1887560511944217
+"Benzene, 1,1'-(2-nitropropylidene)bis(4-chloro-",2.5644726367732873
+"2,7-Naphthalenedisulfonic acid, 4-amino-5-(((4-methylphenyl)sulfonyl)oxy)- (9CI)",1.8175634154970524
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(2-methoxyphenyl)-1-piperazinyl)propyl)-",2.5563493251243328
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(2-ethoxyphenyl)-1-piperazinyl)propyl)-",2.5661629501987613
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-phenyl-1-piperazinyl)propyl)-",2.4998158528769556
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(4-(2,3-dimethylphenyl)-1-piperazinyl)-1-hydroxypropyl)-",2.809666977614028
+"3,5-Pyrazolidinedione, 1,2-diphenyl-4-(2-(phenylthio)ethyl)-",2.6686667370853656
+"Phenol, 2,2'-((1-methyl-1,2-ethanediyl)bis(nitrilomethylidyne))bis-",2.5648804181307945
+"Phosphoric acid, (7-chloro-bicyclo(3.2.0)hepta-2,6-dien-6-yl) dimethyl ester",3.2717049755823724
+"Pyrrole, 2,3-bis(p-methoxyphenyl)-5-methyl-",2.359353402810897
+"2-Cyclohexen-1-one, 2-(1-(ethoxyimino)butyl)-3-hydroxy-5-(tetrahydro-2H-thiopyran-3-yl)-",2.649741072093437
+"1,3-Indandione, 2-(p-chlorophenyl)-",2.7808895435211585
+"1H-Indene-1,3(2H)-dione, 2-phenyl-",2.6322166241484757
+"1H-Indene-1,3(2H)-dione, 2-(2,4,6-trimethylphenyl)-",2.6847096978660696
+"1H-Indene-1,3(2H)-dione, 2-(3,5-bis(1,1-dimethylethyl)phenyl)- (9CI)",2.5039524964177575
+"2-(alpha,alpha,alpha-Trifluoro-p-tolyl)indan-1,3-dione",2.8998918953558976
+"1H-Indene-1,3(2H)-dione, 2-(2,6-dichlorophenyl)-",2.844342725000602
+"5-Bromo-2-phenyl-1H-indene-1,3(2H)-dione",2.9604004665739763
+"1,3-Indandione, 4-bromo-2-phenyl-",2.854119322957021
+"1H-Indene-1,3(2H)-dione, 2-(2,6-dichlorophenyl)-4-methyl-",2.8093873720119236
+"Piperidine, 1-(1,1-dimethylethyl)-4,4-diphenyl-",2.6583703062930897
+alpha-Butyl-alpha-phenyl-1H-imidazole-1-propiononitrile,2.4750442963114114
+"1H-Imidazole, 1-(2-(2,4-dichlorophenyl)-2-(2-propenyloxy)ethyl)-, (+-)-",2.3398383196051613
+"1,3-Dithiolan-4-one, 5,5-dimethyl-2-((1-methylethyl)imino)-, O,O'-(thiobis((methylimino)carbonyl))dioxime",3.961321996528292
+"Cyclopentanecarbonitrile, 1-methyl-2-oxo-, O-(methylcarbamoyl)oxime",4.140549189514592
+"Cyclopentanone, 2-methyl-2-nitro-, O-(methylcarbamoyl)oxime",3.966655365069964
+"Benzamide, 4-chloro-N-(2-hydroxyethyl)-N-((3-methylbicyclo(2.2.1)hept-2-yl)methyl)- (9CI)",2.524239322854588
+"Oxetane, 3-(chloromethyl)-3-ethyl-",2.0187157478600906
+"Oxetane, 3,3-bis(chloromethyl)-",2.43150623001617
+"Oxetane, 3-(chloromethyl)-3-methyl-",1.9868304818240918
+"Yohimban-16-carboxylic acid, 11,17-dimethoxy-18-((1-oxo-3-(3,4,5-trimethoxyphenyl)-2-propenyl)oxy)-, methyl ester, (3beta,16beta,17alpha,18beta,20alpha)-",3.2646441000397886
+"(3S,3aS,4S,4aS,6S,8aR,8bR,11S)-6,11-dihydroxy-3-methyl-12-methylene-2-oxo-4a,6-ethano-3,8b-prop-1-enoperhydroindeno(1,2-b)furan-4-carboxylic acid",3.1730493693864004
+"3H-Pyrazol-3-one, 1,2-dihydro-2-(1-methyl-4-piperidinyl)-5-phenyl-4-(phenylmethyl)- (9CI)",2.7545240857256146
+"2,7-Epoxy-3,6-methanooxireno(b)naphthalene, 3,4,5,6,9,9-hexachloro-1a,2,2a,3,6,6a,7,7a-octahydro- (8CI)",4.070804491029178
+"1(2H)-Phthalazinone, hydrazone",2.6915720797092364
+"1(2H)-Phthalazinone, (1,3-dimethyl-2-butenylidene)hydrazone",2.520036875155501
+"Hydrazinecarboxylic acid, 2-(1-phthalazinyl)-, ethyl ester (9CI)",2.7513627996883137
+"9,10-Anthracenedione, 1,2-dihydroxy-5,8-bis((4-hydroxyphenyl)amino)- (9CI)",2.196745084219324
+"9,10-Anthracenedione, 1,4-bis((4-methylphenyl)amino)-",2.188477564094987
+"Butanoic acid, 2(or 3)-methyl-, 3-((3-(formylamino)-2-hydroxybenzoyl)amino)-8-hexyl-2,6-dimethyl-4,9-dioxo-1,5-dioxonan-7-yl ester, (2R-(2R*,3S*,6S*,7R*,8R*))-",2.8607759595948243
+"Pyrido(2,3-d)pyrimidine-6-carboxylic acid, 5,8-dihydro-8-ethyl-5-oxo-2-(1-piperazinyl)-",2.3309117930380974
+"1H-Pyrrole-2-acetamide, N-(2-((2,3-dimethylphenyl)amino)-2-oxoethyl)-1-methyl-5-(4-methylbenzoyl)-",2.51296260403441
+"1H-Pyrrole-2-acetamide, N-(2-((2-methoxyphenyl)amino)-2-oxoethyl)-1-methyl-5-(4-methylbenzoyl)-",2.5457596062376187
+"1H-Pyrrole-2-acetamide, N-(2-((2,5-dimethoxyphenyl)amino)-2-oxoethyl)-1-methyl-5-(4-methylbenzoyl)-",2.616245031254661
+"5-Benzoxazoleacetic acid, 2-(4-chlorophenyl)-alpha-methyl, (+-)-",2.7329103362630174
+"5-Benzoxazoleacetic acid, 2-(4-fluorophenyl)-alpha-methyl-, (S)-",2.8268273794967937
+Geldanamycin,3.0077830808749177
+"Carbonic acid, trithio-, cyclic ester with 2,3-quinoxalinedithiol",2.243370423882142
+"Isonicotinic acid, alpha-methylfurfurylidenehydrazide",2.3395171345061447
+"1,3-Propanediol, dibenzoate",1.6353449497227637
+"1H-Indazol-3-amine, 5-(trifluoromethyl)- (9CI)",2.420584514056663
+"1H-Indazole-3-acetic acid, 5-chloro-, ethyl ester",2.4243723796426337
+"1,3-Dithiolan-4-one, 5,5-dimethyl-, O-((methylamino)carbonyl)oxime",4.844011860400347
+"1,3-Dithiolan-4-one, O-((methylamino)carbonyl)oxime",4.000966893763798
+"1,3-Dithiolan-4-one, 5-methyl-, O-((methylamino)carbonyl)oxime",4.449699062506623
+"1,3-Dithiolan-4-one, 2,2-dimethyl-, O-((methylamino)carbonyl)oxime",4.471473445457511
+"1,3-Dithiolan-4-one, 2,2,5-trimethyl-, O-((methylamino)carbonyl)oxime",4.815856752646458
+"Piperidine, 1-(2-(4-(3-(4-methoxyphenyl)-2H-1-benzopyran-2-yl)phenoxy)ethyl)-",2.6878515535871754
+"Benzamide, N-(5-chloro-4-((4-chlorophenyl)cyanomethyl)-2-methylphenyl)-2-hydroxy-3,5-diiodo-",2.855908895442226
+"4,7-Methano-1H-indene, 1,2,3,4,5,6,7,8,8-nonachlor-2,3,3a,4,7,7a-hexahydro-, (1-alpha,2-beta,3-alpha,3a-alpha,4-beta,7-beta,7a-alpha)-",3.1342004936143675
+"4,7-Methano-1H-indene, 2,4,5,6,7,8,8-heptachloro-2,3,3a,4,7,7a-hexahydro-, (2alpha,3aalpha,4beta,7beta,7aalpha)-",2.6665648769196717
+"4,7-Methano-1H-indene, 1,2,4,5,6,7,8,8-octachloro-2,3,3a,4,7,7a-hexahydro-",2.912388329999289
+"4,7-Methanoindan, 1,4,5,6,7,8,8-heptachloro-3a,4,7,7a-tetrahydro-",2.8696297198818277
+"4,7-Methano-1H-indene, 2,2,4,5,6,7,8,8-octachloro-2,3,3a,4,7,7a-hexahydro- (9CI)",2.5866967185768495
+"3,5-Pyrazolidinedione, 4-benzyl-1,2-diphenyl-",2.6365145554874667
+"Dianemycin, 19-de((tetrahydro-5-methoxy-6-methyl-2H-pyran-2-yl)oxy)-15-((tetrahydro-5-methoxy-6-methyl-2H-pyran-2-yl)oxy)-, (15(2S,5S,6R))-",4.078795568209622
+"3,4-Pyrrolidinediol, 2-((4-methoxyphenyl)methyl)-, 3-acetate, (2S-(2alpha,3alpha,4beta))- (9CI)",2.414401330081345
+"2-Furanpropanoic acid, tetrahydro-alpha-(1-naphthalenylmethyl)-, 2-(diethylamino)ethyl ester",2.754531732424649
+"1,2-Diethyldiaziridine",2.4837199360997606
+"1H-4,9a-Ethanocyclohepta(c)pyran-7-carboxylic acid, 4a-(acetyloxy)-3-(4-carboxy-1,3-pentadienyl)3,4,4a,5,6,9-hexahydro-3-methyl-1-oxo-, 7-methyl ester, (3-alpha(1E,3E),4-alpha,4a-alpha,9a-alpha)-(-)- (9CI)",3.174251119030416
+"2,4-Pentadienoic acid, 5-(4a-(acetyloxyl)-3,4,4a,5,6,9-hexahydro-3,7-dimethyl-1-oxo-1H-4,9a-ethanocyclohepta(c)pyran-3-yl)-2-methyl-, (3-alpha(2E,4E),4-alpha,9a-alpha)-(-)- (9CI)",3.312102863033376
+"2,4-Imidazolidinedione, 5-ethyl-3-methyl-5-phenyl-",2.6285398489728604
+"2,4-Imidazolidinedione, 3-ethyl-5-phenyl-",2.230306828083971
+"Carbamic acid, (3-(pentyloxy)phenyl)-, 2-(1-pyrrolidinyl)cyclohexyl ester, trans-(+-)-",2.477752224473175
+"Piperidine, 4-(5H-dibenzo(a,d)cyclohepten-5-ylidene)-1-methyl-",2.788196733979326
+"Benzenamine, 2-((1,2,4-oxadiazol-3-ylmethyl)thio)-",2.3569858365214205
+"2(1H)-Pyrimidinone, 1-(2-hydroxyethyl)-4,6-dimethyl-",1.9263439498824764
+"4(1H)-Quinazolinone, 2,3-dihydro-1-(4-morpholinyacetyl)-3-phenyl -",2.466555716535165
+"Morpholine, 4-(3,4,5-trimethoxybenzoyl)-",2.4584639060442033
+"2H-Thieno(2,3e)(1,4)-diazepin-2-one, 5-(o-chlorophenyl)-7-ethyl-1,3-dihydro-1-methyl- (8CI)",2.2950385191717695
+"Isoxazolo(3,4-d)pyridazin-7(6H)-one, 3,4-dimethyl-6-phenyl-",2.242900517416513
+"Benzoic acid, 1,3-dithiolan-2-ylidenehydrazide",2.746074003578318
+"Pyridine, 3-(3,4-dihydro-2H-pyrrol-5-yl)- (9CI)",2.41815840390516
+"2-Pyridineacetamide, alpha-(2-(bis(1-methylethyl)amino)ethyl)-alpha-phenyl-",2.9490570075684466
+"Pyridine, 2-(p-chloro-alpha-(2-(dimethylamino)ethyl)benzyl)-",2.8972043485732364
+"3,5-Pyridinedicarboxylic acid, 1,4-dihydro-2,6-dimethyl-4-(3-nitrophenyl)-, methyl 2-(methyl(phenylmethyl)amino)ethyl ester",2.770587848782946
+"Oxirane, 2,2'-((1-methylethylidene)bis(4,1-phenyleneoxymethylene))bis-",2.3418476184498935
+"Benzenamine, 4,4'-(sulfonylbis(4,1-phenyleneoxy))bis-",2.2209027107396375
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N,N,N',N'-tetraethyl- (9CI)",2.349232770874917
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N,N-diethyl-N'-(1-methylethyl)- (9CI)",2.378205429203205
+"1,3,5-Triazine-2,4-diamine, N,N-diethyl-6-methoxy-N'-(1-methylethyl)- (9CI)",2.2530783102004683
+"1,3,5-Triazine-2,4-diamine, 6-methoxy-N,N'-bis(1-methylethyl)-",2.2128285697045875
+"1,3,5-Triazine, 2,4,6-tris(2-propenyloxy)-",2.5946982753851167
+"Phosphorodithioic acid, S-((4,6-diamino-1,3,5-triazin-2-yl)methyl) O,O-dimethyl ester",3.3362927915254774
+"1,3,5-Triazine-2,4-diamine, N-(3-methoxypropyl)-N'-(1-methylethyl)-6-(methylthio)- (9CI)",2.5438684394128273
+"1,3,5-Triazine-2,4-diamine, N,N'-bis(3-methoxypropyl)-6-(methylthio)-",2.5085397616738954
+"1,3,5-Triazine-2,4,6-triamine",2.280122585834195
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N,N'-bis(1-methylethyl)-",2.4589877282035615
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N-ethyl-N'-(1-methylpropyl)-",2.4121923130842724
+"1,3,5-Triazin-2-amine, 4-methoxy-N,6-dimethyl-",2.3884356870737995
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N,N,N'-triethyl-",2.4045469943557345
+"Propanenitrile, 2-((4-chloro-6-(ethylamino)-1,3,5-triazin-2-yl)amino)-2-methyl-",2.664800971202664
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N-(1,1-dimethylethyl)-N'-ethyl-",2.4556098850153902
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N-ethyl-N'-(1-methylethyl)-",2.4312340382861457
+"1,3,5-Triazine-2,4-diamine, N-ethyl-6-methoxy-N'-(1-methylpropyl)-",2.426603979059494
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N,N'-diethyl-",2.464916085421836
+"1,3,5-Triazine-2,4-diamine, N-(1,1-dimethylethyl)-N'-ethyl-6-methoxy-",2.3062193244058964
+"1,3,5-Triazine-2,4-diamine, N-ethyl-6-methoxy-N'-(1-methylethyl)- (9CI)",2.3616273684384135
+"1,3,5-Triazine-2,4-diamine, N,N'-diethyl-6-methoxy-",2.396074429971473
+"1,3,5-Triazine-2,4-diamine, N-(1,1-dimethylethyl)-N'-ethyl-6-(methylthio)- (9CI)",2.7357986116616235
+"1,3,5-Triazine-2,4-diamine, N-(1,2-dimethylpropyl)-N'-ethyl-6-(methylthio)- (9CI)",2.6913606189011157
+"1,3,5-Triazine-2,4-diamine, N-ethyl-N'-(1-methylethyl)-6-(methylthio)- (9CI)",2.786907819078388
+"1,3,5-Triazine-2,4-diamine, N,N'-diethyl-6-(methylthio)- (9CI)",2.7538978506536225
+"1,3,5-Triazine-2,4-diamine, N,N'-bis(1-methylethyl)-6-(ethylthio)- (9CI)",2.6199199091660903
+"1,3,5-Triazine, 2,4,6-trichloro-",2.2176171548112427
+"1,3,5-Triazine-2,4-diamine, 6-chloro-N-methyl-N'-(1-methylethyl)-",2.438881744274169
+"1,3,5-Triazine-2,4-diamine, 6-methoxy-N-methyl-N'-(1-methylethyl)- (9CI)",2.345638633711692
+"1,3,5-Triazine-2,4-diamine, N-methyl-N'-(1-methylethyl)-6-(methylthio)- (9CI)",2.619907550482929
+"s-Triazine, 2-azido-4-(isopropylamino)-6-(methylthio)-",2.7225011522902447
+"1,3,5-Triazine-2,4-diamine, N,N'-bis(1-methylethyl)-6-(methylthio)- (9CI)",2.686960675343096
+"Cyanamide, (4,6-bis((1-methylethyl)amino)-1,3,5-triazin-2-yl)methyl-",2.5242216560022586
+"1,3,5-Triazine-2,4,6-triamine, N,N,N',N',N'',N''-hexamethyl-",2.381469737649282
+"1,3,5-Triazine-2,4,6-triamine, N,N,N',N',N'',N''-hexachloro-",3.0491064381304507
+3-Hydroxy-5-(mercaptomethyl)-2-methyl-4-pyridinemethanol (9CI),2.1977957468984526
+"Guanidine, N-cyano-N'-4-pyridinyl-N''-(1,2,2-trimethylpropyl)-",2.796417582384881
+"Pyridine, 2-ethenyl-",2.3406295190053785
+"Pyridine, 4-ethenyl-",2.310219832049453
+"2-Pyridinecarboxylic acid, 5-butyl-",2.3068951714516435
+Pyridine,2.148607040704685
+"Acetamide, N-(6-chloro-5-nitro-2-pyridinyl)-",2.1771843362809054
+"Phosphoric acid, dimethyl 3,5,6-trichloro-2-pyridinyl ester",3.581847011570016
+"Guanidine, 1-tert-butyl-2-cyano-3-(3-pyridyl)-",2.600173126826303
+"Guanidine, N-cyano-N'-(1,1-dimethylpropyl)-N''-3-pyridinyl-",2.839164544666061
+"Pyridine, 2-chloro-3,5-dinitro-",2.759242757287196
+"Urea, 1-tert-pentyl-3-(3-pyridyl)-2-thio-",2.7564981205015724
+"Pyridine, 3,4-dimethyl-",2.107779334038956
+"2-Pyridinecarboxylic acid, 3,6-dichloro-",2.452182278773856
+"Phosphorothioic acid, O,O-dimethyl O-(3,5,6-trichloro-2-pyridinyl) ester",2.8520203595077063
+2-Methyl-3-hydroxy-4-formyl-5-hydroxymethylpyridine-5-calcium phosphate,2.5445965488435895
+"3,4-Pyridinedimethanol, 5-hydroxy-6-methyl-",1.7488998751088658
+3-Pyridinecarboxylic acid,2.293102583681137
+4-Pyridinecarboxylic acid,2.280187375105455
+"2-Pyridineacetamide, alpha-(2-(bis(1-methylethyl)amino)ethyl)-alpha-(2-methylpropyl)-, (+-)-",2.7688576647778627
+"2-Pyridinecarboxylic acid, 6-chloro- (9CI)",2.5384156965683866
+"Pyridine, 2,3,4,5,6-pentachloro-",2.5270628050833834
+N-Nitroso-N-methyl-3-aminopyridine,2.593467183133103
+"4-Pyridinamine, N-methyl-N-nitroso- (9CI)",2.6005977621033236
+"2-Pyridinamine, N-methyl-N-nitroso- (9CI)",2.6928276689704957
+"Pyridine, 2,4,6-trimethyl-",2.011229710652826
+"Pyridine, 2,4-dimethyl-",2.03949089854767
+"2-Pyridinamine, 4-methyl-",2.4448918787567506
+"Acetic acid, ((3,5,6-trichloro-2-pyridinyl)oxy)- (9CI)",2.6697515821862856
+"3,5-Pyridinedicarboxylic acid, 2-(difluoromethyl)-4-(2-methylpropyl)-6-(trifluoromethyl)-, dimethyl ester",2.810808311240198
+"Acetic acid, ((4-amino-3,5-dichloro-6-fluoro-2-pyridinyl)oxy)-, 1-methylheptyl ester",2.6256490430892834
+"Ketone, (methylsulfinyl)methyl 2-pyridyl (8CI)",2.370401870735636
+"Pyridine, 5-((3,7-dimethyl-2,6-octadienyl)oxy)-2-ethyl-, (E)-",2.0527641367836535
+"Acetamide, N-4-pyridinyl- (9CI)",1.9732716274618927
+"2-Pyridinecarboxylic acid, 2-acetylhydrazide (9CI)",2.300526724735085
+"2-Pyridinamine, 5-methyl-",2.4604550813266224
+"Ethanone, 1-(3-pyridinyl)-",2.164242577651475
+"Phosphorothioic acid, O,O-diethyl O-(3,5,6-trichloro-2-pyridinyl) ester",3.6802962942972277
+"Phosphorothioic acid, O,O-diethyl O-(6-fluoro-2-pyridyl) ester",4.069224297047096
+"Pyridine, 2,6-dimethyl-",2.1318056738621567
+"Acetic acid, ((4-amino-3,5-dichloro-6-fluoro-2-pyridinyl)oxy)-",2.4420466476358675
+"Pyridine, 3-methyl-",2.0765842322288757
+"Pyridine, 4-methyl-",2.1625748728346728
+"4-Pyridinol, 2,3,5-trichloro-",2.7639728984654965
+"Pyridine, 2,5-dimethyl-",1.9985498508347033
+"4-Pyridinamine, 3-methyl- (9CI)",2.3535282286470975
+"Pyridine, 5-ethenyl-2-methyl-",2.2027289059776742
+"4-Pyridinecarboxylic acid, 3-hydroxy-5-(hydroxymethyl)-2-methyl-",1.8614197314401415
+"Pyridine, 2-methyl-",2.2679389417483544
+3-Pyridinecarbonitrile,2.4988826319771933
+"3,5-Pyridinedicarboxylic acid, diisopropyl ester",2.3631366400860085
+"Carbamic acid, methyl-, 2,6-pyridinediyldimethylene ester",3.003529169294514
+"Pyridine, 4-((ethylnitrosamino)methyl)-",2.771226944516131
+"Pyridine, 2-amino-3-methyl-",2.4772149748672296
+3-Pyridinecarboxamide,2.1863187887616684
+"3-Pyridinecarboxamide, N-(2-(nitrooxy)ethyl)-",2.380237146877291
+"4-Pyridinol, 3,5-dichloro-2,6-dimethyl-",2.5213424313412984
+"Acetamide, 2-fluoro-N-(2-pyridyl)-",4.038880572408152
+"Pyridine, 2-(2-(methylamino)ethyl)-",2.62176406881334
+"Pyridine, 2,3,5-trichloro-4-(n-propylsulfonyl)-",2.437487806632418
+"Pyridine, 2-amino-6-chloro-5-nitro-",2.032778306527952
+4-Pyridineethanol,2.16117341150675
+2-(2-Pyridyl)ethanol,2.080219318542345
+"2-Pyridinecarboxylic acid, 4-amino-3,5,6-trichloro-",2.162726006039551
+"2,3-Pyridinedicarboxylic acid, 5-ethyl-",2.2333248711809226
+"4-Picoline, 2-chloro-6-methoxy-alpha,alpha,alpha-trichloro-",2.328285871584877
+"Pyridine, 2-amino-",2.5535016822279317
+"Pyridine, 4-amino-",2.4497703131788553
+"Pyridine, 3-(3,3-diethyl-1-triazenyl)- (9CI)",2.5854801999401493
+"Phosphoric acid, diethyl 3,5,6-trichloro-2-pyridinyl ester (9CI)",4.043678508221669
+"4-Pyridinecarboxylic acid, 2-(1-methylethyl)hydrazide",2.470107540272146
+"Pyridine, 3-(3,3-dimethyl-1-triazenyl)- (9CI)",2.805081766487327
+"Pyridine, 2-chloro-6-(trichloromethyl)-",2.3068482381654585
+"Acrylic acid, 2-(5'-ethylpyrid-2'-yl)ethyl ester",2.157017545752992
+"Pyridine, 5-ethyl-2-methyl-",2.1462428666217876
+"Pyridine, 2-ethenyl-5-ethyl- (9CI)",2.2846356937174788
+"Pyridine, 5-ethyl-2-hydroxyethyl-",2.198742480631327
+"Isonicotinimidic acid, 2-ethylthio-",3.0108406613779026
+"4-Pyridinecarboxylic acid, hydrazide",2.403461459013974
+"2,5-Pyridinedicarboxylic acid, dipropyl ester",2.1463495170466955
+"4-Pyridinamine, N,N-dimethyl-",2.2870593254360982
+"Ethanone, 1-(2-pyridinyl)-",2.2764799542607532
+"1,1-Ethenediamine, N-((6-chloro-3-pyridinyl)methyl)-N-ethyl-N'-methyl-2-nitro-, (1E)-",2.724252350747214
+"4-Pyridinecarbothioamide, 2-propyl- (9CI)",2.9683224897452614
+"Pyridine, 2,3,4,5-tetrachloro-6-(trichloromethyl)-",2.6067323914923497
+"1-Piperidineethanol, alpha-(5-phenyl-3-isoxazolyl)-",2.5289280317677405
+"Oxyacanthan, 6',12'-dimethoxy-2,2'-dimethyl-6,7-(methylenebis(oxy))- (9CI)",3.463325073454655
+"Carbamic acid, (5-(4-fluorobenzoyl)-1H-benzimidazol-2-yl)-, methyl ester",2.5988764799910937
+"1H-Indazole, 4,5,6,7-tetrahydro-3-(2-(4-morpholinyl)ethoxy)-",2.616588996632453
+"1H-1,2,4-Triazole, 1-((bis(4-fluorophenyl)methylsilyl)methyl)-",2.5142318131719796
+"Bicyclo(2.2.1)hept-5-ene, 2-(4-cyclohexenyl)-",1.6342611086734677
+"1H-Benzimidazole, 1,1',1''-phosphinylidynetris-",2.621602000539026
+"Isothiazolo(3,4-d)pyrimidine-4-one, 6-tert-butyl-3-isopropyl-",2.3377364021803997
+"Cyclohexanone, 2-methyl-2-nitro-, O-(methylcarbamoyl)oxime",3.871157536196489
+"Benzenesulfonamide, 4-amino-N-(5-methoxy-2-pyridimidinyl)- (9CI)",1.9126666832435248
+"Benzenesulfonamide, N-(5-(2-methoxyethoxy)-2-pyrimidinyl)-",2.1464054934223236
+"2,4,6,8-Tetramethyl-1,3,5,7-tetraoxacyclooctane",1.6284532582254059
+"2,8,9-Trioxa-5-aza-1-silabicyclo(3.3.3)undecane, 1-phenyl-",2.9969527570427075
+"2,8,9-Trioxa-5-aza-1-silabicyclo(3.3.3)undecane, 1-(p-chlorophenyl)-",3.250108864065399
+"2,8,9-Trioxa-5-aza-1-silabicyclo(3.3.3)undecane, 1-(m-chlorophenyl)-",3.0635132638224385
+"4a(4H)-Dibenzofurancarboxaldehyde, 1,5a,6,9,9a,9b-hexahydro-",2.0933355199249535
+"Nicotinic acid, 1,1,3,3-tetraester with 2-hydroxy-1,1,3,3-cyclohexanetetramethanol",2.8910061092082615
+"1H-Azepine, hexahydro-1-(2-ethoxy-2-phenyl-N-propylacetimidoyl)-",2.9368318074195394
+"1H-Azepine, hexahydro-1-(2-methoxy-2-phenyl-N-propylacetimidoyl)-",3.0192891138101854
+"(1,3)Dioxolo(4,5-j)pyrrolo(3,2,1-de)phenanthridinium, 4,5-dihydro-2-hydroxy- (9CI)",2.6263429395567153
+"1H-1,4-Diazepine, 1-(p-chloro-alpha-phenylbenzyl)hexahydro-4-methyl- (8CI)",2.855931708286467
+"1H-Imidazol-2-amine, 4,5-dihydro-1-benzoyl-N-(2,6-dichlorophenyl)-",2.9072847358403497
+"2-Piperidinemethanol, alpha,alpha-diphenyl-",2.5372255353760993
+"5H-Cyclooct(b)indole, 5-(3-(dimethylamino)propyl)-6,7,8,9,10,11-hexahydro-",2.72394691653702
+"Phosphinic amide, N,N-diethyl-P-imidazol-1-yl-P-phenyl-",3.201533909499686
+"1,6-Dioxaspiro(4.5)decane-7-butyric acid, 2-(5-ethyltetrahydro-5-(tetrahydro-3-methyl-5-(tetrahydro-6-hydroxy-6-(hydroxymethyl)-3,5-dimethyl-2H-pyran-2-yl)-2-furyl)-2-furyl)-9-hydroxy-beta-methoxy-alpha,gamma,2,8-tetramethyl-",3.825604398055141
+"2H-Imidazole-2-thione, 1,3-dihydro-1-methyl-",2.389186984677506
+"4,7-Methanoisobenzofuran-5(3H)-one, 1,3,4,6,7,8,8-heptachlorohexahydro-",3.853876196857198
+"1H-Inden-1-one, 3-(acetyloxy)-2-(2,4,6-trimethylphenyl)-",2.562899904086425
+"Hexanoic acid, 2-ethyl-, 1-oxo-2-(2,4,6-trimethylphenyl)-1H-inden-3-yl ester",2.7516502132238942
+"Carbonic acid, 1-methylethyl-, 1-oxo-2-(2,4,6-trimethylphenyl)-1H-inden-3-yl ester",2.6556544075455455
+"Propanoic acid, 2,2-dimethyl-, 1-oxo-2-(2,4,6-trimethylphenyl)-1H-inden-3-yl ester",2.846369227044741
+"Dodecanoic acid, 1-oxo-2-(2,4,6-trimethylphenyl)-1H-inden-3-yl ester",2.8668921939347505
+"alpha-L-talo-Oct-4-enofuranuronic acid, 1-(6-amino-9H-purin-9-yl)-3,6-anhydro-6-C-carboxy-1,5-dideoxy-",2.494714681132339
+"1,4-Oxathiin, 2,3-dihydro-5,6-diphenyl-",2.4782393383565213
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 4-(mercaptomethyl)-2-methoxy-delta(sup 2)-1,3,4-thiadiazolin-5-one",3.3026408298023155
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 2-ethoxy- 4-(mercaptomethyl)-delta(sup 2)-1,3,4-thiadiazolin-5-one",3.2969172315514124
+"2(1H)-Quinolinone, 3,4-dihydro-6-(4-(4-(2-chlorophenyl)-1-piperazinyl)butyl)-",2.715825485893853
+"2(1H)-Quinolinone, 3,4-dihydro-6-(4-(4-(3-chlorophenyl)-1-piperazinyl)-1-hydroxybutyl)-",2.870869786321138
+"2(1H)-Quinolinone, 3,4-dihydro-6-(4-(4-(2-ethoxyphenyl)-1-piperazinyl)butyl)-",2.6278200566987104
+"Piperazine, 1,4-di(D-glucosyl)-",2.1260281886211088
+"Acetamide, N-(2,2,6,6-tetramethyl-4-piperidinyl)-2-((2,2,6,6-tetramethyl-4-piperidinyl)amino)-",2.392795726701632
+"1(3H)-Isobenzofuranone, 3-propylidene-",1.9488155329169683
+"1(3H)-Isobenzofuranone, 3-butylidene-",1.9139407612547532
+"Pregna-1,4-diene-3,20-dione, 9-chloro-11-hydroxy-16-methyl-17,21-bis(1-oxopropoxy)-, (11beta,16beta)-",3.6291710310946526
+"Pregna-1,4-diene-3,20-dione, 7-chloro-11-hydroxy-16-methyl-17,21-bis(1-oxopropoxy)-, (7alpha,11beta,16alpha)-",3.425323900287302
+"Pregna-1,4-diene-3,20-dione, 6,9-difluoro-11-hydroxy-16-methyl-21-((1-oxopentyl)oxy)-, (6-alpha,11-beta,16-alpha)-",3.568795087684772
+"Pregna-1,4-diene-3,20-dione, 9-fluoro-11,17-dihydroxy-16-methyl-21-((1-oxohexadecyl)oxy)-, (11beta,16alpha)-",3.553491292114141
+"1,3,5-Triazin-2(1H)-one, tetrahydro-1,3-bis(hydroxymethyl)-5-ethyl-",1.9836918637084093
+"2,4(1H,3H)-Pyrimidinedione, 5-bromo-6-methyl-3-(1-methylethyl)- (9CI)",2.188961226362197
+"2,4(1H,3H)-Pyrimidinedione, 6-amino-3-methyl-1-(2-methyl-2-propenyl)- (9CI)",2.0719119537774766
+"2,4(1H,3H)-Pyrimidinedione, 5-(hydroxymethyl)-6-methyl- (9CI)",1.9439735402039084
+"2,4(1H,3H)-Pyrimidinedione, 5-(bis(2-chloroethyl)amino)-6-methyl-",2.843081246808012
+"1(2H)-Pyrimidinecarboxamide, 3,4-dihydro-2,4-dioxo-5-fluoro-N-hexyl-",2.222053082575255
+"Uracil, 1-allyl-6-amino-3-ethyl-",2.2931233432333156
+"2,4(1H,3H)-Pyrimidinedione, 5-(bis(2-chloroethyl)amino)-",2.9151549303136925
+"2,4(1H,3H)-Pyrimidinedione, 5-fluoro-",2.2477245783317663
+"2(1H)-Pyrimidinone, 4-hydroxy-6-methyl- (8CI)",1.8261986492864548
+"Uracil, 3-tert-butyl-5-chloro-6-methyl-",2.0511947368760173
+"2,4(1H,3H)-Pyrimidinedione, 5-bromo-6-methyl-3-(1-methylpropyl)-",2.1357840650155766
+"2-Penten-1-ol, 5-(2,3-dimethyltricyclo(2.2.1.0(sup 2,6))hept-3-yl)-2-methyl-, (R(Z))-",2.7848137662817556
+"Oxirane, 2,2'-(1,2-ethanediylbis(oxymethylene))bis-",2.059411226961254
+"Oxirane, 2,2'-(1,2-ethanediylbis(oxymethylene))bis(2-methyl- (9CI)",2.0200215287875714
+"Propanedioic acid, 1,3-dithiol-2-ylidene-, bis(1-methylethyl) ester",2.611181215532048
+"Benzo(a)phenazine, 7,12-dioxide",2.1766171796975895
+"Spiro(2-cyclohexene-1,2'(1'H)-cyclopenta(de)naphthacene)-9'-carboxamide, 7',7'a,8',11',11'a,12'-hexahydro-5',6',7'a,10',11'a,12'-hexahydroxy-3'-methoxy-2,6,6-trimethyl-7',8'-dioxo-, (2'alpha,7'abeta,11'abeta,12'beta)-(-)- (9CI)",3.122106137445209
+"Cyclohexanone, 2-sec-butyl- (7CI,8CI)",1.7070808019209571
+"Cyclohexanone, 2-methyl-",1.7172000288638227
+"Cyclohexanone, 5-methyl-2-(1-methylethyl)-, (2R,5S)-rel-",1.653805992622295
+"Cychohexanecarbonitrile, 1,3,3-trimethyl-5-oxo-",2.531986164042009
+Cyclohexanone,1.8233926332366501
+"Cyclohexanone, 4-(1,1-dimethylethyl)-",1.6966274520330138
+"Cyclohexanone, 4-(1,1-dimethylpropyl)-",1.7719738534778604
+"Cyclohexanone, 4-methyl-",1.7021319483675004
+"Pyrimidine, 4-methoxy-2-(5-methoxy-3-methyl-1H-pyrazol-1-yl)-6-methyl-",2.4250281549832877
+"7-Oxabicyclo(2.2.1)heptane, 1-methyl-4-(1-methylethyl)-",1.8715024156781737
+"7-Oxabicyclo(2.2.1)heptane-2,3-dicarboxylic acid",1.648044509332302
+"Urea, N-(5,6,7,8-tetrahydrocarbaz-1-yl)-",2.5482216633277477
+"Acetamide, N-(5,6,7,8-tetrahydrocarbazol-1-yl)-",2.318815879809238
+"1H-Carbazole, 2,3,4,9-tetrahydro- (9CI)",2.3512184649310996
+"Phosphorochloridic acid, cyclic 1,3-dimethyltrimethylene ester",2.9047858604384547
+"Phosphorochloridic acid, cyclic 2-ethyl-1-propyltrimethylene ester",2.8482121197951638
+"1H-Indene, 3a,4,7,7a-tetrahydro-",1.7268413548941433
+"3-(3,5-Dichlorophenyl)-1,5-dimethyl-3-azabicyclo(3.1.0)hexane-2,4-dione",2.66176292791737
+"1-Piperazineethanol, 4-(3-(5H-dibenz(b,f)azepin-5-yl)propyl)-",2.577565683765469
+"1H-Pyrrole-2-acetic acid, 1-methyl-5-(4-methylbenzoyl)-, 2-(2-(4-methyl-1-piperazinyl)-2-oxoethyl)hydrazide",2.978807880119299
+"(1,1'-Biphenyl)-4-amine",2.4482892734651527
+"2,4'-Biphenyldiamine",2.390766966259427
+"(1,1'-Biphenyl)-4-acetic acid, 2-fluoro-alpha-methyl-, (+-)-",2.797757381662654
+"1,1'-Biphenyl, hexabromo-",2.4976954550154917
+"4-Biphenylacetic acid, 2'-fluoro-alpha-methyl-",2.8199974303028865
+"Biphenyl, 4-octyl- (6CI,7CI,8CI)",1.876170708480812
+"(1,1'-Biphenyl)-4-acetic acid, 2-fluoro-alpha-methyl-, 4-(nitrooxy)butyl ester",2.802074279369284
+"(1,1'-Biphenyl)-4-acetic acid, 2-fluoroethyl ester",3.0170818302483036
+"Salicylamide, N,N-dimethyl-3-phenyl-",2.3394593421393255
+"(1,1'-Biphenyl)-2,2'-diol, 5,5'-dichloro-3,3'-dinitro-",2.544720823624011
+"4-Biphenylacetic acid, ethyl ester",1.9146243579399573
+"(1,1'-Biphenyl)-4-acetic acid",2.2153932131352323
+"1,1'-Biphenyl, (1-methylethyl)-",1.7661704131260119
+"1-Triazene, 1-(1,1'-biphenyl)-4-yl-3,3-dimethyl- (9CI)",2.6270030498185735
+"(1,1'-Biphenyl)-2,2'-diol, 3,3',5,5'-tetrabromo-, mono(dihydrogen phosphate), monohydrate",2.479593981741313
+"(1,1'-Biphenyl)-4-butanoic acid, gamma-oxo-",2.081550032826427
+"(1,1'-Biphenyl)-4-acetic acid, alpha-2-butenyl-",2.3184681004451733
+"2-Buten-2-one, 4-(1,1'-biphenyl)-4-yl-, (E)-",1.9635019833290361
+"(1,1'-Biphenyl)-4-ol, 3-((dimethylamino)methyl)-",2.84443482265567
+"(1,1'-Biphenyl)-2,2'-dicarboxaldehyde (9CI)",2.0239815847364584
+"2-Biphenylcarboxylic acid, 2'-hydroxymethyl-",2.1751104527046423
+"(1,1'-Biphenyl)-3-carboxylic acid, 2',4'-difluoro-4-hydroxy-",2.3703211123691377
+"Acetanilide, 2-fluoro-4'-phenyl-",3.24170049749734
+Flufenisal,2.470032583989918
+"(1,1'-Biphenyl)-4-ol, 3-amino-",2.5121557756116113
+"(1,1'-Biphenyl)-4,4'-diamine, 3,3'-dimethoxy-",2.4028030058470247
+"1,1'-Biphenyl, 4-nitro-",2.2008532883255705
+"1,1'-Biphenyl, 2-nitro- (9CI)",2.4227373086130135
+"Thiourea, N,N''-(1,1'-biphenyl)-4,4'-diylbis-",3.2771650716271425
+"(1,1-Biphenyl)-4-propanoic acid, 2'-fluoro-beta-methyl-",2.536713669723214
+"Benzidine, 2-nitro-",2.247656024401764
+"Acetamide, N-(4'-amino(1,1'-biphenyl)-4-yl)- (9CI)",2.2047559209651477
+"1,1'-Biphenyl",1.8850129624073362
+"(1,1'-Biphenyl)-4-acetic acid, 2-fluoro-alpha-methyl-, 1-(acetyloxy)ethyl ester",2.519007194722194
+"1,1'-Biphenyl, 4-methyl-",1.7486101987720333
+"Biphenyldiol, octachloro-",2.7337512778398945
+"2-Butanone, 4-(1,1'-biphenyl)-4-yl)-",2.010192858525496
+"Benzamide, 2-(beta-hydroxyethoxy)-N-methyl-5-phenyl-",2.5154040738063332
+"(1,1'-Biphenyl)-2-amine",2.2815301928939085
+"(1,1'-Biphenyl)-4-butanoic acid, 2'-chloro-alpha-methylene-gamma-oxo-",2.378558888289249
+"(1,1'-Biphenyl)-4-carbonitrile, 4'-octyl-",2.368138616535844
+"(1,1'-Biphenyl)-4-ol, 3-((diethylamino)methyl)-",3.075782171079229
+Biphenyl-2-yl methyl ether,2.004106290788462
+"(1,1'-Biphenyl)-4-butanoic acid, 2',4'-difluoro-alpha-methyl-gamma-oxo-",2.5663624729459853
+"4-Biphenylacetic acid, 2'-fluoro-",2.4706676099893707
+"(1,1'-Biphenyl)-4,4'-diol",2.0868078638509546
+"Biphenyl, 4-isopropyl-",1.7661704131260119
+"(1,1'-Biphenyl)-4,4'-diamine",2.5628210621193874
+"2,4(1H,3H)-Quinazolinedione, 3-(2-hydroxyethyl)-1-(m-(trifluoromethyl)phenyl)-",2.4228564656856206
+"2,4(1H,3H)Quinazolinedione, 3-ethyl-1-(3-(trifluoromethyl)phenyl)-",2.357504955412209
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 3-(mercaptomethyl)oxazolo(4,5-b)pyridin-2(3H)-thione",3.5015721939631823
+"Pyrrolidine, 1-(2-ethoxy-2-phenylacetamido)-",2.6467841432913164
+"Benzo(c)phenanthridine, 4b,5,6,10b,11,12-hexahydro-5-methyl-, trans-",2.6850430791405087
+"1H-Purine-2,6-dione, 3,7-dihydro-1,3-dimethyl-7-(1,3-dithiolan-2-ylmethyl)-",2.851810808950387
+"2H-Benzimidazol-2-one, 1,3-dihydro-1-(3-(4-(diphenylmethyl)-1-piperazinyl)propyl)-",2.984159119657816
+"2H-Pyran, 3,6-dihydro-4-methyl-2-(2-methylpropenyl)- (7CI)",1.8925240731576518
+"Benzeneacetic acid, alpha-methyl-4-(2-thiazolyloxy)-, stereoisomer",2.853863312120068
+"2H-1-Benzopyran-2-one, 4-hydroxy-3-(1,2,3,4-tetrahydro-3-(4-((4-(trifluoromethyl)phenyl)methoxy)phenyl)-1-naphthalenyl)-",3.904632621259432
+"2-Oxazolidinone, 3-(((5-nitro-2-furanyl)methylene)amino)-",2.5964018200335426
+"Nonanoic acid, 9-((3-methyl-1-oxo-4-(tetrahydro-3,4-dihydroxy-5-((3-(2-hydroxy-1-methylpropyl)oxiranyl)methyl)-2H-pyran-2-yl)-2-butenyl)oxy)-, (2S-(2alpha(E),3beta,4beta,5alpha(2R*,3R*(1R*,2R*))))-",2.5246920972731575
+"4H-Imidazo(1,5-a)(1,4)benzodiazepine, 8-chloro-6-(2-fluorophenyl)-1-methyl-",2.3784117816772894
+"2-Oxazoline-4-methanol, 2-(dichloromethyl)-alpha-(p-nitrophenyl)-, D-threo-",2.3979018423046474
+"5-Norbornene-2,3-dimethanol, 1,4,5,6,7,7-hexachloro-, cyclic sulfate",3.5262967801773955
+"Propanamide, N-(1-(4-(4-fluorophenyl)-4-oxobutyl)decahydro-4-quinolinyl)-N-phenyl-, (4-alpha,4a-beta,8a-alpha)-",2.9807889176197433
+"Cyclohexanol, 4-(((2-amino-3,5-dibromophenyl)methyl)amino)-, trans- (9CI)",2.6906311894926884
+"Propanenitrile, 3-(ethyl(3-methyl-4-((6-(methylsulfonyl)-2-benzothiazolyl)azo)phenyl)amino)-",2.5164161105336786
+"1(6H)-Pyridazineacetamide, 3-methyl-N-alpha-methylphenethyl-6-oxo-",2.235969267061352
+"1(6H)-Pyridazineacetamide, N-allyl-3-methyl-N-alpha-methylphenethyl-6-oxo-",2.587928727086426
+"Ether, bis(3,4-epoxybutyl)",2.021732702358624
+"Pregna-1,4-diene-3,20-dione, 11beta,17,21-trihydroxy-, 21-(4-(p-(bis(2-chloroethyl)amino)phenyl)butyrate) (8CI)",3.6717174926787495
+1-(2-Tetrahydrofurfuryloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester,2.6809985462302732
+"1,3-Cyclohexadiene, 1-methyl-4-(1-methylethyl)-",1.5272364985634366
+"1,3-Cyclohexadiene, 2-methyl-5-(1-methylethyl)-",1.7054998788649143
+"2,4-Imidazolidinedione, 5,5-diphenyl-1-(phenylsulfonyl)- (9CI)",2.772301179638356
+"2,6-Piperidinedione, 4-(2-hydroxy-2-(5-hydroxy-3,5-dimethyl-2-oxocyclohexyl)ethyl)- (VAN) (9CI)",2.482420876935044
+"2,6-Piperidinedione, 4-(2-(3,5-dimethyl-2-oxocyclohexyl)-2-hydroxyethyl)-, (1S-(1alpha(S*),3alpha,5beta))-",2.370101145613237
+"2,6-Piperidinedione, 4-(2-(5-(acetyloxy)-3,5-dimethyl-2-oxocyclohexyl)-2-hydroxyethyl)-, (1S-(1alpha(S*),3alpha,5alpha))- (9CI)",2.5552838226679633
+"Benzamide, N-(5-(2-(10H-phenothiazin-10-yl)ethyl)-1,3,4-thiodiazol-2-yl)-",2.7457076499562723
+"1H-Tetrazole, 5-(o-(alpha,alpha,alpha-trifluoro-m-toluidino)phenyl)-",2.5767815458079766
+"3-Pyridinecarboxylic acid, 1,4-dihydro-5-((cyclopropylamino)carbonyl)-2,6-dimethyl-4-(2-nitrophenyl)-, octyl ester",3.1442265034550787
+Leucomycin A6,3.446411201968696
+"7-(Formylmethyl)-4,10-dihydroxy-5-methoxy-9,16-dimethyl-2-oxooxacyclohexadeca-11,13-dien-6-yl 3,6-dideoxy-4-O-(2,6-dideoxy-3-C-methyl-alpha-L-ribo-hexopyranosyl)-3-(dimethylamino)-beta-D-glucopyranoside 4',4''-dipropionate (ester)",3.514280256302225
+"2',6'-Acetoxylidide, 2-chloro-N-(2-ethylenedioxyethyl)-",2.389885229820014
+"2(3H)-Furanone, dihydro-5-methyl-",1.4383192459327594
+"2(3H)-Furanone, dihydro-5-butyl-",1.5275228974574497
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with dihydro-3-mercapto-2(3H)-furanone",3.764702172293272
+"Phosphorothioic acid, O,O-diethyl ester, S-ester with dihydro-3-mercapto-2(3H)-furanone",3.956017005234493
+"D-Glucuronic acid, gamma-lactone",1.548806376441093
+"2(3H)-Furanone, dihydro-",1.6222932761465885
+"2(3H)-Furanone, dihydro-5-pentyl-",1.5079501462578675
+"Undecanoic acid, 4-hydroxy-, gamma-lactone",1.4856385709368474
+"2H-1,3-Benzoxazin-2-one, 3,4-dihydro-",2.3751419289890086
+Not Available,2.3604947561907617
+"Phosphoric acid, 2-chloro-5-(1,2-dibromoethyl)cyclohexyl bis(2-chloroethyl) ester",3.11290213174615
+"Phosphoric acid, 2-chloro-4-(1,2-dibromoethyl)cyclohexyl bis(2-chloroethyl) ester",3.2361835020413876
+"Cyclohexane, 1,2-dibromo-4-(1,2-dibromoethyl)-",2.7783802063281526
+"Cyclohex-1,2-ylenediamine",2.1609575128113194
+"Cyclohexanamine, N-(2-ethylhexyl)- (9CI)",2.3752059248192436
+"Cyclohex-1,3-ylenediamine",2.1409092362487447
+"Cyclohexylamine, N-methyl-N-tributoxysilyl-",1.7181502866474432
+"Pentanoic acid, 4-amino-5-((4,4-dimethylcyclohexyl)amino)-5-oxo-, (S)-",2.2036033349691793
+"Cyclohexanemethanol, alpha-methyl-",1.776901841260432
+"Cyclohexaneacetic acid, 2-propenyl ester",2.0148964038955683
+"Cyclohexanepropanoic acid, 2-propenyl ester",2.022062376450105
+"Cyclohexanamine, N,N-dimethyl-",2.290042925187092
+"Cyclohexanemethylamine, N,N-dimethyl- (6CI,7CI,8CI)",2.2848323615178963
+"Cyclohexanol, 5-methyl-2-(1-methylethenyl)-",1.6671120037321394
+"Succinic acid, monocyclohexyl ester",1.5676588585349915
+"Cyclohexanol, 1-amino-3-aminomethyl-3,5,5-trimethyl-",2.2489398678275876
+Cyclohexanecarbonitrile,2.200223868366172
+"Carbamic acid, methyl-, p-menth-3-yl ester, (1R,3R,4S)-",2.53793350074296
+Cyclohexane,1.4040533446627195
+"1,3-Cyclohexanebis(methylamine) (8CI)",2.3058560893580005
+"Phosphorothioic acid, O-cyclohexyl O,S-dimethyl ester",3.6869596050426368
+"Cyclohexanecarboxylic acid, methyl ester",1.542696566346001
+Cyclohexanecarboxylic acid,1.5740443508146247
+"Cyclohexane, 1,4-bis(isocyanatomethyl)-",2.0483319271706026
+"Cyclohexanamine, N-methyl-N-nitroso- (9CI)",2.3570067858298827
+"Cyclohexanol, 1-ethynyl-2-(1-methylpropyl)-, acetate",2.000784976152987
+"Cyclohexanol, 4-(1,1-dimethylethyl)-",1.7519921796030928
+"Phosphonic acid, 1-(butylamino)cyclohexyl-, dibutyl ester",2.634321200217423
+"Cyclohexanol, 1-ethynyl-",2.0774126845176104
+"Cyclohexanamine, N-butyl-",2.4154953968889523
+"Cyclohexanol, 4-(1,1-dimethylethyl)-, acetate",1.7005012842330238
+"Acetic acid, cyclohexyl ester",1.5546789072270433
+"Acetic acid, cyclohexylethyl ester",1.4906139536082506
+"Phosphorothioic acid, O,O-dimethyl O-p-menth-8-en-1-yl ester",3.046869283903178
+"Phosphorothioic acid, O,O-dimethyl O-p-menth-3-yl ester",2.84690514340769
+1-Hydroxy-1-cyclohexanecarbonitrile,2.153130022318754
+"Urea, (1-methylcyclohexyl)-",2.181528873086639
+"Ethanol, 2-(cyclohexylamino)-",2.1496338872313965
+"Glycine, N-((1-methyl-4-(4-methylpentyl)cyclohexyl)carbonyl)-, cis-",2.046880102753538
+"Cyclohexanecarboxaldehyde, 3,3,5-trimethyl-",1.6799002321989769
+"Cyclohexanol, 3,3,5-trimethyl-",1.7452176486986317
+"Urea, N'-cyclohexyl-N-(2-fluoroethyl)-N-nitroso- (9CI)",3.459177628591406
+Cyclohexanol,1.817948154111734
+"Propanoic acid, 2-((2-cyclohexylethyl)hydrazono)-",2.296952031719168
+"3,4-Dideoxy-4-((2-hydroxy-1-(hydroxymethyl)ethyl)amino)-2-C-(hydroxymethyl)-D-epi-inositol",1.6181593733738011
+"Cyclohexanol, 5-methyl-2-(1-methylethyl)-, acetate (8CI)",1.5500517127995885
+"1,3-Cyclohexanediamine, 4-methyl- (8CI,9CI)",2.2013663241595243
+"Cyclohexanemethanamine, 4-amino-alpha,alpha,4-trimethyl-",2.156373758062883
+"Peroxide, (3,3,5-trimethylcyclohexylidene)bis((1,1-dimethylethyl)",2.483550072998825
+"1-Butanesulfonamide, N-cyclohexyl-",1.9380189256690639
+"Cyclohexaneethanamine, N,alpha-dimethyl-, (+-)",2.6069176316366613
+"Cyclohexanecarbamic acid, N-ethylthio-, S-ethyl ester",2.206249004532612
+"Cyclohexanecarbamic acid, thio-, S-ethyl ester",2.2511187569088715
+"Cyclohexanamine, N-methyl-",2.322333174629658
+"Cyclohexanemethylamine, N-methyl-",2.3517030951775633
+"Cyclohexanol, 1-ethynyl-, carbamate",2.134266572556599
+"Carbamic acid, cyclohexyl ester",1.886320925965031
+"Ethanol, 2-cyclohexyl-",1.633185649443061
+"Cyclohexaneacrylic acid, beta-methyl-",1.7434123099893974
+2-Ethoxycyclohexan-1-ol,1.6214114252075693
+"Ethanol, 2,2'-(cyclohexylimino)bis-",1.9232214223327002
+"Cyclohexanol, 5-methyl-2-(1-methylethyl)-, (1alpha,2beta,5alpha)-",1.6321670584197387
+"Cyclohexanol, 4-(1-methylethyl)-",1.7010421048588902
+"Cyclohexanol, 2-(1,1-dimethylethyl)-, acetate",1.714191979556618
+"Phosphorothioic acid, O-cyclohexyl O,O-dimethyl ester",3.0770190686760155
+N-Cyclohexylsulphamic acid,1.8961237667853221
+"2-Propenoic acid, cyclohexyl ester",1.6919453409793839
+"Cyclohex-1,4-ylenedimethanol",1.9060422620187976
+"Phosphoramidic acid, 2-propenyl-, cyclohexyl-2,2-dichloroethenyl ester",3.119849610221744
+"Cyclohexylamine, 2,6-diethyl- (8CI)",2.2344383026886354
+Cyclohexanamine,2.3156665301461423
+"Cyclohexanecarboxylic acid, 4-(aminomethyl)-, trans-",1.6343527073334418
+"Cyclohex-1,4-ylenebis(methylamine)",2.489719660853061
+"Cyclohexane, 1,2,3,4,5,6-hexachloro-, (1alpha,2alpha,3beta,4alpha,5alpha,6beta)-",2.2033573400359705
+"Cyclohexanamine, N-ethyl-",2.4434124867943634
+"Isocyanic acid, methylene(3,5,5-trimethyl-3,1-cyclohexylene) ester",2.2382734124800714
+"Cyclohexaneacetic acid, alpha-ethyl-1-hydroxy-",1.7630629547174272
+Cyclohexanesulfonamide,1.821499269951867
+"Urea, N-(2-chloroethyl)-N'-cyclohexyl-N-nitroso-",2.900102269349473
+"Cyclohexanecarboxylic acid, ethyl ester",1.506129583335631
+"Cyclohexane-1,2-dicarboxylic acid, diethyl ester",1.5660538162828659
+"2-Benzofurancarboxamide, 5-(1-piperidinylmethyl)- (9CI)",2.73015469618175
+"Phosphorothioic acid, O,O'-(dithiodi-4,1-phenylene) O,O,O',O'-tetramethyl ester",2.9228617759531885
+"Maleic anhydride, dihydroxy-, bis(phenylacetate)",2.0068222415240804
+"4(1H)-Pyridinone, 3-hydroxy-2-methyl-1-(2-propenyl)-",2.3658155534471916
+"4(1H)-Pyridone, 3-hydroxy-1,2-dimethyl- (8CI)",2.2150637634002495
+"Pyrido(2,3-d)pyrimidine-2,4-diamine, 5-methyl-6-(1-methylpropyl)- (9CI)",2.6154899243543652
+"Ibogamine, 12-methoxy-",2.9063830175069283
+"Naphtho(2,3-c)furan-1(3H)-one, 9-(1,3-benzodioxol-5-yl)-4-((3,4-di-O-methyl-D-xylopyranosyl)oxy)-6,7-dimethoxy-",2.835251281324262
+"o-1,4-Menthadiene",1.475674311197714
+"1,4-Cyclohexadiene, 1-methyl-4-(1-methylethyl)-",1.6522481739432746
+"1H-Indole-3-acetic acid, 1-(4-chlorobenzoyl)-5-methoxy-2-methyl-2-((2-carboxyphenoxy)carbonyl)phenyl ester",3.3236633148046266
+"Acetic acid, (4-hydroxy-2-oxo-2H-1-benzopyran-3-yl)(4-oxo-4H-1-benzopyran-3-yl)-, ethyl ester",3.016717167677562
+"Cyclopentene, 3,3'-oxybis- (9CI)",2.095654512370987
+"1-Indanmethanol, 5-cyclohexyl-, (+-)-",2.2843946633285146
+"1-Indancarboxylic acid, 6-amino-5-cyclohexyl-, (+-)-",2.5696347978819354
+"1-Indanmethanol, 5-cyclohexyl-, (-)-",2.2843946633285146
+"1-Indanmethanol, 5-cyclohexyl-, (+)-",2.2843946633285146
+"1H-Indene-1-carboxylic acid, 6-chloro-5-cyclohexyl-2,3-dihydro- (9CI)",2.8202349205585184
+"1H-Indene-1-carboxylic acid, 5-cyclohexyl-2,3-dihydro-, (S)-",2.5340210398652547
+"1-Indancarboxylic acid, 5-cyclohexyl-6-hydroxy-, (+-)-",2.714926369384627
+"1-Indancarboxylic acid, 5-cyclohexyl-, methyl ester, (+-)-",2.4226628058749715
+"1-Indancarboxylic acid, 5-cyclohexyl-, methyl ester, (-)-",2.4226628058749715
+"1-Indancarboxylic acid, 5-cyclohexyl-, ethyl ester, (+-)-",2.3338169984233446
+"Urea, N-cyclohexyl-N'-2-pyridinyl-",2.096045200182052
+"1,8-Naphthyridine-3-carboxylic acid, 1-ethyl-1,4-dihydro-7-methyl-4-oxo-",2.499672421359285
+"2-Oxabicyclo(2.2.2)octane, 1,3,3-trimethyl-",1.7926090888997581
+"2H-1,4-Benzoxazin-3-(4H)-one, 2,2-bis(p-hydroxyphenyl)-, diacetate",2.6605342757865085
+"1,4-Oxathiin-3-carboxamide, 5,6-dihydro-2-methyl-N-phenyl-",2.2730816781197904
+"Acetic acid, (3-phenyl-1,2,4-thiadiazol-5-yl)thio-",2.250541239895931
+"1-Pyrrolidineacetamide, N-(2,6-dimethylphenyl)-2-oxo-",2.2459280440407388
+"Pyrano(3,4-b)indole-1-acetic acid, 1,3,4,9-tetrahydro-1,8-diethyl-",2.387908812740751
+"Pyrano(3,4-b)indole-1-acetic acid, 1,3,4,9-tetrahydro-1-propyl-",2.253017105251554
+"4-Cyclopentene-1,3-dione, 4,5-dichloro-2-(dichloromethylene)-",2.5007993746433828
+"Cevane-3,4,6,7,14,15,16,20-octol, 4,9-epoxy-, 6,7-diacetate 3-(2-hydroxy-2-methylbutanoate) 15-(2-methylbutanoate), (3beta(S),4alpha,6alpha,7alpha,15alpha(R),16beta)- (9CI)",4.164181746158197
+"Cevane-3-beta,4-beta,7-alpha,14,15-alpha,16-beta,20-heptol, 4,9-epoxy-, 15-((+)-2-hydroxy-2-methylbutyrate) 3-((-)-2-methylbutyrate)",4.0182986720488305
+"2-Pyrimidinamine, N-(2,6-dichlorophenyl)-",2.4490606513507767
+"4H-Dibenzo(de,g)quinoline, 5,6,6a,7-tetrahydro-1,2,9,10-tetramethoxy-6-methyl-, (S)- (9CI)",3.0392056834146546
+"4H-Dibenzo(de,g)quinoline, 5,6,6a,7-tetrahydro-1,2-dimethoxy-6-methyl-, (R)- (9CI)",2.9222655060308047
+"Benzenesulfonamide, 4-amino-5-chloro-N-((1-ethyl-2-pyrrolidinyl)methyl)-2-methoxy-",2.477102139628215
+"Butyric acid, 2-methyl-, 9-ester with 9,10-dihydro-9,10-dihydroxy-8,8-dimethyl-2H,8H-benzo(1,2-b:3,4-b')dipyran-2-one-acetate",2.915658744813887
+"Crotonic acid, 3-methyl-, 9-ester with 9,10-dihydro-9,10-dihydroxy-8,8-dimethyl-2H,8H-benzo(1,2-b:3,4-b')-dipyran-2-one acetate",2.9329919600887298
+"Butyric acid, 2-hydroxy-2-methyl-, 4-ester with 1,2,3,3a-beta,4,6a-beta,7,7a-alpha,10,11,11a,11b-alpha-dodecahydro-1-alpha,2-alpha,4-beta,10-alpha,11-beta-pentahydroxy-3-alpha,8,11a-beta-trimethyl-5H-1,11c-beta-(epoxymethano)phenanthro(10,1-bc)pyran-5-one",3.517434322637148
+"5H-Dibenz(b,f)azepine-5-carboxamide",2.044869467314504
+"5,8-Epoxy-1,4-methanonaphthalene, 1,2,3,4,10,10-hexachloro-1,4,4a,5,8,8a-hexahydro- (9CI)",3.3419040004282685
+"Phenothiazine, 3-methoxy-10-(1-methyl-3-piperidyl)-",2.87714421971583
+"1H-Dibenzo(3,4:6,7)cyclohepta(1,2-c)pyridine, 2,3,4,9-tetrahydro-2-methyl-",2.5201575970972554
+"Dibenzo(f,h)pyrrolo(1,2-b)isoquinoline, 9,11,12,13,13a,14-hexahydro-2,3,5,6-tetramethoxy-, (R)- (9CI)",2.799159231616049
+"4H-3,1-Benzoxazin-2-amine, 6-chloro-N-ethyl-4-methyl-4-phenyl- (9CI)",2.870368172507837
+4-Pteridinamine (9CI),2.2530902661155627
+"Urea, (1-ethylcyclopentyl)-",2.2723687520823845
+"Cyclopentane-1,3-disulphonyl difluoride",2.667603454762962
+Cyclopentane,1.4174789654442974
+"1,3-Cyclopentanedicarboxylic acid",1.7262470730955641
+"Cyclopentane, tetrachloro-",2.305155629298662
+"Prosta-5,13-dien-1-oic acid, 9,11,15-trihydroxy-, (5Z,9alpha,11alpha,13E,15S)-",2.7183677210783843
+"Urea, (1-methylcyclopentyl)-",2.112330516115072
+"1,3-Cyclopentanedicarboxylic acid, dibutyl ester",1.7144839682516142
+1-Aminocyclopentane-1-carboxylic acid,1.6880113664109184
+5-(Hydroxymethyl)-3-(3-methylphenyl)-2-oxazolidinone,2.252438592988226
+"2,1,3-Benzothiadiazol-4-amine, 5-chloro-N-(4,5-dihydro-1H-imidazol-2-yl)-",2.8758616322501105
+2-Cyclohexyl cyclohexanone,1.814506886755138
+"1-Butanone, 1-(10-(3-morpholinopropyl)phenothiazin-2-yl)-",2.804306531434988
+"Ketone, methyl 10-(3-morpholinopropyl)phenothiazin-2-yl",2.736302379835408
+"10H-Phenothiazine, 10-(3-(4-morpholinyl)propyl)-",2.7476901371805633
+"3-Quinolinecarboxylic acid, 1,4-dihydro-1-cyclopropyl-7-(4-ethyl-1-piperazinyl)-6-fluoro-4-oxo-",2.8443135922472953
+"Benzeneacetic acid, alpha-(hydroxymethyl)-, 8-methyl-8-azabicyclo(3.2.1)oct-3-yl ester, endo-(+-)-",2.494050133031345
+"1-Butanone, 4-(4-(4-chlorophenyl)-4-hydroxy-1-piperidinyl)-1-(4-fluorophenyl)-",2.8807207114741162
+"Decanoic acid, 4-(4-chlorophenyl)-1-(4-(4-fluorophenyl)-4-oxobutyl)-4-piperidinyl ester",3.021010541808514
+"1-Butanone, 1-(4-fluorophenyl)-4-(4-hydroxy-4-(3-(trifluoromethyl)phenyl)-1-piperidinyl)-",3.2716415593383124
+"1-Butanone, 4-(4-(4-bromophenyl)-4-hydroxy-1-piperidinyl)-1-(4-fluorophenyl)-",2.9745579765074277
+"Cyclohexanecarboxylic acid, 2,2-dimethyl-4,6-dioxo-5-(1-((2-propenyloxy)amino)butylidene)-, methyl ester",2.780188151142279
+"Theobromine, 1-(3-(4-(3,4-dichlorophenyl)-1-piperazinyl)propyl)-",2.8649113069919787
+"1H-Pyrrole-2-acetic acid, 1-methyl-5-(4-methylbenzoyl)-",2.6754918860234946
+"Propanoic acid, 2-(4-chlorophenoxy)-2-methyl-, 3,4-dihydro-2,5,7,8-tetramethyl-2-(4,8,12-trimethyltridecyl)-2H-1-benzopyran-6-yl ester, (2R(4R,8R))-",3.1102913560772394
+"Phosphonic acid, ((4-(2-benzothiazolyl)phenyl)methyl)-, diethyl ester",3.321696745326944
+"Benzothiazole, 5-amino-2-phenyl-",2.354360741762652
+"1H-Naphtho(2,1-b)pyran-1-one, dodecahydro-5-(acetyloxy)-3-ethenyl-3,4a,7,7,10a-pentamethyl-6,10,10b-trihydroxy-, (3R-(3-alpha,4a-beta,5-beta,6-beta,6a-alpha,10-alpha,10a-beta,10b-alpha))-",3.3452530258578066
+Bromofenoxim,3.0324013697474377
+"1,6-Hexanediamine, N,N'-bis(2,2,6,6-tetramethyl-4-piperidinyl)-",2.326167186652289
+"(7,7'-Bi-4aH-xanthene)-4a,4'a-dicarboxylic acid, 2,2',3,3',4,4',9,9'-octahydro-1,1',4,4',8,8'-hexahydroxy-3,3'-dimethyl-9,9'-dioxo-, dimethyl ester, (3S-(3-alpha,4-beta,4a-beta,7(3'R,4'S,4'aS)))",3.024876559532626
+"2-Furaldehyde, 5-nitro-, 4,4-diethyl-3-thiosemicarbazone",2.9551244582395886
+"2-Furancarboxylic acid, methyl ester",2.2087098347015495
+"2-Furaldehyde, 5-nitro-, 4,4-dimethyl-3-thiosemicarbazone",2.8814031363699835
+"2-Furoic acid, 5-tert-butyl-, 2,2,2-trichloroethyl ester",2.121159591292892
+"2-Furancarboxaldehyde, 5-(hydroxymethyl)-",2.1184872368504872
+"2-Furanpropanoic acid, 2-methylpropyl ester",1.9967638118212871
+"2-Furancarbamic acid, ethyl ester",2.4299652206114097
+Furfuryl alcohol,2.073473085899585
+"Acetamide, N-(2-methoxycarbonylfuryl)-",2.0644833326914847
+"Glycine, N,N-dipentyl-, 2-(5-nitrofurfurylidene)hydrazide",2.826991437861176
+2-Furancarboxaldehyde,2.147933994454278
+"2-Furancarbamic acid, propyl ester",2.458847391444628
+"1,1-Ethenediamine, N-(2-(((5-((dimethylamino)methyl)-2-furanyl)methyl)thio)ethyl)-N'-methyl-2-nitro-",2.5838953055285576
+"Glycine, N-isobutyl-, 2-(5-nitrofurfurylidene)hydrazide",2.7186318143937998
+"Glycine, N,N-dipropyl-, 2-(5-nitrofurfurylidene)hydrazide",2.737017188841561
+"2-Propenal, 3-(2-furanyl)-2-methyl-",2.1170594046012363
+"Furan, dimethyl-",1.820298811608896
+"Hydrazinecarboxamide, 2-((5-nitro-2-furanyl)methylene)-",2.4797952657707922
+"2-Furancarboxaldehyde, 5-methyl-",1.946415138331222
+"2-Furoic acid, 2,2,2-tribromoethyl ester",2.4291479283765223
+"2-Furancarbamic acid, t-pentyl ester",2.580078083761042
+"2-Furoic acid, 2,2,2-trichloroethyl ester",2.4390768750487313
+"Glycine, N,N-diisobutyl-, 2-(5-nitrofurfurylidene)hydrazide",2.807017194740962
+"1-Piperazineethanol, 4-(3-(2-chlorophenothiazin-10-yl)propyl)-, sulfoxide",2.85267319302571
+"1,4-Oxathian-3-one, 2,2-dimethyl-, O-((methylamino)carbonyl)oxime, syn-",4.645174723928464
+"1,4-Oxathian-3-one, 2-methyl-, O-((methylamino)carbonyl)oxime, syn-",4.232534198478405
+"1,4-Oxathiolan-3-one, O-((methylamino)carbonyl)oxime, (Z)-",4.031836078428698
+"1,4-Oxathian-3-one, 2-ethyl-, O-((methylamino)carbonyl)oxime, syn-",4.081964926153601
+"4-Methyl-1-piperazinecarboxylic acid ester with 6-(5-chloro-2-pyridyl)-6,7-dihydro-7-hydroxy-5H-pyrrolo(3,4-b)pyrazin-5-one",2.7240627809894304
+"2(1H)-Quinolinone, 3,4-dihydro-6-(3-(3,6-dihydro-4-(4-methylphenyl)-1(2H)-pyridinyl)-1-propenyl)-",2.766172959988407
+"Methanone, (1-methyl-2-(1-methylethyl)-1H-indol-3-yl)-3-pyridinyl-",2.502883994796618
+"2H,5H-1,3-Oxazino(5,6-c)(1,2)benzothiazine-2,4(3H)-dione, 5-methyl-3-(2-pyridinyl)-, 6,6-dioxide",2.444687798826092
+"1H-Imidazol-4-amine, 2,5-dihydro-2,2,5,5-tetrakis(trifluoromethyl)-",2.9583278129113753
+"Pyridazine, 3,6-dichloro-4-(2-chloro-1,1-dimethylethyl)-",2.569467637961945
+"Acetamide, 2-((6-chloro-3-pyridazinyl)thio)-N,N-diethyl-",2.7215641845089324
+"Hydrazinecarboxylic acid, 2-(6-(ethyl(2-hydroxypropyl)amino)-3-pyridazinyl)-, ethyl ester",2.6478945872387927
+"4-Pyridazinethiol, 3-amino-6-methyl-",2.6959284236900265
+"2-Thiazoline, 2-((cyclohexylmethyl)amino)-",2.894379059219541
+"Morphinan-6-ol, 7,8-didehydro-4,5-epoxy-3-ethoxy-17-methyl-, (5-alpha,6-alpha)- (9CI)",3.0022333219371093
+"Morphinan-3,6-diol, 7,8-didehydro-4,5-epoxy-17-methyl-, (5alpha,6alpha)-",2.9613914821964284
+"Morphinan-6-ol, 7,8-didehydro-4,5-epoxy-3-methoxy-17-methyl-, (5-alpha,6-alpha)- (9CI)",2.9703758722646407
+"1,2-Benzisoxazol-3-ol (8CI)",2.3458183251637754
+"Ormosanine, 16,17-didehydro-9-de-2-piperidinyl-, (7-alpha,9-alpha)-",2.734142966957633
+"1H-Cyclopenta(cd)phenalene-5,7(2H,6H)-dione, 6,6-dichloro-",2.4466887713778056
+"Phosphorothioic acid, O,O-diethyl O-(1-phenyl-1H-1,2,4-triazol-3-yl) ester",3.815371282562451
+"1H-1,2,4-Triazole, 1-phenyl-",2.4925483187804907
+"2,7-(Epoxypentadeca(1,11,13)trienimino)naphtho(2,1-b)furan-1,11(2H)-dione, 5,6,9,17,19,21-hexahydroxy-23-methoxy-2,4,12,16,18,20,22-heptamethyl-8-(N-(4-methyl-1-piperazinyl)formimidoyl)-, 21-acetate (8CI)",3.351941889887132
+"Aziridine, 1,1'-(1,3-phenylenedicarbonyl)bis(2-methyl-",2.814921727938313
+"Indole-3-methanol, alpha-((dimethylamino)methyl)-1-ethyl-",2.726827589422143
+"Tryptophan, 5-hydroxy-, L-",2.370511666424453
+1H-Indole,2.36799880447415
+"2-Propanol, 1-(1H-indol-4-yloxy)-3-((1-methylethyl)amino)-",2.4336377023535096
+"1H-Indole-3-ethanamine, alpha-methyl- (9CI)",2.8251151299936357
+"Tryptophan, N-acetyl-, L-",2.2086608555630742
+"1H-Indole, 3-methyl-",2.232524345516579
+"Pyrrolidine, 1-(2-(4-(3,4-dihydro-7-methoxy-2,2-dimethyl-3-phenyl-2H-1-benzopyran-4-yl)phenoxy)ethyl)-, cis-",3.206830533879881
+"1,3-Oxathiolan-4-one, 2,5-dimethyl-, O-((methylamino)carbonyl)oxime",4.40020366303999
+"1,3-Oxathiolan-4-one, 5,5-dimethyl-, O-((methylamino)carbonyl)oxime, syn-",4.62115558993627
+"1,3-Oxathiolan-4-one, 5-propyl-, O-((methylamino)carbonyl)oxime, (Z)-",4.076257804456215
+"1,3-Oxathiolan-4-one, 5-(1-methylethyl)-, O-((methylamino)carbonyl)oxime (Z)-",4.068191041859273
+"1,3-Oxathiolan-4-one, O-((methylamino)carbonyl)oxime, syn-",4.1015061173779355
+"1,3-Oxathiolan-4-one, 2-methyl-, O-((methylamino)carbonyl)oxime, (Z)-",4.200370607581517
+"1,3-Oxathiolan-4-one, 2-ethyl-5-methyl-, O-((methylamino)carbonyl)oxime",4.216566760758007
+"1,3-Oxathiolan-4-one, 5-methyl-, O-((methylamino)carbonyl)oxime, (Z)-",4.268893831808808
+"1,3-Oxathiolan-4-one, 5-ethyl-2-methyl-, O-((methylamino)carbonyl)oxime",4.39535960240554
+"1,3-Oxathiolan-4-one, 5-methyl-, O-((acetylmethylamino)carbonyl)oxime, syn-",3.249313061288241
+"1,3-Oxathiolan-4-one, 5-methyl-, O-((ethylamino)carbonyl)oxime, (Z)-",3.4272862743220123
+"1,3-Oxathiolan-4-one, 2-methyl-, O-((methylamino)carbonyl)oxime, anti-",4.200370607581517
+"1,3-Oxathiolan-4-one, 2-ethyl-, O-((methylamino)carbonyl)oxime, (Z)-",3.9362438798598136
+"1,3-Oxathiolan-4-one, 5-ethyl-, O-((methylamino)carbonyl)oxime, (Z)-",4.1344336984604855
+"Piperazine, 1,4-bis(3,4,5-trimethoxybenzoyl)-",2.5522048525302976
+"Benzenesulfonamide, 4-amino-N-2-quinoxalinyl-",1.8094435474773398
+"1,3-Propanediol, 2-ethyl-2-(hydroxymethyl)-, cyclic phosphite (1:1)",2.386114947715016
+"2H-1,2-Benzothiazine-3-carboxamide, 4-hydroxy-2-methyl-N-2-pyridinyl-, 1,1-dioxide",2.741827169884254
+"Carbonic acid, ethyl 1-((2-methyl-3-((2-pyridinylamino)carbonyl)-2H-1,2-benzothiazin-4-yl)oxy)ethyl ester, S,S-dioxide",2.9236048501374023
+"Cyclopropanecarboxylic acid, 3-(2,2-dichloroethenyl)-2,2-dimethyl-, (pentafluorophenyl)methyl ester, (1R-trans)-",2.909777866989768
+"Cyclopropanecarboxylic acid, 3-(2-chloro-3,3,3-trifluoro-1-propenyl)-2,2-dimethyl-, (2,3,5,6-tetrafluoro-4-methylphenyl)methyl ester, (1-alpha,3-alpha(Z))-(+-)-",3.156781070247537
+"4-(methoxymethyl)benzyl (1RS)-cis,trans-2,2-dimethyl-3-(2-methylprop-1-enyl)cyclopropanecarboxylate",2.2596371243398123
+"Cyclopropanecarboxylic acid, 2,2-dimethyl-3-(2-methylpropenyl)-, p-(methoxymethyl)benzyl ester",2.2596371243398123
+"Cyclopropanecarboxylic acid, 2,2-dimethyl-3-(2-methyl-1-propenyl)-, (2,4-dimethylphenyl)methyl ester (VAN) (9CI)",2.0259178918918694
+"1,2-Benzisothiazol-3(2H)-one",2.3183009231724787
+"Benzene, 1,1'-(2,2-dichlorocyclopropylidene)bis(4-ethoxy-",2.718742234937234
+"Benzoic acid, 2-((7-chloro-4-quinolinyl)amino)-, 2,3-dihydroxypropyl ester",2.5409669441918474
+"Benzoic acid, 2-((8-(trifluoromethyl)-4-quinolinyl)amino)-, 2,3-dihydroxypropyl ester",2.78964799982539
+"2-Anthracenesulfonic acid, 1-amino-4-((3-((4,6-dichloro-1,3,5-triazin-2-yl)amino)-4-sulfophenyl)amino)-9,10-dihydro-9,10-dioxo-",2.0176304294875282
+"Carbamic acid, (4-phenyl-2-thiazolyl)-, 2,2,2-trichloroethyl ester",2.368963421153851
+"1,3,4-Thiadiazol-2-amine, N-(4-iodophenyl)-5-(2-(10H-phenothiazin-10-yl)ethyl)-",2.7360541613135467
+"1-Propanone, 1-(2,3-dihydro-2-methyl-5-benzofuranyl)-3-phenyl-",2.295447056179813
+"Benzamide, 2-iodo-N-phenyl- (9CI)",2.165955546610348
+"Benzamide, 3,5-dichloro-N-(3,4-dichlorophenyl)-2-hydroxy-",2.2299634331956795
+"Benzamide, 4-amino-N-(2-aminophenyl)-",2.2426812828513123
+"Benzamide, 5-butyl-2-hydroxy-N-(3-(trifluoromethyl)phenyl)-",2.519247914031832
+"beta-Alanine, N-(3-amino-2,4,6-triiodobenzoyl)-N-phenyl-",2.5018844242513936
+"Benzoic acid, 2-(((3-methylphenyl)amino)carbonyl)-",1.821655680506725
+"Benzamide, N-(3-(1-methylethoxy)phenyl)-2-(trifluoromethyl)-",2.397181029058866
+"Benzoic acid, 2-((phenylamino)carbonyl)-",1.8624002955093104
+"Benzamide, N-(3,4-dichlorophenyl)-N-((dimethylamino)carbonyl)-",2.200221423979193
+"Benzamide, 5-(aminosulfonyl)-4-chloro-N-(2,6-dimethylphenyl)-2-hydroxy-",2.201214415061423
+"Benzamide, 5-bromo-N-(4-bromophenyl)-2-hydroxy-",2.2113534443480964
+"Benzamide, 3,5-dibromo-N-(4-bromophenyl)-2-hydroxy-",2.126745623853417
+"Benzamide, 2-methyl-N-phenyl-",1.870721982331009
+"Propionic acid, 2-(N-(3-chloro-4-fluorophenyl)benzamido)-, methyl ester",2.386367645326808
+"Propionic acid, 2-(N-benzoyl-N-(3,4-dichlorophenyl))amino-, ethyl ester, (+-)-",2.141307699137192
+"Butyric acid, 4-(p-chloro-N-2,6-xylylbenzamido)-",2.512153813116773
+"Benzamide, 2-methyl-N-(3-(1-methylethoxy)phenyl)-",2.095969268146668
+"Benzamide, 2,3,5-trichloro-N-(3,5-dichloro-2-hydroxyphenyl)-6-hydroxy- (9CI)",2.3608818534573297
+"Benzamide, 2-hydroxy-N-(4-hydroxyphenyl)- (9CI)",2.093262100606041
+"Benzoic acid, 2,3,4,5-tetrachloro-6-(((2,3-dichlorophenyl)amino)carbonyl)-",2.343661422964474
+"3-Isoxazolecarboxylic acid, 5-methyl-, 2-(alpha-methylphenethyl)hydrazide",2.5270808369969986
+Benzoic acid 2-(alpha-methylbenzyl)hydrazide,2.4944658854303574
+2-Thiepanone,2.265415001170472
+"p-Phenylenediamine, N,N'-difurfurylidene-",2.5005438839350442
+"5H-Dibenzo(a,d)cycloheptatriene-5-carboxamide",2.2780538407505992
+"5H-Dibenzo(a,d)cycloheptene-5-propanamine, N-methyl-",2.7322895715699156
+"4-Pyridazinecarbonitrile, 3-((2-(4-morpholinyl)ethyl)amino)-6-phenyl-",2.704679258085295
+"Piperazine, 1-acetyl-4-(4-((2-(2,4-dichlorophenyl)-2-(1H-imidazol-1-ylmethyl)-1,3-dioxolan-4-yl)methoxy)phenyl)-, cis-",2.761393030351239
+"Pyrazole, 3,5-dimethyl-1-((trichloromethyl)thio)-",2.350373789429971
+"Pyrazole, 3-methyl-",2.1554994335687634
+"Pyrazole, 3-propyl-",2.288808248398842
+"Carbamic acid, dimethyl-, 3-methyl-1-(1-methylethyl)-1H-pyrazol-5-yl ester (9CI)",3.067776324805568
+"Carbamic acid, dimethyl-, 1-((dimethylamino)carbonyl)-5-methyl-1H-pyrazol-3-yl ester",3.2611256030616227
+1H-Pyrazole,2.1679523934162193
+"1H-Pyrazole-1-carboxamide, N-(6-chlorohexyl)-3-methyl-",2.34449603189036
+"Formamide, N-(3-methyl-1-pyrazolyl)-",1.9347923056196532
+"1H-Pyrazole, 3-chloro-5-methyl-4-nitro-",2.3038462183966604
+"Pyrazole, 3-butyl-",2.3057361252162503
+"Phosphorothioic acid, O,O-diethyl-O-(5-methyl-3-pyrazolyl) ester",4.046886311257896
+Not Available,2.6319969256809728
+"1H-Pyrazole, 4-chloro- (9CI)",2.3623053913086354
+"Pyrazole, 4-chloro-3-methyl-",2.433692194546796
+"1H-Pyrazole-1-methanol, 3-methyl-",2.180442127990868
+"Pyrazole, 1-((trichloromethyl)thio)-",2.3787956407643
+"Pyrazole-3-methanol, 4-chloro-alpha,alpha-diethyl-",2.4618447931705476
+"Pyrazole, 4-methyl-1-((trichloromethyl)thio)-",2.2884593698235927
+"1H-Pyrazole, 4-methyl-",2.125747576344873
+"7H-(1,3)Diazepino(2,1-a)isoindol-7-ol, 2,3,4,5-tetrahydro-7-(3,4-dichlorophenyl)-",2.9794992253752355
+"4H-1,3-Benzoxazin-4-one, 6-amino-2-(2-chloroethyl)-2,3-dihydro- (8CI)",2.652884507437571
+"4H-1,3-Benzoxazin-4-one, 2,3-dihydro-2-isopropyl-",2.2488672491752366
+"2H-1,3-Benzoxazin-4(3H)-one, 2-ethyl-",2.2382881676915067
+"2H-1,3-Benzoxazin-4(3H)-one, 6-amino-2-methyl-",2.2817822173918283
+"4H-1,3-Benzoxazin-4-one, 2-(2-chloroethyl)-2,3-dihydro-",2.589943157905792
+"2H-1,3-Benzoxazin-4(3H)-one, 6-amino-2-ethyl-",2.3353921426413002
+"4H-1,3-Benzoxazin-4-one, 2,3-dihydro-2-methyl-",2.2392497584470883
+"1H-Imidazole-2-methanol, alpha-(3-hydroxy-6-methoxy-2-(1,1-dimethylethyl)phenyl)-1-methyl-5-nitro-",2.5435149434336024
+"Cinnamic acid anhydride, o-hydroxy-",2.1375317616023883
+"Benzenepropanoic acid, 3,5-bis(1,1-dimethylethyl)-4-hydroxy-, thiodi-2,1-ethanediyl ester",2.633226377304163
+"1,3-Indandione, 2-(1-ethyl-4(1H)-pyridinylidene)-",2.7429880840511336
+"1,3-Indandione, 2-(1-(1-methylethyl)-4(1H)-pyridinylidene)-",2.643936764037035
+"1,3-Indandione, 2-(1-(2-methoxyethyl)-4(1H)-pyridinylidene)-",2.6301556892417706
+"2,4-Imidazolidinedione, 5,5-diphenyl-",2.280431013673936
+"1-Imidazolidinecarboxylic acid, 2,5-dioxo-4,4-diphenyl-, ethyl ester",2.6046464097197357
+"Hydantoin, 3-(2-(diethylamino)ethyl)-5,5-diphenyl-",2.9098067805739385
+"1H-1,2,4-Triazole, 1-benzyl-",2.3719405158484386
+"Benzenemethanamine, alpha-methyl-N-(1-phenylethyl)- (9CI)",2.3992175835962235
+"Benzenemethanamide, N-nitroso-N-(phenylmethyl)- (9CI)",2.553852308787435
+"Benzenemethanamine, N-(2-chloroethyl)-N-(phenylmethyl)-",2.8412528885007795
+"5,9,14,18-Anthrazinetetrone, 6,15-dihydro-",2.0415019795816334
+"4-Piperidinol, 1,3-dimethyl-4-phenyl-, propanoate (ester), cis-",2.616801748019211
+"1-Piperidinecarboxamide, 4-phenyl-",2.183370371445528
+"4-Piperidinecarboxylic acid, 1-methyl-4-phenyl-, ethyl ester",2.6372049795035517
+"Phenol, 3-(1,3-dimethyl-4-propyl-4-piperidinyl)-, trans-(+-)-",2.7544122648819505
+"2,4-Thiazolidinedione, 5-(3-ethoxy-4-(pentyloxy)phenyl)-",2.5947263282883464
+"Ethanone, 2-((4-(2,4-dichlorobenzoyl)-1,3-dimethyl-1H-pyrazol-5-yl)oxy)-1-phenyl-",2.6379574253419293
+"1,6-Hexanediamine, N,N'-bis(2-furanylmethylene)- (9CI)",2.5572471639648455
+"Spiro(benzofuran-2(3H),1'-cyclopropan)-3-one, 5-acetyl-",2.4261488200408845
+"1H-Pyrazolo(3,4-d)pyrimidine, 4-amino-",2.3809566163646614
+"Salicylamide, N-(1,2,3-trimethyl-3-pyrazolin-5-ylidene)-",2.3978231503478
+"5-Fluoro-1,3-bis(tetrahydro-2-furanyl)-2,4(1H,3H)-pyrimidinedione",2.2085854646924306
+"Benzamide, 4-amino-2-(benzyloxy)-5-chloro-N-(2-morpholinoethyl)-",2.5788741445094927
+"1H-Pyrrole-2,5-dione, 1-(4-methylphenyl)- (9CI)",2.116535382053462
+"1H-Pyrrole-2,5-dione, 1-(2-methylphenyl)- (9CI)",2.055693662479259
+"1H-Pyrrole-2,5-dione, 1-(4-chlorophenyl)- (9CI)",2.138185371476156
+"1H-Pyrrole-2,5-dione, 1-phenyl-",2.052118445227685
+"1-(4-Ethoxyphenyl)-1H-pyrrole-2,5-dione (9CI)",2.3061674783992934
+"1H-Pyrrole-2,5-dione, 1-(2-chlorophenyl)-",2.1275831169041752
+"Naphthalene-1,8-dicarboxylic anhydride",1.9835869125292056
+"1H,3H-Naphtho(1,8-cd)pyran-1,3-dione, 6-chloro-",2.0043181681705127
+"3-Isoxazolecarboxylic acid, 5-methyl-, 2-(phenylmethyl)hydrazide",2.3965912699754894
+"1-Piperidinecarbothioic acid, S-(1-methyl-1-phenylethyl) ester",2.397328078845516
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 2-(mercaptomethyl)-3(2H)-pyridazinone",3.7539239523204997
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O,O-dimethyl ester",3.5188947782270446
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 2-(mercaptomethyl)-3(2H)-pyridazinone",4.33850613675399
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-methyl ester",3.828277382923207
+"Phosphorodithioic acid, O,O-diisopropyl ester, S-ester with 2-(mercaptomethyl)-3(2H)-pyridazinone",3.7865311492176916
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-methyl O-propyl ester",3.6316949434897596
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 2-(mercaptomethyl)-6-methyl-3(2H)-pyridazinone",3.5554595388315477
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-methyl O-(1-methylethyl) ester",3.815119588762008
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 2-(mercaptomethyl)-6-methyl-3(2H)-pyridazinone",4.1395308772137325
+"Phosphoric acid, 1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl diethyl ester",4.414515566462052
+"Phosphorothioic acid, O-(1,6-dihydro-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.2998126871058835
+"Phosphorodithioic acid, O,O-diisopropyl ester, S-ester with 2-(mercaptomethyl)-6-methyl-3(2H)-pyridazinone",3.87079756199199
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-methyl O-(2-methylpropyl) ester",3.55232061724642
+"Phosphorothioic acid, O,O-diethyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-3(2H)-pyridazinone",4.449853589270765
+"Phosphorothioic acid, O-(1,6-dihydro-1-methyl-5-(methylthio)-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.280731774764089
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O,O-diethyl ester",4.193634139728198
+"Phosphorothioic acid, O,O-diethyl ester, S-ester with 2-(mercaptomethyl)-6-methyl-3(2H)-pyridazinone",4.423816005803419
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-propyl ester",3.919015240279374
+"Phosphorodithioic acid, S-((3-chloro-6-oxo-1(6H)-pyridazinyl)methyl) O,O-diethyl ester",4.207899611797892
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 6-ethyl-2-(mercaptomethyl)-3(2H)-pyridazinone",3.6353445812166867
+"Phosphorothioic acid, O-(1,6-dihydro-5-(ethylthio)-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.048479697677314
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethylO-(2-methylpropyl) ester",3.7287155849227434
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.363871404105056
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-3(2H)-pyridazinone",3.6466257464769947
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 6-ethyl-2-(mercaptomethyl)-3(2H)-pyridazinone",4.1767721912017235
+"Phosphoric acid, 1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl dipropyl ester",3.4675608662728443
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-(1-methylethyl) O-propyl ester",3.9215479606803543
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O,O-dipropyl ester",3.5637319330211894
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-(2-methylpropyl) O-propyl ester",3.2921940506341043
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl S-(1-methylethyl) ester",4.167584763844159
+"Phosphoric acid, 1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl bis(1-methylethyl) ester",4.057213512891254
+"Phosphorothioic acid, O-(1,6-dihydro-5-ethoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.104492841569884
+"Phosphorothioic acid, O,O-bis(1-methylethyl) O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) ester",3.9918605237160043
+"Phosphorodithioic acid, O,O-diisopropyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-3(2H)-pyridazinone",3.8173026139254076
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-(1-methylethyl) O-(2-methylpropyl) ester",3.6670960951133025
+"Phosphoramidothioic acid, (1-methylethyl)-, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-methyl ester",3.6357506088684746
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 6-bromo-2-(mercaptomethyl)-3(2H)-pyridazinone",3.5502435285897818
+"Phosphoric acid, bis(2-methylpropyl) 1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl ester",3.1935436627548044
+"Phosphorothioic acid, O,O-bis(2-methylpropyl) O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) ester",3.1908252481054604
+"Phosphonothioic acid, ethyl-, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4- pyridazinyl) O-ethyl ester",4.080116832130737
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 6-bromo-2-(mercaptomethyl)-3(2H)-pyridazinone",4.180687614702563
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-5-methyl-3(2H)-pyridazinone",3.4009512921208325
+"Phosphoramidothioic acid, (1-methylethyl)-, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl ester",3.9706673663120937
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-5-methyl-3(2H)-pyridazinone",3.9490925255906495
+"Phosphoramidic acid, dimethyl-, 1,6-dihydro-5-methoxy-1-methyl-6-oxo-4- pyridazinyl ethyl ester",4.24455602181279
+"Phosphorodithioic acid, O,O-diisopropyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-5-methyl-3(2H)-pyridazinone",3.716038713669718
+"Phosphorothioic acid, O-(5-chloro-1,6-dihydro-1-methyl-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.046213983923379
+"Phosphorothioic acid, O-(1,6-dihydro-1-ethyl-5-methoxy-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",4.156994785625481
+"Phosphorothioic acid, O,O-diethyl ester, S-ester with 6-chloro-2-(mercaptomethyl)-5-methyl-3(2H)-pyridazinone",4.223601350014876
+"Phosphorothioic acid, O-(2,3-dihydro-5-methoxy-2-methyl-3-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",3.9872468713402656
+"Phosphorothioic acid, O-(1-butyl-1,6-dihydro-5-methoxy-6-oxo-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",3.998741353181932
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) S-ethyl O-(1-methylethyl) ester",4.321059920419843
+"Phosphorothioic acid, O-(1,6-dihydro-5-methoxy-6-oxo-1-pentyl-4-pyridazinyl) O-ethyl O-(1-methylethyl) ester",3.8852550450377317
+"Phosphorothioic acid, O,O-diethyl ester, S-ester with 2-(mercaptomethyl)-3(2H)-pyridazinone",4.593115899671327
+"Phosphorodithioic acid, O-(1,6-dihydro-5-methoxy-1-methyl-6-oxo-4-pyridazinyl) O-ethyl S-propyl ester",3.820750896172931
+"Rifamycin SV, 3-((6-ethyl-1,4-diazabicyclo(4.4.0)decyl)iminomethyl)-",3.6123094852161146
+"Piperidine, 1-methyl-4-(9H-thioxanthen-9-ylidene)- (9CI)",2.904436602308072
+"Bicyclo(2.2.1)heptan-2-amine, N-ethyl-3-phenyl-",2.750454851927327
+"2,1,3-Benzothiadiazole, 4,5,7-trichloro-",2.3672276758527575
+"Phosphorodithioic acid, O,O-dimethyl ester, S-ester with 2-(mercaptomethyl)-6-phenyl-3(2H)-pyridazinone",3.570131534655747
+"3(2H)-Pyridazinone, 6-(3,5-dichloro-4-methylphenyl)-",2.4346429064302115
+"Phosphorodithioic acid, O,O-diethyl ester, S-ester with 2-(mercaptomethyl)-6-phenyl-3(2H)-pyridazinone",3.969298267867083
+"Phosphorodithioic acid, O,O-diisopropyl ester, S-ester with 2-(mercaptomethyl)-6-phenyl-3(2H)-pyridazinone",3.555543774466367
+"7-Benzofuranacetic acid, alpha-methyl-3-phenyl-, (+-)-",2.8439044502980315
+"2-Pyrazolin-5-one, 3-methyl-4-morpholinomethylene-1-phenyl-",2.551267666690859
+"3-Oxatricyclo(3.2.1.0(sup 2,4))octane-6-carboxylic acid, ethyl ester",1.9405199474123709
+"1-Aziridineacetamide, N,N'-1,8-octanediylbis- (9CI)",2.458862212146969
+"1-Hexanol, 2,3-epoxy-2-ethyl-",1.8311785780611238
+"Oxiranemethanamine, N,N-diethyl- (9CI)",2.234243614564715
+"2-Pentenal, 4,5-epoxy-",2.0509628373575657
+"Propane, 1,2-epoxy-2-methyl-",1.812974078301694
+"2-Propenoic acid, 2-methyl-, oxiranylmethyl ester",1.7276102066161805
+"Butane, 1,2-epoxy-4,4,4-trichloro-",2.170014876112378
+"Butane, 2,3-epoxy-2-methyl-",1.8470964055073484
+"Propane, 1,2-epoxy-3-((2-ethylhexyl)oxy)-",1.7852200951121255
+Diisobutylene oxide,1.8892911032961677
+"2-Propenoic acid, oxiranylmethyl ester",2.1036650714892926
+"1-Propanol, 2,3-epoxy-, nitrate",2.5202778410625344
+"Propane, 1,2-epoxy-3-methoxy-",1.5612382286338446
+"Butyric acid, 2,3-epoxy-, ethyl ester",1.9218967714535027
+"Oxirane, ((1,1-dimethylethoxy)methyl)-",1.8699459046915483
+"Propane, 1,2-epoxy-",1.7435358009505062
+"Ethanone, 1-(3,3-dimethyloxiranyl)- (9CI)",1.8628986945013832
+"1-Propanol, 2,3-epoxy-",1.8478810466251887
+"Propane, 1-chloro-2,3-epoxy-",2.5107282002954823
+"Propane, 1-(allyloxy)-2,3-epoxy- (8CI)",1.9485633539301894
+"Oxirane, ((1-methylethoxy)methyl)-",1.8431682935625584
+"Succinonitrile, 2,3-epoxy-, (-)-(E)-",2.616278709725229
+"Butane, 1,2-epoxy-",1.7236412762094715
+"Oxirane, 3-ethyl-2,2-dimethyl-",1.6785078164074925
+"Sorbic acid, glycidyl ester dimer",1.8071335433671791
+"Oxirane, 2,2-di-tert-pentyl-",1.8534318652763833
+"Silane, trimethoxy(3-(oxiranylmethoxy)propyl)-",1.5048557536626979
+"2-Butenedioic acid (E)-, butyl oxiranylmethyl ester (9CI)",1.8664150074615669
+"Butyric acid, 2,3-epoxy-, butyl ester",1.7960056110073914
+"Butane, 1,4-dichloro-2,3-epoxy-",2.434393286797262
+"9-Octadecenoic acid (Z)-, oxiranylmethyl ester (9CI)",1.5118627510560285
+"2-Butenedioic acid (E)-, ethyl oxiranylmethyl ester (9CI)",1.9216157701200944
+"Octadecanoic acid, 9,10-epoxy-, 2-ethylhexyl ester",1.525616627238885
+"Oxiraneoctanoic acid, 3-octyl-, 2-propenyl ester (9CI)",2.023314523932803
+"Propane, 1-butoxy-2,3-epoxy-",1.8467271289073774
+Ethylene oxide,1.9819586296374005
+"Hexanamide, 2,3-epoxy-2-ethyl-",2.1944231455081846
+"Oxirane, ((2-(ethenyloxy)ethoxy)methyl)- (9CI)",1.6871879486454375
+"Hexanedioic acid, bis((6-methyl-3-cyclohexen-1-yl)methyl) ester",1.9034877055768988
+"Hexanedioic acid, bis(3-cyclohexen-1-ylmethyl) ester",1.7564393349532967
+"Azulene, 1,4-dimethyl-7-(1-methylethyl)-",1.8764245621713052
+"1(3H)-Isobenzofuranone, 3-(3-furanyl)-3a,4,5,6-tetrahydro-3a,7-dimethyl-, (3R-cis)- (9CI)",2.6365696756238575
+"5H-Dibenzo(b,e)(1,4)diazepine, 8-chloro-11-(4-methyl-1-piperazinyl)-",2.768966522139278
+"Cyclopentene, 1,2,3,3,5,5-hexachloro-4-(dichloromethylene)-",2.944316703462259
+"Bufa-4,20,22-trienolide, 3-((6-deoxy-2,3-O-(1-methylethylidene)-alpha-L-mannopyranosyl)oxy)-14-hydroxy-, (3beta)-",3.9945519911108094
+"3H-Pyrazol-3-one, 5-(benzoyloxy)-1,2-dihydro-4-(3-oxobutyl)-1,2-diphenyl- (9CI)",2.3948010604987453
+"Benzoic acid, 3,4,5-trimethoxy-, ester with 4-butyl-1,2-diphenyl-3-hydroxy-3-pyrazolin-5-one",2.5045499139376246
+"Benzoic acid, 3,4,5-trimethoxy-, ester with 1,2-diphenyl-3-hydroxy-4-(3-oxobutyl)-3-pyrazolin-5-one",2.602772148257376
+"3H-Pyrazol-3-one, 5-(benzoyloxy)-1,2-dihydro-4-butyl-1,2-diphenyl- (9CI)",2.216045869837795
+"2,1-Benzisothiazole, 3-(methylamino)-",2.5873435043997643
+"2-Imidazolidinone, 3-(5-(1,1-dimethylethyl)-1,3,4-thiadiazol-2-yl)-4-hydroxy-1-methyl- (9CI)",2.56818417277009
+"5H-Dibenzo(a,d)cycloheptene-delta(sup 5),gamma-propylamine, 10,11-dihydro-N,N-dimethyl-",2.7303503945403316
+"5H-Dibenzo(a,d)cycloheptene-delta(sup 5),gamma-propylamine, 10,11-dihydro-N-methyl-",2.7636183630692566
+"5H-Dibenzo(a,d)cycloheptene-delta(sup 5),gamma-propylamine, 10,11-dihydro-N,N-dimethyl-N-oxide",2.77698766616152
+"1H-Indole-3-methanimine, 2-(1-methylethyl)-alpha-3-pyridinyl-",2.688152813751369
+"2-Naphthalenol, decahydro-6-(1-methylethyl)-",1.9387583390319771
+"Naphthalene, decahydro-",1.633217802859012
+"1,3-Benzodioxole-5-carboxylic acid, 2,5-dihydro-4-butyl-1,2-diphenyl-5-oxo-1H-pyrazol-3-yl ester",2.411645078900526
+"Propanoic acid, 2-(4-((6-chloro-2-quinoxalinyl)oxy)phenoxy)-, ethyl ester",2.3561794851641005
+"Propanoic acid, 2-(4-((6-chloro-2-quinoxalinyl)oxy)phenoxy)-, ethyl ester, (R)-",2.3561794851641005
+"Propanoic acid, 2-(4-((6-chloro-2-quinoxalinyl)oxy)phenoxy)-, 2-(((1-methylethylidene)amino)oxy)ethyl ester, (R)-",2.4983764366350725
+"2,4(1H,3H)-Pyrimidinedione, 6-((3-(4-(2-methoxyphenyl)-1-piperazinyl)propyl)amino)-1,3-dimethyl- (9CI)",2.7439142488815933
+"2H-Azepin-2-one, hexahydro-1-methyl- (8CI)(9CI)",1.8056182498264868
+Hexahydro-2H-azepin-2-one (9CI),2.0057293581164175
+"3(2H)-Isoxazolone, 5-methyl- (8CI)(9CI)",1.9751590330155726
+"5-Isoxazoleacetic acid, alpha-amino-2,3-dihydro-3-oxo-",1.863648473795282
+5-(Aminomethyl)isoxazol-3-ol hydrate,2.211429857804068
+"Morpholine, 4-(triphenylmethyl)-",2.6500034640224666
+"1,3,5-Triazine, 2,4,6-tris(1-aziridinyl)-",2.815642813974585
+"Bufa-20,22-dienolide, 5,14-dihydroxy-3-((3-methyl-1-oxo-2-butenyl)oxy)-19-oxo-, (3-beta,5-beta)-",3.875340213643702
+"Phthalic acid, bis(2,3-epoxypropyl) ester",1.9389135014025065
+"1,4-Oxathiin-3-carboxamide, 5,6-dihydro-2-methyl-N-phenyl-, 4,4-dioxide (9CI)",2.195841217191877
+"1,3,4-Metheno-2H-cyclobuta(cd)pentalen-2-one, 1,1a,3,3a,4,5,5,5a,5b,6-decachlorooctahydro-",3.2196584874128127
+Gentamicin,2.5652776432225606
+"Urea, N-(4-nitrophenyl)-N'-(3-pyridinylmethyl)-",2.5214525504374885
+"Phosphorothioic acid, O-(2-(diethylamino)-6-methyl-4-pyrimidinyl) O,O-dimethyl ester",3.3641421822010216
+"Pyrimidine, 2-chloro-4-(dimethylamino)-6-methyl-",2.39151014231808
+"Carbamic acid, dimethyl-, 2-(dimethylamino)-5,6-dimethyl-4-pyrimidinyl ester",3.098930567788176
+"Pyrimidine, 4-amino-5-(ethoxymethyl)-2-methyl-",2.3658149474241954
+"Phosphorothioic acid, O-(2-(dimethylamino)-6-methyl-4-pyrimidinyl) O,O-diethyl ester",3.82019994485549
+"Phosphorothioic acid, O,O-dimethyl O-(6-ethoxy-2-ethyl-4-pyrimidinyl) ester",3.480773448755476
+"Phosphorodithioic acid, S-(4,6-dimethyl-2-pyrimidinyl) O-ethyl O-(1-methylethyl) ester (9CI)",3.9682204046839282
+"Sulfamic acid, N,N-dimethyl-, ester with 5-butyl-2-ethylamino-6-methylpyrimidin-4-ol",3.1379839999378722
+"Phosphorodithioic acid, S-(4,6-dimethyl-2-pyrimidinyl) O-ethyl O-propyl ester",3.6249934271789983
+"Pyrimidine, 2-((3,4,4-trifluoro-3-butenyl)thio)-",2.7035321003868575
+"Phosphorothioic acid, O,O-diethyl O-(6-methyl-2-(1-methylethyl)-4-pyrimidinyl) ester",3.6556998791672006
+"Phosphorothioic acid, O,O-diethyl O-(2-(diethylamino)-6-methyl-4-pyrimidinyl) ester",3.6857481725739887
+"Pyrimidine, 2-amino-4-(2-dibutylaminoethoxy)-",2.588159288099373
+"Phosphonic acid, ethyl-, ethyl 2-(ethylthio)-6-methyl-4-pyrimidinyl ester (9CI)",4.047839062926519
+"Pyrimidine, 2-amino-4-(2-diethylaminoethoxy)-",2.4740626319706385
+"Pyrimidine, 4-methyl-2-((3,4,4-trifluoro-3-butenyl)thio)-",2.736432746314507
+"Pyrimidine, 2-amino-4-(2-dimethylaminoethoxy)-",2.4056772079155317
+"Phosphorodithioic acid, S-(4,6-dimethyl-2-pyrimidinyl) O,O-diethyl ester",3.8212975149898023
+"Carbamic acid, dimethyl-, 6-methyl-2-propyl-4-pyrimidinyl ester",2.929834256305619
+"Phosphorothioic acid, O,O-diethyl O-(6-methyl-2-propyl-4-pyrimidinyl) ester",3.740384739077238
+"2H-1-Benzopyran, 3,4-dihydro-7-methoxy-2,2-dimethyl-4-(4-(oxiranylmethoxy)phenyl)-3-phenyl-, trans-",2.821336905352151
+"2H-1-Benzopyran, 3,4-dihydro-7-methoxy-2,2-dimethyl-4-(4-(oxiranylmethoxy)phenyl)-3-phenyl-, cis-",2.821336905352151
+"L-threo-alpha-D-galacto-Octapyranoside, methyl 7-chloro-6,7,8-trideoxy-6-(((1-methyl-4-propyl-2-pyrrolidinyl)carbonyl)amino)-1-thio-, 2-(dihydrogen phosphate), (2S-trans)-",3.072091349437828
+"D-erythro-alpha-D-galacto-Octopyranoside, methyl 6,8-dideoxy-6-(((1-methyl-4-propyl-2-pyrrolidinyl)carbonyl)amino)-1-thio-, (2S-trans)-",2.4876449786873773
+"1,3-Dioxolane, 4-methyl-2-phenyl-",1.8953302148203388
+"1,3-Dioxolane, 4-(chloromethyl)-2-(o-nitrophenyl)-",2.3393224782933117
+"1,3-Dioxolane-4-methanol, 2-phenyl-",1.7706917006019047
+"Carbamic acid, methyl-, o-(4-methyl-1,3-dioxolan-2-yl)phenyl ester",3.2910433436530013
+"Carbamic acid, methyl-, 2-(4,5-dimethyl-1,3-dioxolan-2-yl)phenyl ester",3.418593319524561
+"Carbamic acid, methyl-, o-(1,3-dioxolan-2-yl)phenyl ester",3.365082566717119
+"Carbamic acid, methyl-, o-(4,4-dimethyl-1,3-dioxolan-2-yl)phenyl ester",3.4098622579169957
+"1(3H)-Isobenzofuranone, 6,7-dimethoxy-3-(5,6,7,8-tetrahydro-4-methoxy-6-methyl-1,3-dioxolo(4,5-g)-isoquinolin-5-yl), (S-(R*,S*))-",2.8389423267580023
+"1H-Isoindole-5-sulfonamide, 6-chloro-2-cyclohexyl-2,3-dihydro-3-oxo-",2.5151412411404013
+"Thiomorpholine, 4-phenyl-, 1,1-dioxide",2.082477787810155
+"Cyclohexanamine, N-cyclohexyl-N-methyl-",2.3605327814575423
+"Cyclohexanamine, N-cyclohexyl-",2.387747574495949
+"Cyclohexanamine, N-cyclohexyl-N-nitroso- (9CI)",2.2259889688557326

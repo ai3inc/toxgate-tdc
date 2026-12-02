@@ -1,0 +1,37 @@
+{
+ "name": "clearance_microsome_az",
+ "seed": 1,
+ "variant": "B",
+ "metric": "spearman",
+ "n_train": 770,
+ "n_valid": 111,
+ "n_test_rows": 221,
+ "n_removed_train": 0,
+ "n_removed_valid": 0,
+ "transform": {
+  "none": 0.44122859558299504,
+  "log10": 0.49831849521635635
+ },
+ "stage1": {
+  "base": 0.49831849521635635,
+  "full": 0.5368443663136513,
+  "mord": 0.6102538549284809
+ },
+ "stage2": {
+  "d4_l23": 0.6232089893320352,
+  "d4_l230": 0.6393213314391103,
+  "d6_l23": 0.6235397024294711,
+  "d6_l210": 0.5939033993912519,
+  "d6_l230": 0.6378706033183583
+ },
+ "selected": {
+  "transform": "log10",
+  "desc": "mord",
+  "gin": false,
+  "hp": "d4_l230",
+  "valid_score": 0.6393213314391103
+ },
+ "test_score": 0.5747228434133892,
+ "n_test_scored": 221,
+ "seconds": 369
+}
